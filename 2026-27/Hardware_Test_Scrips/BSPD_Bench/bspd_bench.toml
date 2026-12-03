@@ -1,0 +1,97 @@
+# BSPD 2027 R2 bench profile. Run `python bspd_bench.py --list` for addresses and
+# `--check-bench bspd_bench.toml` before any powered suite.
+
+[instruments]
+psu = ""              # Keysight EDU36311A VISA address
+gen = ""              # Keysight EDU33212A
+dmm = ""              # Keysight EDU34450A
+scope = "USB0::0x2A8D::0x0396::CN61307121::0::INSTR"  # DSOX1204G (same unit as the RML bench)
+visa_backend = "@py"  # "@ivi" to use an installed Keysight IO Libraries backend
+vin_channel = 2       # PSU output wired to J1-6 VIN. Must be a 30 V output (2 or 3), never CH1 (6 V)
+current_channel = 1   # generator output wired to J1-3 CURRENT_RAW
+brake_channel = 2     # generator output wired to J1-4 BRAKE_RAW
+
+[scope]               # channel numbers; set probe attenuation on the scope itself
+output = 1            # J1-2 BSPD_FAULT, with the 10 kOhm stand-in load to GND
+vin = 2               # J1-6 VIN (moved to C12 / U3-2 only when the run prompts for it)
+brake = 3             # TP8 BRAKE_RAW
+current = 4           # TP4 CURRENT_RAW
+range_output = [16.0, 6.0]   # [full-scale volts, offset volts]
+range_vin = [20.0, 8.0]
+range_input = [8.0, 3.0]
+range_timer = [4.0, 2.0]
+range_por = [8.0, 3.0]
+
+[safety]
+vin_nominal = 12.0
+vin_max = 16.0        # never above 16 V (test plan)
+ovp = 16.5
+ilim_first_a = 0.050  # first power-up current limit
+ilim_a = 0.100
+abort_ma = 40.0       # abort the run if VIN current exceeds this
+min_vin_for_inputs = 6.0  # sensor inputs are only driven above this VIN (back-feed rule)
+gen_max_v = 8.0       # generator voltage limit; over-range tests use this level (> 5.36 V needed)
+
+[levels]
+out_state_v = 4.0     # HIGH/LOW decision level on BSPD_FAULT
+out_low_max_v = 0.1
+out_high = [9.0, 8.0, 10.5]   # [expected, lo, hi] into 10 kOhm
+healthy_current = 1.0
+healthy_brake = 1.0
+asserted_current = 3.0
+asserted_brake = 2.5
+idle_ma = [15.0, 10.0, 20.0]
+
+[nodes]               # [nominal, lo, hi] at 5V_REF = 5.000 V, scaled by the measured 5V_REF
+I_LOW = [0.0495, 0.0488, 0.0502]
+I_THRESH = [1.316, 1.312, 1.320]
+I_HIGH = [2.440, 2.433, 2.447]
+B_LOW = [0.400, 0.391, 0.409]
+B_THRESH = [0.996, 0.993, 0.999]
+B_HIGH = [2.680, 2.62, 2.74]
+REF_HALF = [2.500, 2.492, 2.508]
+
+[rails]
+v5 = [5.0, 4.80, 5.20]
+v5_ref = [5.0, 4.995, 5.005]
+ref_line_mv = 2.0     # 5V_REF change over VIN 11-16 V
+v5_line_v = 0.1
+
+[trips]               # raw J1 volts [nominal, +/- tolerance]; tolerance includes LM2901 offset
+current_low_fault = [0.099, 0.016]
+current_on = [2.635, 0.020]
+current_off = [2.622, 0.020]
+current_high_fault = [4.880, 0.030]
+brake_low_fault = [0.800, 0.020]
+brake_on = [2.006, 0.020]
+brake_off = [1.938, 0.020]
+brake_high_fault = [5.359, 0.130]
+coarse_step_v = 0.02
+fine_step_v = 0.002
+
+[timing]
+timer_ms = [270, 220, 300]    # [expected, lo, hi]
+rule_limit_ms = 500           # EV.8.7.2
+fault_latency_ms = 5.0
+recovery_ms = 5.0
+edge_ms = 1.0                 # output 10-90 % rise/fall
+por_min_ms = 100.0
+uv_vin = [11.1, 10.9, 11.3]
+supervisor_5v = [4.50, 4.35, 4.65]   # confirm against the fitted MCP809 variant
+repeats = 10
+
+[noise]
+ripple_vpp = 0.2
+healthy_ripple_vpp = 0.2
+ripple_hz = 1000.0
+
+[scenarios]
+laps = 5
+
+[resistance]          # ohms [lo, hi], harness unplugged; out-of-range readings are REVIEW
+VIN = [100000.0, inf]
+5V = [700.0, 1300.0]
+CURRENT_RAW = [18000.0, 22000.0]
+BRAKE_RAW = [18000.0, 22000.0]
+BSPD_FAULT = [40000.0, 55000.0]
+VP-5V_REF = [1000.0, inf]
