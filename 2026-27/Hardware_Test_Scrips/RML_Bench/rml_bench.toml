@@ -1,0 +1,29 @@
+# Set fixture-specific values once, then double-click Run RML Test.command.
+# Values of zero or blank strings below require configuration.
+scope = "USB0::0x2A8D::0x0396::CN61307121::0::INSTR"
+chroma_usb = "USB0::0x0A69::0x088E::96205032000235::0::INSTR"       # From --list, or use chroma_serial with baud
+chroma_serial = ""
+baud = 0
+channel = 2
+active = "low"           # low or high, for the probed signal
+fixture_max_v = 410.0   # Lowest applicable voltage rating in the bench setup
+ovp_v = 410.0           # Reviewed hardware overvoltage trip
+current_limit_a = 0.200 # Reviewed protection limit for the DUT and fixture
+hv_uncertainty_v = 0.7 # Total bound, including readback accuracy and wiring
+duty_tolerance_pp = 0.0 # Team band about 50%; zero means report for review
+points_v = [0, 10, 20, 30, 40, 50, 55, 59, 60, 61, 65, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 300, 310, 320, 330, 340, 350, 360, 370, 380, 390, 400, 404, 400, 390, 380, 370, 360, 350, 340, 330, 320, 310, 300, 290, 280, 270, 260, 250, 240, 230, 220, 210, 200, 190, 180, 170, 160, 150, 140, 130, 120, 110, 100, 90, 80, 70, 65, 61, 60, 59, 55, 50, 40, 30, 20, 10, 0]
+step_interval_s = 3.0
+settle_band_v = 0.5
+settle_seconds = 0.1
+lamp_low_v = 3.0
+lamp_high_v = 7.5       # CH2 edge detection threshold. Captured flash highs were 8.84–9.05 V.
+# Confirm these SCPI headers against the actual 62050E-600 before use.
+# The program checks the error queue and reads back limits before enable.
+[commands]
+voltage = "SOUR:VOLT"
+current = "SOUR:CURR"
+ovp = "SOUR:VOLT:PROT"
+output = "OUTP"
+read_voltage = "MEAS:VOLT?"
+read_current = "MEAS:CURR?"
+error = "SYST:ERR?"
