@@ -987,7 +987,7 @@
 				(pin passive line
 					(at 0 -53.34 0)
 					(length 3.81)
-					(name "FAN_PWM"
+					(name "FAN_12V"
 						(effects
 							(font
 								(size 1 1)
@@ -2699,17 +2699,6 @@
 		)
 		(uuid "03139c00-ea04-5793-bebb-9cc6599db106")
 	)
-	(text "USART2    ESP32"
-		(exclude_from_sim no)
-		(at 43.18 203.2 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left bottom)
-		)
-		(uuid "03833246-7890-5754-b7ed-f7787e8bb671")
-	)
 	(text "Power distribution, shutdown and harness connections"
 		(exclude_from_sim no)
 		(at 19.05 27.94 0)
@@ -2720,17 +2709,6 @@
 			(justify left bottom)
 		)
 		(uuid "041c5760-4299-5f97-bc76-8104efd139f8")
-	)
-	(text "SPI3    IMU"
-		(exclude_from_sim no)
-		(at 43.18 198.12 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left bottom)
-		)
-		(uuid "071f2a03-c18c-5e03-a56c-45b8b34e143f")
 	)
 	(text "CAN2   PB5 / PB6"
 		(exclude_from_sim no)
@@ -2832,7 +2810,7 @@
 		)
 		(uuid "34c93608-6d0a-591e-8195-5294ab979025")
 	)
-	(text "SPI1    ADS8688"
+	(text "ADC1/2  Sensors"
 		(exclude_from_sim no)
 		(at 43.18 187.96 0)
 		(effects
@@ -2958,7 +2936,7 @@
 		)
 		(uuid "4d357e18-698d-4a74-b486-8d0288d995b5")
 	)
-	(text "F401–F408    Loads"
+	(text "F401–F408, F410    Loads"
 		(exclude_from_sim no)
 		(at 101.6 64.135 0)
 		(effects
@@ -2968,17 +2946,6 @@
 			(justify left bottom)
 		)
 		(uuid "4f9144b0-899b-5553-b8f9-92c7f437eeca")
-	)
-	(text "4–5   Current      62, 33"
-		(exclude_from_sim no)
-		(at 21.59 397.51 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "542b634d-4a7e-5b73-bd61-f513b81633fd")
 	)
 	(text "STM32 SWD"
 		(exclude_from_sim no)
@@ -3002,17 +2969,6 @@
 			(justify left bottom)
 		)
 		(uuid "5e0c1188-709a-5346-a763-a106de07e669")
-	)
-	(text "2–3   Pedals        9, 12"
-		(exclude_from_sim no)
-		(at 21.59 393.7 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "65067aa7-34a2-518b-8e42-755867e03bf5")
 	)
 	(text "HV enclosure"
 		(exclude_from_sim no)
@@ -3059,7 +3015,7 @@
 		)
 		(uuid "79f165e8-e914-4f64-a0bb-1c735294aa6b")
 	)
-	(text "J301     /     ADS8688"
+	(text "J301     /     STM32 ADC"
 		(exclude_from_sim no)
 		(at 21.59 384.81 0)
 		(effects
@@ -3152,17 +3108,6 @@
 		)
 		(uuid "a433969a-e337-5d16-8254-83d81657a3d9")
 	)
-	(text "0–1   Brakes        3, 6"
-		(exclude_from_sim no)
-		(at 21.59 389.89 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "a74455b7-0eee-5c38-962d-4421a510faee")
-	)
 	(text "Hoop 45–52    Inverter 53–61    Current 62    TSSI 63–64"
 		(exclude_from_sim no)
 		(at 161.29 26.67 0)
@@ -3185,18 +3130,7 @@
 		)
 		(uuid "b1d1bc3d-3a87-5c56-a3c4-b78f8cb313b3")
 	)
-	(text "6–7   Grounded"
-		(exclude_from_sim no)
-		(at 21.59 401.32 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "b265a6e9-d3e1-5044-81a0-b7e2adfb396e")
-	)
-	(text "SPI2    microSD"
+	(text "SPI3    IMU"
 		(exclude_from_sim no)
 		(at 43.18 193.04 0)
 		(effects
@@ -4033,16 +3967,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 161.29) (xy 243.84 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a3178a-8d6e-5bc8-902c-f06ac3109d56")
-	)
-	(wire
-		(pts
 			(xy 191.77 224.79) (xy 243.84 224.79)
 		)
 		(stroke
@@ -4810,16 +4734,6 @@
 			(type default)
 		)
 		(uuid "d7bf6ec9-52c4-5547-bc0e-b69236a3353c")
-	)
-	(wire
-		(pts
-			(xy 241.3 168.91) (xy 243.84 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da370003-c689-5126-8268-b0dc972604e4")
 	)
 	(wire
 		(pts
@@ -5601,16 +5515,6 @@
 		)
 		(uuid "6b92b257-1349-434f-9347-bdbced0b057d")
 	)
-	(label "Temp_Sense_2_Ret"
-		(at 241.3 168.91 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "6cf5ee17-7fb2-55de-81c8-592983539b90")
-	)
 	(label "Pedal2_Sense"
 		(at 20.32 203.2 180)
 		(effects
@@ -6041,7 +5945,7 @@
 		)
 		(uuid "f4d2894d-a66f-5373-9f5a-228e3438ee48")
 	)
-	(label "FAN_PWM"
+	(label "FAN_12V"
 		(at 241.3 172.72 180)
 		(effects
 			(font
@@ -6060,16 +5964,6 @@
 			(justify right bottom)
 		)
 		(uuid "fc522019-f601-508f-8a23-bfaa98495669")
-	)
-	(label "Temp_Sense_1_Ret"
-		(at 241.3 161.29 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "fcce6c7e-14ab-5a67-80c3-cafed74e49f3")
 	)
 	(label "CAN1_SH"
 		(at 241.3 217.17 180)
@@ -10099,6 +9993,56 @@
 				(justify left)
 			)
 		)
+		(pin "FAN_EN" output
+			(at 66.04 111.76 0)
+			(uuid "623959c4-80d4-4f5c-a277-816c0db3d67f")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify right)
+			)
+		)
+		(pin "PUMP_PWM_CTRL" output
+			(at 66.04 114.3 0)
+			(uuid "80b2bac9-024e-4175-b964-593dbb5396c3")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN_SENSE" input
+			(at 66.04 116.84 0)
+			(uuid "24596994-a1b0-41d3-8b1e-94049f44f0e7")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify right)
+			)
+		)
+		(pin "Temp_Sense_1" passive
+			(at 22.86 210.82 180)
+			(uuid "9ca71706-7888-4e83-b476-8df8517117f4")
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+				(justify left)
+			)
+		)
+		(pin "Temp_Sense_2" passive
+			(at 22.86 213.36 180)
+			(uuid "05b7f7c2-517b-4d00-b8b6-0c8bfd742c6c")
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840"
@@ -10528,6 +10472,56 @@
 				(justify left)
 			)
 		)
+		(pin "FAN_EN" input
+			(at 96.52 111.76 180)
+			(uuid "dd5dcabe-d241-4acd-a964-a67d39371722")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMP_PWM_CTRL" input
+			(at 96.52 114.3 180)
+			(uuid "b1376082-bb84-46fb-8951-a68ea5b60d14")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_SENSE" output
+			(at 96.52 116.84 180)
+			(uuid "6e92fdef-486b-4b8d-ae54-1a14c0106003")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_12V" output
+			(at 129.54 142.24 270)
+			(uuid "ddf3dd1b-3b5c-4d8d-9930-97f2b60e5492")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMP_PWM" output
+			(at 137.16 142.24 270)
+			(uuid "b0540d75-e852-41df-a163-41ffb9f335d3")
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840"
@@ -10535,6 +10529,459 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 66.04 111.76) (xy 96.52 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a89d2d9-ace2-42d4-9824-40f349cb0981")
+	)
+	(label "FAN_EN"
+		(at 76.2 111.76 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left bottom)
+		)
+		(uuid "fecdb71e-889d-4de7-a9cd-881bcf3f5f00")
+	)
+	(wire
+		(pts
+			(xy 66.04 114.3) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fdcd694-88bf-4ffd-90ac-506289368f08")
+	)
+	(label "PUMP_PWM_CTRL"
+		(at 76.2 114.3 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3232816-cb80-4e09-952c-04bcd6f0cfd2")
+	)
+	(wire
+		(pts
+			(xy 66.04 116.84) (xy 96.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eef1527e-5d68-4ef6-aadd-9536b0557ae5")
+	)
+	(label "FAN_SENSE"
+		(at 76.2 116.84 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left bottom)
+		)
+		(uuid "c879c0a8-bc61-4272-b3d0-d3f7f23d8b50")
+	)
+	(wire
+		(pts
+			(xy 20.32 210.82) (xy 22.86 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a6f811d-f91d-44f4-ac0a-c93962f13517")
+	)
+	(label "Temp_Sense_1"
+		(at 20.32 210.82 180)
+		(effects
+			(font
+				(size 0.79 0.79)
+			)
+			(justify right bottom)
+		)
+		(uuid "d30f8d75-fefe-4e89-ba7c-e9ad8b6bcdc6")
+	)
+	(wire
+		(pts
+			(xy 20.32 213.36) (xy 22.86 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e85e0e2c-93ca-42a4-b4c3-e4580b12af58")
+	)
+	(label "Temp_Sense_2"
+		(at 20.32 213.36 180)
+		(effects
+			(font
+				(size 0.79 0.79)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3554117-03df-4cdd-9830-02cf126da022")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 161.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34998e4e-6b8b-4ca1-b753-7bb0a59e806c")
+		(property "Reference" "#PWR320"
+			(at 243.84 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.506 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1305e46-eb0f-411f-82c8-95732c614f9f")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840"
+					(reference "#PWR320")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 168.91 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b1780a6-22f5-409e-9a1f-ed8da73fd7e2")
+		(property "Reference" "#PWR321"
+			(at 243.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.506 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c6cd726-caa3-4c2c-a66a-fcb7ef7b3d20")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840"
+					(reference "#PWR321")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 129.54 142.24) (xy 129.54 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "443049e5-3e0f-44af-8734-20cbb55bc761")
+	)
+	(label "FAN_12V"
+		(at 129.54 154.94 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left bottom)
+		)
+		(uuid "c651cac9-5726-419b-afd0-d625d7ee59b2")
+	)
+	(wire
+		(pts
+			(xy 137.16 142.24) (xy 137.16 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e48b9063-b2b3-46fb-9b16-eee0838e0093")
+	)
+	(label "PUMP_PWM"
+		(at 137.16 154.94 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d04d814-6f5d-4c0a-997c-0d38ca90484d")
+	)
+	(text "PA3, PC4"
+		(exclude_from_sim no)
+		(at 21.59 389.89 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b7187e9-5314-49bb-897c-d2712ae16f6c")
+	)
+	(text "Brakes"
+		(exclude_from_sim no)
+		(at 33.02 389.89 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "f211da91-0473-452a-b7e0-249150fc00a2")
+	)
+	(text "3, 6"
+		(exclude_from_sim no)
+		(at 45.72 389.89 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "e89fe52c-bc04-473d-9815-b91be02aeb9f")
+	)
+	(text "PA2, PA6"
+		(exclude_from_sim no)
+		(at 21.59 393.7 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "e639d46a-452c-4f40-a958-195a93fd6bdf")
+	)
+	(text "Pedals"
+		(exclude_from_sim no)
+		(at 33.02 393.7 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "9971a651-920f-47d4-a5a2-0f7c43daee7e")
+	)
+	(text "9, 12"
+		(exclude_from_sim no)
+		(at 45.72 393.7 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b704b75-ba9d-42b1-9b4a-4604c867e251")
+	)
+	(text "PC0, PC1"
+		(exclude_from_sim no)
+		(at 21.59 397.51 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc71c324-93e1-4583-9e44-3cc6eca54cb3")
+	)
+	(text "Current"
+		(exclude_from_sim no)
+		(at 33.02 397.51 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "3916bbf9-53fe-41e3-8733-60ae85924155")
+	)
+	(text "62, 33"
+		(exclude_from_sim no)
+		(at 45.72 397.51 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e573f51-73ff-4a3e-b72c-5ea06eebb098")
+	)
+	(text "PB11, PB2"
+		(exclude_from_sim no)
+		(at 21.59 401.32 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "8689b06c-b27f-49b4-8dde-a4a82410fade")
+	)
+	(text "Coolant"
+		(exclude_from_sim no)
+		(at 33.02 401.32 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "be3b5461-77a2-42d4-b7ba-00835fb4d869")
+	)
+	(text "27, 29"
+		(exclude_from_sim no)
+		(at 45.72 401.32 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc6b5800-1f7a-4586-ada7-763c6cdbd29e")
+	)
+	(text "PB12"
+		(exclude_from_sim no)
+		(at 21.59 405.13 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "317ff0ba-4845-4beb-b670-509bae38f839")
+	)
+	(text "Fan current"
+		(exclude_from_sim no)
+		(at 33.02 405.13 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f0a790c-f00c-4b7c-94bb-0d683df52381")
+	)
+	(text "U403"
+		(exclude_from_sim no)
+		(at 45.72 405.13 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "fea6967d-8093-4c6b-947e-b3ec6cdd1a2d")
 	)
 	(sheet_instances
 		(path "/"
