@@ -4302,16 +4302,6 @@
 		)
 		(uuid "d990a902-5e52-463c-a055-db34a003dbb3")
 	)
-	(hierarchical_label "SDC_FEED" (shape input)
-		(at 79.375 112.395 180)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify right )
-		)
-		(uuid "e2bd7deb-1040-42bc-9228-74820347082e")
-	)
 	(label "LV_12V"
 		(at 125.73 101.6 90)
 		(effects
@@ -4321,26 +4311,6 @@
 			(justify left bottom)
 		)
 		(uuid "ef3d58dd-ae5a-4bfc-9bc1-71e6a95e4a9f")
-	)
-	(hierarchical_label "SDC2" (shape output)
-		(at 176.53 101.6 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left )
-		)
-		(uuid "f77b74ca-bf68-403b-b190-c0fc1fa6e8b9")
-	)
-	(hierarchical_label "PRECHARGE_FAULT"
-		(shape input) (at 160.02 144.78 0)
-		(effects (font (size 1.12 1.12)) (justify left))
-		(uuid "278c1dc6-397d-421d-b983-8b6693fd5b80")
-	)
-	(hierarchical_label "Reset_Latch"
-		(shape input) (at 91.44 29.21 90)
-		(effects (font (size 1.12 1.12)) (justify left))
-		(uuid "318b17b5-df87-413c-b9a7-3cf840baf81a")
 	)
 	(global_label "BSPD_gate"
 		(shape bidirectional)
@@ -4366,11 +4336,6 @@
 			)
 		)
 	)
-	(hierarchical_label "BMS_FAULT"
-		(shape input) (at 124.46 144.78 0)
-		(effects (font (size 1.12 1.12)) (justify left))
-		(uuid "599ba9ea-6e67-4dc4-9e0a-e058cfe4e0fd")
-	)
 	(hierarchical_label "GND"
 		(shape passive)
 		(at 55.88 161.29 270)
@@ -4381,6 +4346,39 @@
 			(justify right)
 		)
 		(uuid "1992bc17-cd2a-4a8c-8f68-9d0df957c518")
+	)
+	(hierarchical_label "PRECHARGE_FAULT"
+		(shape input)
+		(at 160.02 144.78 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "278c1dc6-397d-421d-b983-8b6693fd5b80")
+	)
+	(hierarchical_label "Reset_Latch"
+		(shape input)
+		(at 91.44 29.21 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "318b17b5-df87-413c-b9a7-3cf840baf81a")
+	)
+	(hierarchical_label "BMS_FAULT"
+		(shape input)
+		(at 124.46 144.78 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "599ba9ea-6e67-4dc4-9e0a-e058cfe4e0fd")
 	)
 	(hierarchical_label "IMD_FAULT"
 		(shape input)
@@ -4414,6 +4412,28 @@
 			(justify left)
 		)
 		(uuid "a8b5f820-1470-49d5-b402-2771d916723c")
+	)
+	(hierarchical_label "SDC_FEED"
+		(shape input)
+		(at 79.375 112.395 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "e2bd7deb-1040-42bc-9228-74820347082e")
+	)
+	(hierarchical_label "SDC2"
+		(shape output)
+		(at 176.53 101.6 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "f77b74ca-bf68-403b-b190-c0fc1fa6e8b9")
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
@@ -9479,4 +9499,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

@@ -4388,6 +4388,17 @@
 		)
 		(uuid "3560c5dd-65b1-466f-9ea4-56d1d0c64e7f")
 	)
+	(text "J301.3     Brake1_Sense   /   BRAKE_RAW"
+		(exclude_from_sim no)
+		(at 24.13 82.55 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
+		(uuid "43c367d9-766c-47b9-b335-eb78173b6ad4")
+	)
 	(text "AiM X05SNP13520: 0–135 bar / 1–5 V. Hard-brake pressure remains unconfirmed. Resistor population requires vehicle calibration."
 		(exclude_from_sim no)
 		(at 17.526 278.636 0)
@@ -4443,25 +4454,16 @@
 		)
 		(uuid "a14e588a-211c-4f11-a667-7068345ede17")
 	)
-	(text "J301.3     Brake1_Sense   /   BRAKE_RAW"
-		(exclude_from_sim no) (at 24.13 82.55 0)
-		(effects (font (size 1.35 1.35) ) (justify left bottom))
-		(uuid "43c367d9-766c-47b9-b335-eb78173b6ad4")
-	)
-	(text "J301.33   Current_CH2    /   CURRENT_RAW"
-		(exclude_from_sim no) (at 24.13 86.36 0)
-		(effects (font (size 1.35 1.35) ) (justify left bottom))
-		(uuid "c3a5c2b7-8ce0-472a-9084-eb36a49a9b8e")
-	)
 	(text "LV_12V and GND from the motherboard"
-		(exclude_from_sim no) (at 24.13 90.17 0)
-		(effects (font (size 1.35 1.35) ) (justify left bottom))
+		(exclude_from_sim no)
+		(at 24.13 90.17 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
 		(uuid "a6527ed7-7aca-4781-a56a-0effd9028c51")
-	)
-	(text "BSPD_PERMIT to the Relay sheet"
-		(exclude_from_sim no) (at 24.13 93.98 0)
-		(effects (font (size 1.35 1.35) ) (justify left bottom))
-		(uuid "f0ac391b-e607-4a1b-a5a3-a2e5aaef6f11")
 	)
 	(text "1. BOARD SIGNALS"
 		(exclude_from_sim no)
@@ -4495,6 +4497,17 @@
 			(justify left bottom)
 		)
 		(uuid "b4864666-8c71-4f4d-a63f-21df4353c00e")
+	)
+	(text "J301.33   Current_CH2    /   CURRENT_RAW"
+		(exclude_from_sim no)
+		(at 24.13 86.36 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3a5c2b7-8ce0-472a-9084-eb36a49a9b8e")
 	)
 	(text "FAULT / INHIBIT"
 		(exclude_from_sim no)
@@ -4561,6 +4574,17 @@
 			(justify left bottom)
 		)
 		(uuid "e42b67b9-c001-4d4f-9e72-6dc092f64763")
+	)
+	(text "BSPD_PERMIT to the Relay sheet"
+		(exclude_from_sim no)
+		(at 24.13 93.98 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0ac391b-e607-4a1b-a5a3-a2e5aaef6f11")
 	)
 	(text "DHAB S/134 channel 2: ideal 5kW @360V =13.8889A; nominal Vout=2.63889V @5.000V."
 		(exclude_from_sim no)
@@ -7999,17 +8023,6 @@
 			)
 		)
 	)
-	(hierarchical_label "BRAKE_RAW"
-		(shape input)
-		(at 121.92 71.12 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "9e7ec5c3-d061-4e8f-a8d0-a4d38a90b33d")
-	)
 	(global_label "VP"
 		(shape input)
 		(at 332.74 186.69 90)
@@ -8758,17 +8771,6 @@
 			)
 		)
 	)
-	(hierarchical_label "CURRENT_RAW"
-		(shape input)
-		(at 121.92 53.34 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "ed8bbc49-124f-4da5-be72-0a06b703777b")
-	)
 	(global_label "FAULT_OK"
 		(shape input)
 		(at 223.52 59.69 0)
@@ -8933,6 +8935,28 @@
 			(justify left)
 		)
 		(uuid "7ff2ba3c-4cc1-52b7-a447-da74a38a91b6")
+	)
+	(hierarchical_label "BRAKE_RAW"
+		(shape input)
+		(at 121.92 71.12 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "9e7ec5c3-d061-4e8f-a8d0-a4d38a90b33d")
+	)
+	(hierarchical_label "CURRENT_RAW"
+		(shape input)
+		(at 121.92 53.34 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "ed8bbc49-124f-4da5-be72-0a06b703777b")
 	)
 	(symbol
 		(lib_id "Review:R")
@@ -24383,4 +24407,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
