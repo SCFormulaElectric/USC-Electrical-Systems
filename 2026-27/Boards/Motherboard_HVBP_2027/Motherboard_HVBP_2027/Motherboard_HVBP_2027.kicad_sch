@@ -2813,6 +2813,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "FSAE:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "FSAE:MountingHole_3.2mm_M3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "M3 mounting hole, no part to buy"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "FSAE:PZ200V-11-04P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5331,8 +5430,21 @@
 		(uuid "1785fa0c-af29-4e92-93f3-51e952dc4819")
 	)
 	(rectangle
-		(start 342.9 76.2)
-		(end 381 114.3)
+		(start 289.814 202.438)
+		(end 395.986 241.3)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "58a27079-8a3c-40e8-92bc-b73956f30891")
+	)
+	(rectangle
+		(start 342.9 77.216)
+		(end 381 119.38)
 		(stroke
 			(width 0)
 			(type default)
@@ -5439,7 +5551,7 @@
 	)
 	(text "DHAB S134 Current Sensor"
 		(exclude_from_sim no)
-		(at 107.95 226.06 0)
+		(at 105.41 223.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5461,6 +5573,18 @@
 		)
 		(uuid "198f2b94-db0a-454b-a515-d236f7b5e6f1")
 	)
+	(text "CHG_CONN        from charge cart. tied to ground when cart is powered on + \n				plugged in, floating otherwise. 0 V = cart connected.\n\nCHG_RDY         12 V = cart connected + SDC closed.\n\nCHG_RDY_GATE    CHG_RDY -> 3.3V, input to BMS MCU.\n\nCHG_START_GATE  output of BMS MCU. 3.3V = start charging.\n\nCHG_START       sent out to the cart. CHG_START_3V3 high pulls it to 0 V.  0 V = start charging."
+		(exclude_from_sim no)
+		(at 295.656 226.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "1ae4d686-c46c-4176-a101-df0bda865c17")
+	)
 	(text "1.1-1.3V dropout\neven at worse input voltage ripple (4.7V), still \nclears the dropout\n\nthermal resistance to ambient not provided\n(junction to case provided though, that's 15 C/W)\nbut max would be .5W so I'm thinking that'll be \nfine if the layout is good"
 		(exclude_from_sim no)
 		(at 241.3 35.56 0)
@@ -5471,6 +5595,18 @@
 			(justify left)
 		)
 		(uuid "1e95cf1e-25fa-4f87-ba6a-9ce590d5c65c")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 316.484 208.026 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "271e3ebc-8691-48ea-baf9-fd175e48adf2")
 	)
 	(text "12V to 5V Buck Converter"
 		(exclude_from_sim no)
@@ -5550,17 +5686,6 @@
 			(justify left)
 		)
 		(uuid "4cb3f437-694b-43ca-8904-bbc04330c604")
-	)
-	(text "Precharge EN"
-		(exclude_from_sim no)
-		(at 151.13 278.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify bottom)
-		)
-		(uuid "5478e710-d774-4b23-bc09-89738abe859c")
 	)
 	(text "3.3V indicator"
 		(exclude_from_sim no)
@@ -5655,7 +5780,7 @@
 	)
 	(text "3.3V indicator"
 		(exclude_from_sim no)
-		(at 357.886 50.292 0)
+		(at 357.886 51.308 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5708,6 +5833,21 @@
 		)
 		(uuid "ccb9c321-b801-42b8-bae0-477bf5e88dda")
 	)
+	(text "CHARGE SIGNALS"
+		(exclude_from_sim no)
+		(at 295.402 209.042 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.778 1.778)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "cd8d9e3d-8ca1-44a1-894e-5290092c8ca4")
+	)
 	(text "Reverse Polarity Protection"
 		(exclude_from_sim no)
 		(at 101.6 22.86 0)
@@ -5745,7 +5885,7 @@
 	)
 	(text "AIR+ EN"
 		(exclude_from_sim no)
-		(at 165.1 278.13 0)
+		(at 151.384 278.384 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5797,7 +5937,7 @@
 		(uuid "2d0442ad-66bd-4e89-9291-aeb5381e27f5")
 	)
 	(junction
-		(at 165.1 266.7)
+		(at 151.13 266.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2eee6c47-80a4-4bdb-98db-7d37078ff323")
@@ -5855,12 +5995,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67ae2d88-ac6a-5534-a547-8f153672e038")
-	)
-	(junction
-		(at 151.13 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6caf3862-0df8-4cd6-9538-345110c622f9")
 	)
 	(junction
 		(at 203.2 123.19)
@@ -6046,7 +6180,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 260.35) (xy 165.1 266.7)
+			(xy 151.13 260.35) (xy 151.13 266.7)
 		)
 		(stroke
 			(width 0)
@@ -6073,16 +6207,6 @@
 			(type default)
 		)
 		(uuid "08f40d44-5214-417b-b367-e6223255f491")
-	)
-	(wire
-		(pts
-			(xy 149.86 266.7) (xy 151.13 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09f42b96-7aa6-460b-a06f-f4f0c5aab145")
 	)
 	(wire
 		(pts
@@ -6552,16 +6676,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 266.7) (xy 152.4 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6770295d-1599-49fa-9089-b927c5a01370")
-	)
-	(wire
-		(pts
 			(xy 34.29 269.24) (xy 57.15 269.24)
 		)
 		(stroke
@@ -6579,16 +6693,6 @@
 			(type default)
 		)
 		(uuid "696c7c7a-54f5-4673-b164-68f7f50976a3")
-	)
-	(wire
-		(pts
-			(xy 151.13 260.35) (xy 151.13 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69bb3214-420c-4ae5-9fc8-ced8d3c8f852")
 	)
 	(wire
 		(pts
@@ -6683,7 +6787,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 266.7) (xy 166.37 266.7)
+			(xy 151.13 266.7) (xy 152.4 266.7)
 		)
 		(stroke
 			(width 0)
@@ -7198,7 +7302,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 266.7) (xy 165.1 266.7)
+			(xy 149.86 266.7) (xy 151.13 266.7)
 		)
 		(stroke
 			(width 0)
@@ -7900,7 +8004,7 @@
 			"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
 		)
 	)
-	(global_label "CHARGE_EN_12V"
+	(global_label "CHG_START"
 		(shape input)
 		(at 49.53 248.92 90)
 		(fields_autoplaced yes)
@@ -7912,7 +8016,7 @@
 		)
 		(uuid "059a126a-83f5-4f6e-b591-130ffc4503c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 248.92 0)
+			(at 49.53 235.5934 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,9 +8028,9 @@
 			)
 		)
 	)
-	(global_label "CHG"
+	(global_label "CHG_RDY"
 		(shape passive)
-		(at 373.38 93.98 90)
+		(at 373.38 99.06 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7936,7 +8040,7 @@
 		)
 		(uuid "08bb81b7-9a2f-49a3-8bb8-62b608e468bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 86.013 90)
+			(at 373.38 88.7194 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7998,7 +8102,7 @@
 	)
 	(global_label "CURR_CHANNEL2"
 		(shape output)
-		(at 118.11 219.71 0)
+		(at 115.57 217.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8008,7 +8112,7 @@
 		)
 		(uuid "2d82b3eb-bba3-4345-b6dd-ff451309bff7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.94 219.71 0)
+			(at 134.4 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,30 +8137,6 @@
 		(uuid "2e066407-9da1-4569-a2fd-b24b4c69ebcd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 172.72 191.5439 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Pre_en"
-		(shape output)
-		(at 151.13 260.35 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3b05d72f-9a7f-4499-b8c7-ce49dab13be4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 251.0148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8190,7 +8270,7 @@
 	)
 	(global_label "SDCin"
 		(shape passive)
-		(at 368.3 93.98 90)
+		(at 368.3 99.06 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8200,7 +8280,7 @@
 		)
 		(uuid "5b5de262-bd71-4506-8b76-0b67310f5082")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 368.3 84.3802 90)
+			(at 368.3 89.4602 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8286,7 +8366,7 @@
 	)
 	(global_label "AIR+_en"
 		(shape output)
-		(at 165.1 260.35 90)
+		(at 151.13 260.35 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8296,7 +8376,7 @@
 		)
 		(uuid "8426bf42-bc9b-4df4-9002-45892100be87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1 249.6238 90)
+			(at 151.13 249.6238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8356,9 +8436,9 @@
 			)
 		)
 	)
-	(global_label "Charge_on"
+	(global_label "CHG_CONN"
 		(shape passive)
-		(at 350.52 93.98 90)
+		(at 350.52 99.06 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8368,7 +8448,7 @@
 		)
 		(uuid "a1b19c18-376e-4269-ac80-af0b0ff5b002")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 350.52 80.0261 90)
+			(at 350.52 87.0865 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8380,7 +8460,7 @@
 			)
 		)
 	)
-	(global_label "Charge_on"
+	(global_label "CHG_CONN"
 		(shape output)
 		(at 41.91 248.92 90)
 		(fields_autoplaced yes)
@@ -8392,7 +8472,7 @@
 		)
 		(uuid "a316e3ea-aeeb-44ca-a1d5-6427692e309f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 41.91 248.92 0)
+			(at 41.91 235.8352 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8430,7 +8510,7 @@
 	)
 	(global_label "CURR_CHANNEL1"
 		(shape output)
-		(at 118.11 217.17 0)
+		(at 115.57 214.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8440,7 +8520,7 @@
 		)
 		(uuid "c0617451-57be-4410-8a54-2d27a215c0fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.94 217.17 0)
+			(at 134.4 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8574,7 +8654,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:430450212")
-		(at 165.1 270.51 270)
+		(at 151.13 270.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8584,7 +8664,7 @@
 		(dnp yes)
 		(uuid "02463775-8e0e-4349-bb7d-aaad1ff57b20")
 		(property "Reference" "Molex10"
-			(at 170.18 273.05 0)
+			(at 156.21 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8595,7 +8675,7 @@
 			)
 		)
 		(property "Value" "043045-0212"
-			(at 172.72 273.05 0)
+			(at 158.75 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8606,7 +8686,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:CONN-TH_430450212"
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8617,7 +8697,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/PCB-Connectors-Headers-Receptacles-Female-Sockets_MOLEX-430450212_C293362.html"
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8628,7 +8708,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8639,7 +8719,7 @@
 			)
 		)
 		(property "LCSC Part" "C293362"
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8650,7 +8730,7 @@
 			)
 		)
 		(property "MPN" "430450212"
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8661,7 +8741,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 166.37 271.78 0)
+			(at 152.4 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,7 +9360,7 @@
 				)
 			)
 		)
-		(property "Value" "0530470210"
+		(property "Value" "43650-0215"
 			(at 208.28 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9290,7 +9370,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FSAE:CONN-TH_0530470210"
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
 			(at 199.39 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -9301,7 +9381,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Connectors_MOLEX_0530470210_Connectors-2P-1-25mm-Straight-line-1_C114130.html"
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500215_sd.pdf?inline\\"
 			(at 196.85 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -9323,7 +9403,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C114130"
+		(property "LCSC Part" "C293740"
 			(at 194.31 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -9345,7 +9425,7 @@
 				)
 			)
 		)
-		(property "MPN" "530470210"
+		(property "MPN" "436500215"
 			(at 208.28 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -11730,10 +11810,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3e8076d7-8a55-499d-b2b4-863937639dcd")
 		(property "Reference" "R77"
-			(at 351.79 52.0699 0)
+			(at 351.028 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13331,6 +13410,82 @@
 		)
 	)
 	(symbol
+		(lib_id "FSAE:MountingHole")
+		(at 379.73 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69050bc4-3f9b-4eb1-a3bf-7f8944489f68")
+		(property "Reference" "H3"
+			(at 382.27 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 382.27 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FSAE:MountingHole_3.2mm_M3"
+			(at 379.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 379.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 379.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Motherboard_HVBP_2027"
+				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 236.22 110.49 0)
 		(unit 1)
@@ -13429,7 +13584,7 @@
 				)
 			)
 		)
-		(property "Value" "0530470210"
+		(property "Value" "43650-0215"
 			(at 190.5 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13439,7 +13594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FSAE:CONN-TH_0530470210"
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
 			(at 181.61 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -13450,7 +13605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Connectors_MOLEX_0530470210_Connectors-2P-1-25mm-Straight-line-1_C114130.html"
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500215_sd.pdf?inline\\"
 			(at 179.07 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -13472,7 +13627,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C114130"
+		(property "LCSC Part" "C293740"
 			(at 176.53 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -13494,7 +13649,7 @@
 				)
 			)
 		)
-		(property "MPN" "530470210"
+		(property "MPN" "436500215"
 			(at 190.5 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -14069,7 +14224,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 97.79 217.17 90)
+		(at 95.25 214.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14079,7 +14234,7 @@
 		(dnp no)
 		(uuid "7b407411-1768-4ef5-b5a0-144470f9af4a")
 		(property "Reference" "#PWR0141"
-			(at 101.6 217.17 0)
+			(at 99.06 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14090,7 +14245,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 91.44 217.17 90)
+			(at 88.9 214.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14100,7 +14255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 217.17 0)
+			(at 95.25 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14111,7 +14266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 217.17 0)
+			(at 95.25 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14122,7 +14277,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 97.79 217.17 0)
+			(at 95.25 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14302,7 +14457,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 355.6 93.98 0)
+		(at 355.6 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14312,7 +14467,7 @@
 		(dnp no)
 		(uuid "84e809d9-ed91-4de7-b252-bc7a7dfde3b3")
 		(property "Reference" "#PWR0203"
-			(at 355.6 93.98 0)
+			(at 355.6 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14323,7 +14478,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 355.6 88.9 0)
+			(at 355.6 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14333,7 +14488,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 93.98 0)
+			(at 355.6 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14344,7 +14499,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 93.98 0)
+			(at 355.6 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14355,7 +14510,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 355.6 93.98 0)
+			(at 355.6 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14900,6 +15055,82 @@
 			(project "Motherboard_HVBP_2027"
 				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
 					(reference "#FLG026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE:MountingHole")
+		(at 379.73 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93fd09c9-a171-482e-9426-a8e3c9a3dd46")
+		(property "Reference" "H1"
+			(at 382.27 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 382.27 29.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FSAE:MountingHole_3.2mm_M3"
+			(at 379.73 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 379.73 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 379.73 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Motherboard_HVBP_2027"
+				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -15817,6 +16048,82 @@
 		)
 	)
 	(symbol
+		(lib_id "FSAE:MountingHole")
+		(at 379.73 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7756c92-c375-42ff-bdfd-17e8bbfe40b3")
+		(property "Reference" "H2"
+			(at 382.27 31.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 382.27 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FSAE:MountingHole_3.2mm_M3"
+			(at 379.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 379.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 379.73 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Motherboard_HVBP_2027"
+				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDPWR")
 		(at 123.19 260.35 180)
 		(unit 1)
@@ -16493,7 +16800,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:MMBZ33VALT1G")
-		(at 370.84 100.33 0)
+		(at 370.84 105.41 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -16504,7 +16811,7 @@
 		(dnp no)
 		(uuid "ae264fec-6f0f-4bd2-a2b7-64557fdfddcd")
 		(property "Reference" "D4"
-			(at 377.19 101.6 90)
+			(at 377.19 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16515,7 +16822,7 @@
 			)
 		)
 		(property "Value" "MMBZ33VALT1G"
-			(at 370.84 78.38 0)
+			(at 371.094 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16525,7 +16832,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 370.84 86.36 0)
+			(at 370.84 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16536,7 +16843,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Zener-Diodes_ON_MMBZ33VALT1G_MMBZ33VALT1G_C185935.html"
-			(at 370.84 83.82 0)
+			(at 370.84 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16547,7 +16854,7 @@
 			)
 		)
 		(property "Description" "Double Zener Diode, Common Anode, 225mW, SOT-23"
-			(at 370.84 100.33 0)
+			(at 370.84 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16558,17 +16865,6 @@
 			)
 		)
 		(property "LCSC Part" "C185935"
-			(at 370.84 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi(安森美)"
 			(at 370.84 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -16579,8 +16875,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi(安森美)"
+			(at 370.84 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "MMBZ33VALT1G"
-			(at 370.84 78.74 0)
+			(at 370.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16610,7 +16917,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 353.06 106.68 0)
+		(at 353.06 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16621,7 +16928,7 @@
 		(fields_autoplaced yes)
 		(uuid "ae9bcbfb-77a4-4862-b84a-dfb10c9356b1")
 		(property "Reference" "#PWR069"
-			(at 353.06 113.03 0)
+			(at 353.06 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16632,7 +16939,7 @@
 			)
 		)
 		(property "Value" "GLV-"
-			(at 353.06 111.76 0)
+			(at 353.06 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16642,7 +16949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 353.06 106.68 0)
+			(at 353.06 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16653,7 +16960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 106.68 0)
+			(at 353.06 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16664,7 +16971,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 353.06 106.68 0)
+			(at 353.06 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17505,7 +17812,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 370.84 106.68 0)
+		(at 370.84 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17516,7 +17823,7 @@
 		(fields_autoplaced yes)
 		(uuid "c354742f-a398-4125-9f67-6b5398afa830")
 		(property "Reference" "#PWR073"
-			(at 370.84 113.03 0)
+			(at 370.84 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17527,7 +17834,7 @@
 			)
 		)
 		(property "Value" "GLV-"
-			(at 370.84 111.76 0)
+			(at 370.84 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17537,7 +17844,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 370.84 106.68 0)
+			(at 370.84 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17548,7 +17855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 106.68 0)
+			(at 370.84 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17559,7 +17866,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 370.84 106.68 0)
+			(at 370.84 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18611,6 +18918,82 @@
 		)
 	)
 	(symbol
+		(lib_id "FSAE:MountingHole")
+		(at 379.73 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d392831e-1652-418b-8e18-eba8d86ff1ef")
+		(property "Reference" "H4"
+			(at 382.27 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 382.27 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FSAE:MountingHole_3.2mm_M3"
+			(at 379.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 379.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 379.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Motherboard_HVBP_2027"
+				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "FSAE:DMP4065S-7-HXY")
 		(at 129.54 36.83 270)
 		(mirror x)
@@ -18919,120 +19302,6 @@
 		)
 	)
 	(symbol
-		(lib_id "FSAE:430450212")
-		(at 151.13 270.51 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "d69fa721-794a-45b1-9317-9370efe367a0")
-		(property "Reference" "Molex9"
-			(at 156.21 273.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "043045-0212"
-			(at 158.75 273.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "FSAE:CONN-TH_430450212"
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/PCB-Connectors-Headers-Receptacles-Female-Sockets_MOLEX-430450212_C293362.html"
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C293362"
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "430450212"
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Molex"
-			(at 152.4 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21119b87-6b82-4120-8e5b-2b5f23581262")
-		)
-		(pin "2"
-			(uuid "3d4ae6c2-8f45-4da6-bc1f-1ed27a672aa4")
-		)
-		(instances
-			(project "Motherboard_HVBP_2027"
-				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b"
-					(reference "Molex9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+12V")
 		(at 167.64 31.75 0)
 		(unit 1)
@@ -19112,7 +19381,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:MMBZ33VALT1G")
-		(at 353.06 100.33 0)
+		(at 353.06 105.41 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19123,7 +19392,7 @@
 		(dnp no)
 		(uuid "e0d9d15a-1bcc-4f70-8f33-7cf3bce6439a")
 		(property "Reference" "D9"
-			(at 359.41 101.6 90)
+			(at 359.41 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19134,7 +19403,7 @@
 			)
 		)
 		(property "Value" "MMBZ33VALT1G"
-			(at 353.06 78.38 0)
+			(at 353.314 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19144,7 +19413,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 353.06 86.36 0)
+			(at 353.06 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19155,7 +19424,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Zener-Diodes_ON_MMBZ33VALT1G_MMBZ33VALT1G_C185935.html"
-			(at 353.06 83.82 0)
+			(at 353.06 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19166,7 +19435,7 @@
 			)
 		)
 		(property "Description" "Double Zener Diode, Common Anode, 225mW, SOT-23"
-			(at 353.06 100.33 0)
+			(at 353.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19177,17 +19446,6 @@
 			)
 		)
 		(property "LCSC Part" "C185935"
-			(at 353.06 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi(安森美)"
 			(at 353.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19198,8 +19456,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" "onsemi(安森美)"
+			(at 353.06 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN" "MMBZ33VALT1G"
-			(at 353.06 78.74 0)
+			(at 353.06 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19385,7 +19654,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 97.79 219.71 270)
+		(at 95.25 217.17 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19395,7 +19664,7 @@
 		(dnp no)
 		(uuid "ec1dff86-e5ff-49e0-a882-568260ad3be0")
 		(property "Reference" "#PWR091"
-			(at 91.44 219.71 0)
+			(at 88.9 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19406,7 +19675,7 @@
 			)
 		)
 		(property "Value" "GLV-"
-			(at 91.44 219.71 90)
+			(at 88.9 217.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19416,7 +19685,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 219.71 0)
+			(at 95.25 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19427,7 +19696,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 219.71 0)
+			(at 95.25 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19438,7 +19707,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 219.71 0)
+			(at 95.25 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19773,7 +20042,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:430450412")
-		(at 107.95 218.44 90)
+		(at 105.41 215.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19783,7 +20052,7 @@
 		(dnp no)
 		(uuid "fb6a3ff8-b154-4c4a-8241-6eda03d07282")
 		(property "Reference" "U2"
-			(at 107.95 210.82 90)
+			(at 105.41 208.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19793,7 +20062,7 @@
 			)
 		)
 		(property "Value" "430450412"
-			(at 107.95 213.36 90)
+			(at 105.41 210.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19803,7 +20072,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:CONN-TH_4P-P3.00-S3.00_L7.4-W9.7-EH9.0"
-			(at 125.73 218.44 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19814,7 +20083,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Others_MOLEX_430450412_MOLEX-430450412_C277721.html"
-			(at 128.27 218.44 0)
+			(at 125.73 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19825,7 +20094,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 218.44 0)
+			(at 105.41 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19836,7 +20105,7 @@
 			)
 		)
 		(property "Manufacturer" "MOLEX"
-			(at 130.81 218.44 0)
+			(at 128.27 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19847,7 +20116,7 @@
 			)
 		)
 		(property "MPN" "430450412"
-			(at 133.35 218.44 0)
+			(at 130.81 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19858,7 +20127,7 @@
 			)
 		)
 		(property "LCSC Part" "C277721"
-			(at 135.89 218.44 0)
+			(at 133.35 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -5096,7 +5096,7 @@
 		)
 		(uuid "94faa5dd-4e32-4d1d-b1f1-d0a46982da82")
 	)
-	(text "Precharge Contactor: NORMALLY CLOSED\nCoil OFF = discharge path connected\nCoil ON (12 V) = discharge path open"
+	(text "Precharge Contactor: NORMALLY OPEN\nCoil OFF = precharge path open\nCoil ON (12 V) = precharge path closed"
 		(exclude_from_sim no)
 		(at 274.32 66.04 0)
 		(effects
@@ -5523,7 +5523,7 @@
 		(uuid "cd6bdd42-170a-4644-83ed-6e66796d4ef0")
 	)
 	(junction
-		(at 151.13 54.61)
+		(at 133.35 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdbb1ad0-f3ee-44c1-85ee-efb0857e5ca2")
@@ -5790,7 +5790,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 54.61) (xy 162.56 54.61)
+			(xy 144.78 33.02) (xy 153.67 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6190,7 +6190,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 154.94 54.61)
+			(xy 133.35 33.02) (xy 137.16 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6890,7 +6890,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 149.86 54.61)
+			(xy 133.35 33.02) (xy 132.08 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7540,7 +7540,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 151.13 60.96)
+			(xy 133.35 33.02) (xy 133.35 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7610,7 +7610,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 54.61) (xy 142.24 54.61)
+			(xy 123.19 33.02) (xy 124.46 33.02)
 		)
 		(stroke
 			(width 0)
@@ -8000,7 +8000,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 60.96) (xy 152.4 60.96)
+			(xy 133.35 39.37) (xy 134.62 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8239,7 +8239,7 @@
 		(uuid "7f73f2de-077e-50af-b714-2259b4483820")
 	)
 	(label "CHG_DIV"
-		(at 152.4 60.96 0)
+		(at 134.62 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8268,7 +8268,7 @@
 		)
 		(uuid "eab98f27-1d7a-5d20-9c34-8802ae6652f8")
 	)
-	(global_label "Charge_on"
+	(global_label "CHG_CONN"
 		(shape input)
 		(at 234.95 215.9 270)
 		(fields_autoplaced yes)
@@ -8280,7 +8280,7 @@
 		)
 		(uuid "0917b997-15ba-492b-a833-aa0762301a4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 228.7426 90)
+			(at 234.95 228.9848 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8364,9 +8364,9 @@
 			)
 		)
 	)
-	(global_label "CHG"
+	(global_label "CHG_RDY"
 		(shape input)
-		(at 163.83 54.61 0)
+		(at 153.67 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8376,7 +8376,7 @@
 		)
 		(uuid "2f9d9045-cb93-4d75-9fc6-fe6d60902ff1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.6857 54.61 0)
+			(at 165.1219 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,7 +8436,7 @@
 			)
 		)
 	)
-	(global_label "CHARGE_ON_12V"
+	(global_label "CHG_RDY"
 		(shape output)
 		(at 242.57 201.295 0)
 		(fields_autoplaced yes)
@@ -8448,7 +8448,7 @@
 		)
 		(uuid "5c7f8bd5-2b4c-47bb-8305-8a7d761b3342")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 261.0371 201.295 0)
+			(at 254.0219 201.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12397,7 +12397,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 140.97 54.61 0)
+		(at 123.19 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12408,7 +12408,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b7a0835-819f-417f-9798-7589eb0d6054")
 		(property "Reference" "#PWR0107"
-			(at 134.62 54.61 0)
+			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12419,7 +12419,7 @@
 			)
 		)
 		(property "Value" "GLV-"
-			(at 139.4 55.88 0)
+			(at 121.62 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12430,7 +12430,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12441,7 +12441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12452,7 +12452,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14623,7 +14623,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:R")
-		(at 158.75 54.61 90)
+		(at 140.97 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14633,7 +14633,7 @@
 		(dnp no)
 		(uuid "6a87e375-f055-426b-b355-842a0e4c607a")
 		(property "Reference" "R109"
-			(at 158.75 52.07 90)
+			(at 140.97 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14643,7 +14643,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 158.75 57.15 90)
+			(at 140.97 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14653,7 +14653,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:R0805"
-			(at 158.75 62.23 0)
+			(at 140.97 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14664,7 +14664,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_33KR-3302-1_C17633.html"
-			(at 158.75 64.77 0)
+			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14675,7 +14675,7 @@
 			)
 		)
 		(property "Description" "33KΩ (3302) ±1%"
-			(at 158.75 77.47 0)
+			(at 140.97 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14686,7 +14686,7 @@
 			)
 		)
 		(property "LCSC Part" "C17633"
-			(at 158.75 72.39 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14697,7 +14697,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 158.75 67.31 0)
+			(at 140.97 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14708,7 +14708,7 @@
 			)
 		)
 		(property "MPN" "0805W8F3302T5E"
-			(at 158.75 69.85 0)
+			(at 140.97 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20134,7 +20134,7 @@
 				)
 			)
 		)
-		(property "Value" "HVR1B12-05"
+		(property "Value" "HVR1A12-THT"
 			(at 293.37 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20144,7 +20144,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FSAE:RELAY-TH_HVR1B24-05"
+		(property "Footprint" "FSAE:RELAY-TH_HVR1A12-THT"
 			(at 293.37 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20155,7 +20155,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C52754156.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22388633.pdf"
 			(at 293.37 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -20188,7 +20188,7 @@
 				)
 			)
 		)
-		(property "MPN" "HVR1B12-05"
+		(property "MPN" "HVR1A12-THT"
 			(at 293.37 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -20199,7 +20199,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C52754156"
+		(property "LCSC Part" "C22388633"
 			(at 293.37 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20581,7 +20581,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:R")
-		(at 146.05 54.61 90)
+		(at 128.27 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20591,7 +20591,7 @@
 		(dnp no)
 		(uuid "d4393ed9-a7da-4b9c-9e58-eff34585e502")
 		(property "Reference" "R104"
-			(at 146.05 52.07 90)
+			(at 128.27 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20601,7 +20601,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 146.05 57.15 90)
+			(at 128.27 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20611,7 +20611,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:R0805"
-			(at 146.05 62.23 0)
+			(at 128.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20622,7 +20622,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
-			(at 146.05 64.77 0)
+			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20633,7 +20633,7 @@
 			)
 		)
 		(property "Description" "10KΩ (1002) ±1%"
-			(at 146.05 77.47 0)
+			(at 128.27 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20644,7 +20644,7 @@
 			)
 		)
 		(property "LCSC Part" "C17414"
-			(at 146.05 72.39 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20655,7 +20655,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 146.05 67.31 0)
+			(at 128.27 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20666,7 +20666,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 146.05 69.85 0)
+			(at 128.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
