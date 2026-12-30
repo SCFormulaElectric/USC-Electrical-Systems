@@ -1,6 +1,6 @@
 # Motherboard copper and placement reuse
 
-The integrated four-layer board retains **1,802.52 mm of unique donor routing and 106 donor vias**. This represents 99.93% of the electrically eligible local routing and 32.2% of all donor track length. The board contains 15,251.60 mm of track and 1,043 through vias. The [board verification](verification.json), [BSPD and relay ledger](donor-checks/retention.json) and [VCU ledger](vcu-retention.json) agree on SHA-256 `faafe729f89d5a33897f34749062a040adb31516dc0359a6d72662e7cb2b4e1f`. Each credited board UUID occurs once.
+The integrated four-layer board retains **1,802.52 mm of unique donor routing and 106 donor vias**. This represents 99.93% of the electrically eligible local routing and 32.2% of all donor track length. The board contains 15,251.60 mm of track and 1,043 through vias. The [board verification](verification.json), [BSPD and relay ledger](donor-checks/retention.json) and [VCU ledger](vcu-retention.json) agree on SHA-256 `0a89ac8761eaea3a8d141746b5385b58596f94fa434bbb44b4f212313a24c47f`. Each credited board UUID occurs once.
 
 ## Placement
 

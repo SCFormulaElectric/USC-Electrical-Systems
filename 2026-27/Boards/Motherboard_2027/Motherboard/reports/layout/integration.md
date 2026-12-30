@@ -1,6 +1,8 @@
 # VCU schematic integration
 
-The upstream schematic revision is `f39a04bd0a10e44e67c02d7b2a543faaad61ebd3`, checked through `origin/main` at `e33f7a1`. The starting routed design is `07202b7`. Both project trees have identical CAD sources and board files. Their existing rule profiles remain separate. The partial upstream PCB, its groups and its project settings were outside this schematic port.
+The upstream schematic revision is `f39a04bd0a10e44e67c02d7b2a543faaad61ebd3`, checked through `origin/main` at `e33f7a1`. The starting routed design is `07202b7`. Both project trees have identical CAD sources and board files. Their existing rule profiles remain separate. The merge of `e33f7a1` retains the completed board and the PE13 resolution from `905abaf`. The upstream PCB was a partial layout. Its 26 staging groups refer to different object IDs, so they remain in the upstream history. All HVBP and shared library changes were taken intact.
+
+Both projects use the upstream 0.60 mm via minimum. One /USB_VBUS land beneath U223 grew from 0.55 to 0.60 mm at X10.8 Y85.75. Its 0.30 mm drill is unchanged. All 545 placements, 5,383 track segments and 1,043 via centers match `905abaf`. The same strict checks run on the refilled board and on an independent rebuild.
 
 ## Pin assignments
 
@@ -25,7 +27,7 @@ J208 is a vertical female measurement socket. Pin 1 is GND, pin 2 is +3.3 V, pin
 
 The compatible upstream sourcing changes cover C578–C582, U202, R582–R584 and R586. Existing matching part numbers were retained. Local sourcing takes precedence for changed packages, values and circuits, including the 0805 conversions, Q250–Q253 MOSFETs and revised ADC networks. C264, C266, C267, C682 and C683 retain their existing local selections where both branches independently specified parts. Validate substitutions against the installed package before ordering.
 
-Both project exports agreed on 545 components and 1,615 numbered schematic pins. Only the two formerly unused GPIOs changed among existing pins. The [comparison with the routed parent](integration.json) checks every previous placement, physical pad and track or via by identity. All 6,302 previous copper primitives remain unchanged. The update adds 102 outer-layer segments and 22 through vias. All 36 zones were refilled. The [independent rebuild](replay.json) reproduces the component, copper, pad and connection records.
+Both project exports agreed on 545 components and 1,615 numbered schematic pins. Only the two formerly unused GPIOs changed among existing pins. The [comparison with the routed parent](integration.json) checks every previous placement, physical pad and track or via by identity. All 6,302 previous copper objects retain their identities and positions. The USB supply via is the only diameter change. The VCU update adds 102 outer-layer segments and 22 through vias. All 36 zones were refilled. The [independent rebuild](replay.json) reproduces the component, copper, pad and connection records.
 
 | Check | Main project | Strict review |
 |---|---:|---:|

@@ -368,7 +368,7 @@ for side,n,i,j in [(1,'/USB_DP',1,73),(-1,'/USB_DM',3,72)]:
  wire(n,.2,(29.69,35.75+side*.26),(29.70,35.75+side*.25),pin('U201',j))
 gv(12.84,49.75,pin('U223',2))
 # Mid-footprint ESD ground land and VBUS each get separate vias.
-g['vias'].append(['/USB_VBUS',10.8,49.75,.55,.3,'new'])
+g['vias'].append(['/USB_VBUS',10.8,49.75,.6,.3,'new'])
 wire('/USB_VBUS',.25,pin('U223',5),(10.8,49.75))
 g['vias'].append(['/USB_VBUS',4.3,49.75,.6,.3,'new'])
 wire('/USB_VBUS',.42,(4.3,49.75),(5.25,49.75))

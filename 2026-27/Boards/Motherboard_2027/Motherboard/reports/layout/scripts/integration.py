@@ -64,14 +64,22 @@ for uid, row in pads.items():
         row.update(net=expected[key], type="bidirectional")
     assert current[uid] == row, key
 copper, final = ledger("copper.csv", "uuid")
+# The upstream minimum changed the land of one existing USB supply via.
+usb = "b598a6ce-dfde-4cdd-80da-949210c7295b"
+assert copper[usb]["net"] == "/USB_VBUS" and copper[usb]["layer"] == "via"
+assert copper[usb]["width_mm"] == "0.55" and copper[usb]["drill_mm"] == "0.3"
 for uid, row in copper.items():
-    assert final[uid] == row, uid
+    expected_row = dict(row, width_mm="0.6") if uid == usb else row
+    assert final[uid] == expected_row, uid
+for project in [Path("Motherboard.kicad_pro"), review / "Motherboard.kicad_pro"]:
+    assert json.loads(project.read_text())["board"]["design_settings"]["rules"]["min_via_diameter"] == 0.6
 added = [final[uid] for uid in final.keys() - copper.keys()]
 assert all(t["net"] in expected.values() and t["layer"] in ("F.Cu", "B.Cu", "via") for t in added)
 counts = {l: sum(t["layer"] == l for t in added) for l in ("F.Cu", "B.Cu", "via")}
 result = dict(parent=base, board_sha256=after["board_sha256"], copies_match=True,
               original_placements_retained=len(parts), original_pads_retained=len(pads),
               added_parts=sorted(updated.keys() - parts.keys()), original_copper_retained=len(copper),
+              resized_via=dict(uuid=usb, old_mm=0.55, new_mm=0.60, drill_mm=0.30),
               added_copper=counts, added_trace_mm=round(sum(float(t["length_mm"]) for t in added), 3),
               changed_existing_pins={r + "." + p: new[r, p] for r, p in old if new[r, p] != old[r, p]})
 (layout / "integration.json").write_text(json.dumps(result, indent=2) + "\n")

@@ -1213,14 +1213,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "FSAE:HVR1B12-05"
+		(symbol "FSAE:HVR1A12-THT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 11.43 0)
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1229,8 +1229,8 @@
 					)
 				)
 			)
-			(property "Value" "HVR1B12-05"
-				(at 0 -11.43 0)
+			(property "Value" "HVR1A12-THT"
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1239,8 +1239,8 @@
 					)
 				)
 			)
-			(property "Footprint" "FSAE:RELAY-TH_HVR1B24-05"
-				(at 0 -13.97 0)
+			(property "Footprint" "FSAE:RELAY-TH_HVR1A12-THT"
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1250,8 +1250,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C52754156.pdf"
-				(at 0 -16.51 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C22388633.pdf"
+				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1273,7 +1273,7 @@
 				)
 			)
 			(property "Manufacturer" "MiRelay(米高莱)"
-				(at 0 -19.05 0)
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1283,8 +1283,8 @@
 					)
 				)
 			)
-			(property "MPN" "HVR1B12-05"
-				(at 0 -21.59 0)
+			(property "MPN" "HVR1A12-THT"
+				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1294,8 +1294,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C52754156"
-				(at 0 -24.13 0)
+			(property "LCSC Part" "C22388633"
+				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1305,21 +1305,10 @@
 					)
 				)
 			)
-			(symbol "HVR1B12-05_0_1"
-				(rectangle
-					(start -7.62 8.13)
-					(end 7.62 -8.89)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
+			(symbol "HVR1A12-THT_0_1"
 				(polyline
 					(pts
-						(xy -5.08 2.29) (xy -5.08 5.59) (xy -7.62 5.59)
+						(xy -9.4 -5.08) (xy -9.4 0) (xy -1.78 0) (xy 0.76 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1330,21 +1319,9 @@
 					)
 				)
 				(arc
-					(start -5.08 2.29)
-					(mid -4.06 1.27)
-					(end -5.08 0.25)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -3.81) (xy -5.08 -6.35) (xy -7.62 -6.35)
-					)
+					(start -3.83 4.95)
+					(mid -5.0911 3.97)
+					(end -6.32 4.99)
 					(stroke
 						(width 0)
 						(type default)
@@ -1354,9 +1331,9 @@
 					)
 				)
 				(arc
-					(start -5.08 0.25)
-					(mid -4.06 -0.76)
-					(end -5.08 -1.78)
+					(start -1.28 5)
+					(mid -2.5258 3.96)
+					(end -3.78 4.99)
 					(stroke
 						(width 0)
 						(type default)
@@ -1366,9 +1343,9 @@
 					)
 				)
 				(arc
-					(start -5.08 -1.78)
-					(mid -4.06 -2.79)
-					(end -5.08 -3.81)
+					(start 1.25 4.92)
+					(mid -0.0112 3.93)
+					(end -1.24 4.96)
 					(stroke
 						(width 0)
 						(type default)
@@ -1377,21 +1354,10 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 2.54 -1.27)
-					(radius 0.64)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -6.35) (xy 2.54 -1.27)
-					)
+				(arc
+					(start 3.81 5.08)
+					(mid 2.6116 3.9202)
+					(end 1.3 4.95)
 					(stroke
 						(width 0)
 						(type default)
@@ -1402,7 +1368,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 6.35) (xy 2.54 6.35) (xy 2.54 1.27) (xy 0 -1.27)
+						(xy 8.38 -2.54) (xy 8.38 -5.59)
 					)
 					(stroke
 						(width 0)
@@ -1414,7 +1380,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 -6.35) (xy 2.54 -6.35)
+						(xy 8.38 -2.54) (xy 8.38 0) (xy 0.76 0)
 					)
 					(stroke
 						(width 0)
@@ -1425,7 +1391,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -6.35 0)
+					(at -8.89 -10.16 90)
 					(length 5.08)
 					(name "1"
 						(effects
@@ -1443,7 +1409,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 5.08 0)
+					(at 8.89 -10.16 90)
 					(length 5.08)
 					(name "2"
 						(effects
@@ -1461,7 +1427,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 12.7 6.35 180)
+					(at 3.81 10.16 270)
 					(length 5.08)
 					(name "3"
 						(effects
@@ -1479,7 +1445,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 12.7 -6.35 180)
+					(at -6.35 10.16 270)
 					(length 5.08)
 					(name "4"
 						(effects
@@ -5096,7 +5062,7 @@
 		)
 		(uuid "94faa5dd-4e32-4d1d-b1f1-d0a46982da82")
 	)
-	(text "Precharge Contactor: NORMALLY CLOSED\nCoil OFF = discharge path connected\nCoil ON (12 V) = discharge path open"
+	(text "Precharge Contactor: NORMALLY OPEN\nCoil OFF = precharge path open\nCoil ON (12 V) = precharge path closed"
 		(exclude_from_sim no)
 		(at 274.32 66.04 0)
 		(effects
@@ -5235,7 +5201,7 @@
 	)
 	(text "COIL FLYBACK CLAMP"
 		(exclude_from_sim no)
-		(at 251.46 85.09 0)
+		(at 251.46 86.36 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -5451,6 +5417,12 @@
 		(uuid "73a493ee-a409-4913-90ac-987b160ed936")
 	)
 	(junction
+		(at 280.67 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "741e0c70-34af-486e-8cb8-663fecba2f0d")
+	)
+	(junction
 		(at 148.59 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5493,10 +5465,10 @@
 		(uuid "a5323ec2-613f-4e6a-9b02-db07b3286c96")
 	)
 	(junction
-		(at 280.67 80.01)
+		(at 280.67 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a98b0be4-6468-45fe-8cd4-078c32ad72b6")
+		(uuid "ba6d9841-6bf3-4ae9-96de-740730c7c33d")
 	)
 	(junction
 		(at 294.64 120.65)
@@ -5523,16 +5495,10 @@
 		(uuid "cd6bdd42-170a-4644-83ed-6e66796d4ef0")
 	)
 	(junction
-		(at 151.13 54.61)
+		(at 133.35 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdbb1ad0-f3ee-44c1-85ee-efb0857e5ca2")
-	)
-	(junction
-		(at 280.67 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce018bad-de5d-45cd-9fe6-63a4b25636c8")
 	)
 	(junction
 		(at 173.99 143.51)
@@ -5790,7 +5756,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 54.61) (xy 162.56 54.61)
+			(xy 144.78 33.02) (xy 153.67 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6190,7 +6156,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 154.94 54.61)
+			(xy 133.35 33.02) (xy 137.16 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6590,16 +6556,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 80.01) (xy 280.67 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ea7b798-702d-4705-b379-2ee9384d412b")
-	)
-	(wire
-		(pts
 			(xy 40.64 55.88) (xy 57.15 55.88)
 		)
 		(stroke
@@ -6890,7 +6846,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 149.86 54.61)
+			(xy 133.35 33.02) (xy 132.08 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7030,6 +6986,16 @@
 	)
 	(wire
 		(pts
+			(xy 303.53 78.74) (xy 306.07 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82c134e7-87c1-4d8d-af73-13ce169765ed")
+	)
+	(wire
+		(pts
 			(xy 100.965 132.08) (xy 104.14 132.08)
 		)
 		(stroke
@@ -7050,7 +7016,7 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 91.44) (xy 328.93 91.44)
+			(xy 303.53 96.52) (xy 326.39 96.52)
 		)
 		(stroke
 			(width 0)
@@ -7440,16 +7406,6 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 80.01) (xy 280.67 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b075965b-b76c-4735-ac51-26ddab013c53")
-	)
-	(wire
-		(pts
 			(xy 148.59 151.13) (xy 144.78 151.13)
 		)
 		(stroke
@@ -7540,7 +7496,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 151.13 60.96)
+			(xy 133.35 33.02) (xy 133.35 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7590,6 +7546,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 91.44) (xy 283.21 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c691428b-2c3d-46dd-8d2e-8339f0dab6f4")
+	)
+	(wire
+		(pts
 			(xy 224.79 201.295) (xy 224.79 208.915)
 		)
 		(stroke
@@ -7610,7 +7576,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 54.61) (xy 142.24 54.61)
+			(xy 123.19 33.02) (xy 124.46 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7687,6 +7653,16 @@
 			(type default)
 		)
 		(uuid "cd151121-b7b7-434f-a33a-118ce41d6aa2")
+	)
+	(wire
+		(pts
+			(xy 280.67 81.28) (xy 283.21 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf41984f-2254-4086-8b7a-494611d77d93")
 	)
 	(wire
 		(pts
@@ -8000,13 +7976,23 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 60.96) (xy 152.4 60.96)
+			(xy 133.35 39.37) (xy 134.62 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f191a439-7b10-5c9e-a2fc-cf29aefa04a7")
+	)
+	(wire
+		(pts
+			(xy 274.32 81.28) (xy 280.67 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1efd62d-5224-435e-ac1f-4d8f375ed182")
 	)
 	(wire
 		(pts
@@ -8239,7 +8225,7 @@
 		(uuid "7f73f2de-077e-50af-b714-2259b4483820")
 	)
 	(label "CHG_DIV"
-		(at 152.4 60.96 0)
+		(at 134.62 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8268,7 +8254,7 @@
 		)
 		(uuid "eab98f27-1d7a-5d20-9c34-8802ae6652f8")
 	)
-	(global_label "Charge_on"
+	(global_label "CHG_CONN"
 		(shape input)
 		(at 234.95 215.9 270)
 		(fields_autoplaced yes)
@@ -8280,7 +8266,7 @@
 		)
 		(uuid "0917b997-15ba-492b-a833-aa0762301a4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 228.7426 90)
+			(at 234.95 228.9848 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8364,9 +8350,9 @@
 			)
 		)
 	)
-	(global_label "CHG"
+	(global_label "CHG_RDY"
 		(shape input)
-		(at 163.83 54.61 0)
+		(at 153.67 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8376,7 +8362,7 @@
 		)
 		(uuid "2f9d9045-cb93-4d75-9fc6-fe6d60902ff1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.6857 54.61 0)
+			(at 165.1219 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,7 +8422,7 @@
 			)
 		)
 	)
-	(global_label "CHARGE_ON_12V"
+	(global_label "CHG_RDY"
 		(shape output)
 		(at 242.57 201.295 0)
 		(fields_autoplaced yes)
@@ -8448,7 +8434,7 @@
 		)
 		(uuid "5c7f8bd5-2b4c-47bb-8305-8a7d761b3342")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 261.0371 201.295 0)
+			(at 254.0219 201.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8606,7 +8592,7 @@
 	)
 	(global_label "SDCin"
 		(shape input)
-		(at 274.32 80.01 180)
+		(at 274.32 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8616,7 +8602,7 @@
 		)
 		(uuid "b1d9b91d-1b20-4b0e-9006-53069070c8f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.8315 80.01 0)
+			(at 265.8315 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12397,7 +12383,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 140.97 54.61 0)
+		(at 123.19 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12408,7 +12394,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b7a0835-819f-417f-9798-7589eb0d6054")
 		(property "Reference" "#PWR0107"
-			(at 134.62 54.61 0)
+			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12419,7 +12405,7 @@
 			)
 		)
 		(property "Value" "GLV-"
-			(at 139.4 55.88 0)
+			(at 121.62 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12430,7 +12416,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12441,7 +12427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12452,7 +12438,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 54.61 0)
+			(at 123.19 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14421,6 +14407,126 @@
 		)
 	)
 	(symbol
+		(lib_id "FSAE:HVR1A12-THT")
+		(at 293.37 87.63 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64a04301-f707-4442-9059-52101a6a7e95")
+		(property "Reference" "U1"
+			(at 293.625 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HVR1A12-THT"
+			(at 293.625 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE:RELAY-TH_HVR1A12-THT"
+			(at 311.15 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22388633.pdf"
+			(at 313.69 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MiRelay(米高莱)"
+			(at 316.23 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HVR1A12-THT"
+			(at 318.77 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22388633"
+			(at 321.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "3b1a0211-1217-4830-a066-19a9f3dbf1b7")
+		)
+		(pin "3"
+			(uuid "e6ea7a0e-f421-409a-8f37-5d4880cd2d63")
+		)
+		(pin "2"
+			(uuid "a79777b6-e494-4ae6-9f7e-65d144a95be4")
+		)
+		(pin "1"
+			(uuid "111e137d-0567-411f-8dea-3fe25dc6c96e")
+		)
+		(instances
+			(project "Motherboard_HVBP_2027"
+				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b/1e3d8c96-322e-4cf3-a126-30bf971fcccb"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 137.16 232.41 0)
 		(unit 1)
@@ -14623,7 +14729,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:R")
-		(at 158.75 54.61 90)
+		(at 140.97 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14633,7 +14739,7 @@
 		(dnp no)
 		(uuid "6a87e375-f055-426b-b355-842a0e4c607a")
 		(property "Reference" "R109"
-			(at 158.75 52.07 90)
+			(at 140.97 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14643,7 +14749,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 158.75 57.15 90)
+			(at 140.97 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14653,7 +14759,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:R0805"
-			(at 158.75 62.23 0)
+			(at 140.97 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14664,7 +14770,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_33KR-3302-1_C17633.html"
-			(at 158.75 64.77 0)
+			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14675,7 +14781,7 @@
 			)
 		)
 		(property "Description" "33KΩ (3302) ±1%"
-			(at 158.75 77.47 0)
+			(at 140.97 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14686,7 +14792,7 @@
 			)
 		)
 		(property "LCSC Part" "C17633"
-			(at 158.75 72.39 0)
+			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14697,7 +14803,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 158.75 67.31 0)
+			(at 140.97 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14708,7 +14814,7 @@
 			)
 		)
 		(property "MPN" "0805W8F3302T5E"
-			(at 158.75 69.85 0)
+			(at 140.97 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19726,7 +19832,7 @@
 	)
 	(symbol
 		(lib_id "power:HT")
-		(at 328.93 91.44 270)
+		(at 326.39 96.52 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19736,7 +19842,7 @@
 		(dnp no)
 		(uuid "bbbc8499-5b4d-44a3-8dbf-fd6101e83396")
 		(property "Reference" "#PWR0225"
-			(at 328.93 91.44 0)
+			(at 326.39 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19747,7 +19853,7 @@
 			)
 		)
 		(property "Value" "POST_HV+"
-			(at 336.55 91.44 90)
+			(at 334.01 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19757,7 +19863,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 328.93 91.44 0)
+			(at 326.39 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19768,7 +19874,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 91.44 0)
+			(at 326.39 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19779,7 +19885,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"HT\""
-			(at 328.93 91.44 0)
+			(at 326.39 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20108,124 +20214,6 @@
 			(project "Precharge_2027"
 				(path "/8c3ced22-9a25-46a3-83b9-5a5624b3f3cb"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "FSAE:HVR1B12-05")
-		(at 293.37 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c8631d97-4a85-4b3c-9b13-a20079839f5a")
-		(property "Reference" "U1"
-			(at 293.37 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HVR1B12-05"
-			(at 293.37 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "FSAE:RELAY-TH_HVR1B24-05"
-			(at 293.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C52754156.pdf"
-			(at 293.37 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 293.37 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MiRelay(米高莱)"
-			(at 293.37 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HVR1B12-05"
-			(at 293.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C52754156"
-			(at 293.37 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "008261b9-8e73-47c5-a861-59b6da5603ce")
-		)
-		(pin "1"
-			(uuid "ecc03fe0-c7f1-471e-a363-47b969ffcf97")
-		)
-		(pin "2"
-			(uuid "1a816e30-86a8-49f5-8bd6-3b0022ca973d")
-		)
-		(pin "4"
-			(uuid "945ce751-e13c-48a2-aabf-e31460590ec1")
-		)
-		(instances
-			(project "Motherboard_HVBP_2027"
-				(path "/4ff21ae7-b543-46b1-a138-9367a215c67b/1e3d8c96-322e-4cf3-a126-30bf971fcccb"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -20581,7 +20569,7 @@
 	)
 	(symbol
 		(lib_id "FSAE:R")
-		(at 146.05 54.61 90)
+		(at 128.27 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20591,7 +20579,7 @@
 		(dnp no)
 		(uuid "d4393ed9-a7da-4b9c-9e58-eff34585e502")
 		(property "Reference" "R104"
-			(at 146.05 52.07 90)
+			(at 128.27 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20601,7 +20589,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 146.05 57.15 90)
+			(at 128.27 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20611,7 +20599,7 @@
 			)
 		)
 		(property "Footprint" "FSAE:R0805"
-			(at 146.05 62.23 0)
+			(at 128.27 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20622,7 +20610,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
-			(at 146.05 64.77 0)
+			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20633,7 +20621,7 @@
 			)
 		)
 		(property "Description" "10KΩ (1002) ±1%"
-			(at 146.05 77.47 0)
+			(at 128.27 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20644,7 +20632,7 @@
 			)
 		)
 		(property "LCSC Part" "C17414"
-			(at 146.05 72.39 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20655,7 +20643,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 146.05 67.31 0)
+			(at 128.27 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20666,7 +20654,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 146.05 69.85 0)
+			(at 128.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

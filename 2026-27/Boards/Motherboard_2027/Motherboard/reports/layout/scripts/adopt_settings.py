@@ -12,7 +12,9 @@ strict=L/'matched'/pro.name
 if sha(pro)==v['project_sha256']:raise SystemExit('Strict settings already active.')
 def preflight():
  require(not list(root.glob('~Motherboard*.lck')),'KiCad session still open. Preserve any edits and close it before adopting settings.')
- require(sha(pro)==sha(L/'baseline/original.kicad_pro'),'Live project changed. Review the project diff manually.')
+ expected=(L/'baseline/original.kicad_pro').read_bytes().replace(
+  b'"min_via_diameter": 0.5,', b'"min_via_diameter": 0.6,')
+ require(pro.read_bytes()==expected,'Live project changed. Review the project diff manually.')
  require(sha(strict)==v['project_sha256'],'Settings snapshot changed.')
  for f,d in {**v['sources'],'Motherboard.kicad_pcb':v['board_sha256'],'Motherboard.kicad_dru':v['rules_sha256']}.items():
   require(sha(root/f)==d,'Review changes before adopting settings in '+f)
@@ -21,4 +23,4 @@ with tempfile.NamedTemporaryFile(dir=root,delete=False) as tmp:tmp.write(strict.
 os.chmod(tmp.name,pro.stat().st_mode & 0o777)
 preflight()
 os.replace(tmp.name,pro)
-print('Applied verified classes and strict checks. Prior project is in reports/layout/baseline/original.kicad_pro.')
+print('Applied verified classes and strict checks. The historical baseline in reports/layout/baseline/original.kicad_pro predates the 0.60 mm via minimum.')

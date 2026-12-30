@@ -74,7 +74,7 @@ for t in b.GetTracks():
  n=t.GetNetname();assert n in reached
  if t.GetClass()=='PCB_VIA':
   l='via';x,y=xy(t.GetPosition());r=t.GetDrillValue()/2e6;w=t.GetWidth(0)/1e6;d=0
-  assert r>=.15 and w/2-r>=.099999 and t.TopLayer()==0 and t.BottomLayer()==2
+  assert w>=.6 and r>=.15 and w/2-r>=.099999 and t.TopLayer()==0 and t.BottomLayer()==2
   for ref,num,sh,(a,b0,c,d0) in top:
    if a-r<=x<=c+r and b0-r<=y<=d0+r and sh.Collide(t.GetPosition(),mm(r)):hits.append([n,x,y,ref,num])
  else:
@@ -92,6 +92,8 @@ assert not d['unconnected_items'] and not d['ignored_checks']
 assert not any(v['severity']=='error' for v in d['violations']+d['schematic_parity'])
 assert all(v['type']=='footprint_filters_mismatch' for v in d['schematic_parity'])
 orig=book(B/'original.kicad_pro');now=book('Motherboard.kicad_pro')
+# The only project constraint changed since the empty-board baseline.
+orig['board']['design_settings']['rules']['min_via_diameter']=0.6
 for k in ['rules','drc_exclusions']:assert orig['board']['design_settings'][k]==now['board']['design_settings'][k]
 assert orig['net_settings']['classes'][0]==now['net_settings']['classes'][0]
 assert now['erc']==orig['erc']
