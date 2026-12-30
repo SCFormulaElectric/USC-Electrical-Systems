@@ -1,0 +1,2127 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4ae27451-f5c7-55de-bcf9-e530078b46e4")
+	(paper "A4")
+	(title_block (title "Cooling Control") (company "USC Formula SAE") (rev "Integration"))
+	(lib_symbols
+	(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Device:Polyfuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at -2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*polyfuse* *PTC*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Polyfuse_0_1"
+			(polyline
+				(pts
+					(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.762 2.54)
+				(end 0.762 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Polyfuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Transistor_FET:AO3400A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3400A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:D_0603WAF1001T5E"
+ (pin_numbers (hide yes))
+			(pin_names (hide yes)
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF1001T5E"
+				(at 0 -3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C21190"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "0603WAF1001T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "0603WAF1001T5E C21190 R0603 UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0603WAF1001T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:D_CC0603KRX7R9BB104"
+ (pin_numbers (hide yes))
+			(pin_names (hide yes)
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CC0603KRX7R9BB104"
+				(at 0 -2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C14663"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "CC0603KRX7R9BB104"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C0603 C14663 CC0603KRX7R9BB104 YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_CC0603KRX7R9BB104_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:D_PSM712-LF-T7"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 7.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PSM712-LF-T7"
+				(at 0 -7.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCImport:PSM712-LF-T7"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/139341.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PSM712-LF-T7; SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR; PROTEK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C32677"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "PROTEK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "PSM712-LF-T7"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C32677 PROTEK PSM712-LF-T7 SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_PSM712-LF-T7_0_1"
+				(polyline
+					(pts
+						(xy -5.588 3.302) (xy -5.08 3.302) (xy -5.08 7.112) (xy -4.318 7.112)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.588 -6.858) (xy -5.08 -6.858) (xy -5.08 -3.048) (xy -4.318 -3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 6.604) (xy -5.08 5.08) (xy -2.54 3.302) (xy -2.54 6.604)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -1.016 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.556) (xy -5.08 -5.08) (xy -2.54 -6.858) (xy -2.54 -3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy -1.016 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 3.556) (xy 1.524 5.08) (xy -1.016 6.858) (xy -1.016 3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -6.604) (xy 1.524 -5.08) (xy -1.016 -3.302) (xy -1.016 -6.604)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 5.08) (xy 6.35 5.08) (xy 6.35 -5.08) (xy 1.524 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 6.858) (xy 1.524 6.858) (xy 1.524 3.048) (xy 0.762 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -3.302) (xy 1.524 -3.302) (xy 1.524 -7.112) (xy 0.762 -7.112)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -8.89 5.08 0)
+					(length 3.81)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -5.08 0)
+					(length 3.81)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:D_RT0603BRD0710KL"
+ (pin_numbers (hide yes))
+			(pin_names (hide yes)
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RT0603BRD0710KL"
+				(at 0 -3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCImport:RT0603BRD0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RT0603BRD0710KL; R0603; YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C95204"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "RT0603BRD0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C95204 R0603 RT0603BRD0710KL YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_RT0603BRD0710KL_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:V_R_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names (hide yes)
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "V_R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "V_R_US_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Cooling Control"
+		(exclude_from_sim no) (at 19.05 22.86 0) (effects (font (size 3.1 3.1) (bold yes)) (justify left bottom)) (uuid "7d412178-afae-4503-af23-1f5df54737ca")
+	)
+	(text "Motherboard 2027     /     Coolant sensing and pump command"
+		(exclude_from_sim no) (at 168.91 22.86 0) (effects (font (size 1.55 1.55) (bold yes)) (justify left bottom)) (uuid "76dd5bf9-a101-45c4-aa71-86cba06f6a48")
+	)
+	(rectangle
+		(start 19.05 30.48) (end 157.48 101.6) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "19674101-6456-455d-96fb-a5a568069c7b")
+	)
+	(text "01    Coolant temperature     /     GE-1935 NTC"
+		(exclude_from_sim no) (at 30.48 36.83 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "00da7eb0-8e90-46e0-a44a-23572da5584b")
+	)
+	(text "ADS8688     /     0–5.12 V"
+		(exclude_from_sim no) (at 116.84 36.83 0) (effects (font (size 1.18 1.18)) (justify left bottom)) (uuid "4705af12-ada7-47f2-9a86-5be259357cf2")
+	)
+	(text "AIN6    /    J301.27"
+		(exclude_from_sim no) (at 33.02 45.72 0) (effects (font (size 1.36 1.36) (bold yes)) (justify left bottom)) (uuid "17df55d9-1df5-468a-bd09-81ccf28d2c5b")
+	)
+	(text "Return    J301.28    GND"
+		(exclude_from_sim no) (at 33.02 62.23 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "d18b96c0-5423-4187-8d00-dde6202f4101")
+	)
+	(hierarchical_label "Temp_Sense_1"
+		(shape passive) (at 58.42 54.61 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid "c69b0ebb-890c-4a31-9aed-53b56c848729")
+	)
+	(wire
+		(pts (xy 58.42 54.61) (xy 63.5 54.61)) (stroke (width 0) (type default)) (uuid "1a8cda0f-3a40-460a-ad2e-39486d35ece8")
+	)
+	(junction
+		(at 63.5 54.61) (diameter 0.65) (color 0 0 0 0) (uuid "5a0eb49a-eca8-48d8-8a88-52a679601c42")
+	)
+	(wire
+		(pts (xy 63.5 54.61) (xy 76.2 54.61)) (stroke (width 0) (type default)) (uuid "eae1a7b4-7468-4150-8f20-044d3e98e977")
+	)
+	(symbol
+		(lib_id "VCU_2027:D_0603WAF1001T5E") (at 81.28 54.61 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "90300129-e325-4b24-8492-741e3262b854")
+		(property "Reference" "R571" (at 81.28 48.895 0) (effects (font (size 1.13 1.13))))
+		(property "Value" "1k" (at 81.28 51.3715 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 81.28 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "dee15de0-8e9f-483c-9957-4c3394ffdcc1"))
+		(pin "2" (uuid "6f4ed2cd-c19a-4a32-ad78-ac6ba9b93ce5"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R571") (unit 1))))
+	)
+	(symbol
+		(lib_id "VCU_2027:D_RT0603BRD0710KL") (at 63.5 46.99 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "f2f9ade3-1112-4aed-a722-09b2c1a3e75f")
+		(property "Reference" "R579" (at 66.04 45.72 90) (effects (font (size 1.13 1.13)) (justify right)))
+		(property "Value" "10k 0.1%" (at 66.04 48.1965 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RT0805BRD0710KL_C110775.pdf" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±0.1% 125 mW 0805" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C110775" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "RT0805BRD0710KL" (at 63.5 46.99 90) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "1da4de53-284b-4165-9e4d-88a1b66f7fe9"))
+		(pin "2" (uuid "afc4445b-cb32-4612-9eba-f77b8a71a923"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R579") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 52.07) (xy 63.5 54.61)) (stroke (width 0) (type default)) (uuid "1d270b8b-cc89-45d4-87ec-9b017213aa13")
+	)
+	(wire
+		(pts (xy 63.5 41.91) (xy 63.5 40.64)) (stroke (width 0) (type default)) (uuid "9c1654a6-9287-48ea-8bef-feaf93f2bb25")
+	)
+	(hierarchical_label "REF_5V"
+		(shape input) (at 63.5 40.64 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "595015a8-1708-4463-940c-00176ede5043")
+	)
+	(wire
+		(pts (xy 86.36 54.61) (xy 100.33 54.61)) (stroke (width 0) (type default)) (uuid "a37e88c4-6691-4b99-a297-82d765c54e32")
+	)
+	(junction
+		(at 100.33 54.61) (diameter 0.65) (color 0 0 0 0) (uuid "5bd56f73-6aaf-437d-bd43-3686a943a916")
+	)
+	(wire
+		(pts (xy 100.33 54.61) (xy 105.41 54.61)) (stroke (width 0) (type default)) (uuid "3888aa59-dccf-4894-afe7-a61cc09a2899")
+	)
+	(hierarchical_label "ADC_AIN6"
+		(shape output) (at 105.41 54.61 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "c4c65a99-d0ec-4ab7-a775-b1496ba84411")
+	)
+	(symbol
+		(lib_id "VCU_2027:D_CC0603KRX7R9BB104") (at 100.33 62.23 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "2f00734e-9fc9-4fe5-9ee0-fc972caf5c16")
+		(property "Reference" "C579" (at 102.87 60.96 90) (effects (font (size 1.13 1.13)) (justify left)))
+		(property "Value" "100nF" (at 102.87 63.4365 90) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0805KRX7R9BB104_C49678.pdf" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "100nF 50V X7R ±10% 0805" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C49678" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CC0805KRX7R9BB104" (at 100.33 62.23 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "5760501d-fc26-4f04-8e93-0466c2e7883e"))
+		(pin "2" (uuid "a6d699fe-6a1e-4457-a6c5-f9411858fb80"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "C579") (unit 1))))
+	)
+	(wire
+		(pts (xy 100.33 54.61) (xy 100.33 57.15)) (stroke (width 0) (type default)) (uuid "f232e227-ff83-4b8f-b283-ae410c963a16")
+	)
+	(wire
+		(pts (xy 100.33 67.31) (xy 100.33 68.58)) (stroke (width 0) (type default)) (uuid "210e5e11-c4fe-4571-949d-c58d35646b11")
+	)
+	(wire
+		(pts (xy 100.33 68.58) (xy 95.25 68.58)) (stroke (width 0) (type default)) (uuid "285c1b69-5e28-4751-98e8-1f320534808c")
+	)
+	(label "GND"
+		(at 95.25 68.58 180) (effects (font (size 1.08 1.08)) (justify right bottom)) (uuid "b0c14549-8c1c-477e-baea-2fd1643a7496")
+	)
+	(text "AIN7    /    J301.29"
+		(exclude_from_sim no) (at 33.02 74.93 0) (effects (font (size 1.36 1.36) (bold yes)) (justify left bottom)) (uuid "28611381-ae30-4df4-a388-a493bdc73b2a")
+	)
+	(text "Return    J301.30    GND"
+		(exclude_from_sim no) (at 33.02 91.44 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "07da4e54-a235-4862-88cf-729be88bf901")
+	)
+	(hierarchical_label "Temp_Sense_2"
+		(shape passive) (at 58.42 83.82 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid "90f97558-97d9-4250-89d5-46b25d5ddab2")
+	)
+	(wire
+		(pts (xy 58.42 83.82) (xy 63.5 83.82)) (stroke (width 0) (type default)) (uuid "5b0036d4-7b8e-4e75-84ad-62001f2c239d")
+	)
+	(junction
+		(at 63.5 83.82) (diameter 0.65) (color 0 0 0 0) (uuid "6c87703a-919e-48f0-b1a7-dc41ae8483e2")
+	)
+	(wire
+		(pts (xy 63.5 83.82) (xy 76.2 83.82)) (stroke (width 0) (type default)) (uuid "80edc1c8-9a60-4d91-85cd-2a800031f2c9")
+	)
+	(symbol
+		(lib_id "VCU_2027:D_0603WAF1001T5E") (at 81.28 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "f7cb9360-4dfd-4a03-b7f0-7863deb2f875")
+		(property "Reference" "R572" (at 81.28 78.105 0) (effects (font (size 1.13 1.13))))
+		(property "Value" "1k" (at 81.28 80.5815 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 81.28 83.82 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "136c1c6b-a522-40ba-8744-5a550a03f2e3"))
+		(pin "2" (uuid "052506da-6aab-477b-88ea-f88859b2fe77"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R572") (unit 1))))
+	)
+	(symbol
+		(lib_id "VCU_2027:D_RT0603BRD0710KL") (at 63.5 76.2 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "4a3bed7b-5183-4fc2-8065-cf59d6a157db")
+		(property "Reference" "R580" (at 66.04 74.93 90) (effects (font (size 1.13 1.13)) (justify right)))
+		(property "Value" "10k 0.1%" (at 66.04 77.4065 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RT0805BRD0710KL_C110775.pdf" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±0.1% 125 mW 0805" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C110775" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "RT0805BRD0710KL" (at 63.5 76.2 90) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "8c51e6c3-aee6-4747-83d4-19711ff0860a"))
+		(pin "2" (uuid "6e229a58-2b07-48c6-bbbc-74e952dae609"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R580") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 81.28) (xy 63.5 83.82)) (stroke (width 0) (type default)) (uuid "2952db76-b186-4195-b627-0761f139ea13")
+	)
+	(wire
+		(pts (xy 63.5 71.12) (xy 63.5 69.85)) (stroke (width 0) (type default)) (uuid "b30c815a-0535-40c9-bbdc-8b4b79e15683")
+	)
+	(label "REF_5V"
+		(at 63.5 69.85 0) (effects (font (size 1.08 1.08)) (justify left bottom)) (uuid "be54d98e-8ad3-402d-b778-e458764d2ea6")
+	)
+	(wire
+		(pts (xy 86.36 83.82) (xy 100.33 83.82)) (stroke (width 0) (type default)) (uuid "c52a0b3e-7934-4adf-8266-7b90233ee347")
+	)
+	(junction
+		(at 100.33 83.82) (diameter 0.65) (color 0 0 0 0) (uuid "2001e175-fa83-4a9d-9529-f89aac8fff35")
+	)
+	(wire
+		(pts (xy 100.33 83.82) (xy 105.41 83.82)) (stroke (width 0) (type default)) (uuid "5fb10e97-663b-4459-ab81-b82e30ab341b")
+	)
+	(hierarchical_label "ADC_AIN7"
+		(shape output) (at 105.41 83.82 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "16470691-3235-4cb5-839d-b646da364a9d")
+	)
+	(symbol
+		(lib_id "VCU_2027:D_CC0603KRX7R9BB104") (at 100.33 91.44 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "8f2de890-93ea-4716-8985-bc6f2000adc5")
+		(property "Reference" "C580" (at 102.87 90.17 90) (effects (font (size 1.13 1.13)) (justify left)))
+		(property "Value" "100nF" (at 102.87 92.6465 90) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0805KRX7R9BB104_C49678.pdf" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "100nF 50V X7R ±10% 0805" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C49678" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CC0805KRX7R9BB104" (at 100.33 91.44 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "b8b964a2-e243-4b92-aa69-243a68ff8dee"))
+		(pin "2" (uuid "3014462a-0367-46f1-baf9-793388c111fa"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "C580") (unit 1))))
+	)
+	(wire
+		(pts (xy 100.33 83.82) (xy 100.33 86.36)) (stroke (width 0) (type default)) (uuid "ee891855-63d6-4871-bbbf-8b82b193f994")
+	)
+	(wire
+		(pts (xy 100.33 96.52) (xy 100.33 97.79)) (stroke (width 0) (type default)) (uuid "72016e29-4371-48c1-ae34-2684db4820d6")
+	)
+	(wire
+		(pts (xy 100.33 97.79) (xy 95.25 97.79)) (stroke (width 0) (type default)) (uuid "3f5c554e-9712-4295-adc3-39db5967996c")
+	)
+	(label "GND"
+		(at 95.25 97.79 180) (effects (font (size 1.08 1.08)) (justify right bottom)) (uuid "e65d0688-508b-497a-9da7-2741751dc968")
+	)
+	(symbol
+		(lib_id "VCU_2027:D_PSM712-LF-T7") (at 129.54 68.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "d0419079-801b-4275-8c3e-359e06fb5502")
+		(property "Reference" "D514" (at 129.54 58.42 0) (effects (font (size 1.13 1.13))))
+		(property "Value" "PSM712" (at 129.54 60.8965 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "VCU_2027:PSM712-LF-T7" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://item.szlcsc.com/139341.html" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "PSM712-LF-T7; SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR; PROTEK" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C32677" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "PROTEK" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "PSM712-LF-T7" (at 129.54 68.58 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "96632e31-db66-4e8e-8afa-3319e20acee2"))
+		(pin "2" (uuid "94800443-17da-4fe0-95b6-6d7fd054831d"))
+		(pin "3" (uuid "760f7c8f-8495-4b78-b6a3-d06c7ce1e922"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "D514") (unit 1))))
+	)
+	(wire
+		(pts (xy 120.65 63.5) (xy 118.11 63.5)) (stroke (width 0) (type default)) (uuid "ae5332c7-9964-427c-963d-e912ad5da5c2")
+	)
+	(label "ADC_AIN6"
+		(at 118.11 63.5 180) (effects (font (size 1.08 1.08)) (justify right bottom)) (uuid "78729f42-26f1-4ba8-a673-a07388583f03")
+	)
+	(wire
+		(pts (xy 120.65 73.66) (xy 118.11 73.66)) (stroke (width 0) (type default)) (uuid "63299bd3-5fe6-4b6f-8061-3bc0a8e8f23e")
+	)
+	(label "ADC_AIN7"
+		(at 118.11 73.66 180) (effects (font (size 1.08 1.08)) (justify right bottom)) (uuid "57f4b07f-2380-422d-bc80-9af19d40263f")
+	)
+	(wire
+		(pts (xy 138.43 68.58) (xy 140.97 68.58)) (stroke (width 0) (type default)) (uuid "7464d53e-479f-4bf2-aca8-2a53936ab422")
+	)
+	(label "GND"
+		(at 140.97 68.58 0) (effects (font (size 1.08 1.08)) (justify left bottom)) (uuid "e5dda1c3-3709-4814-ad4a-08c43c0508f2")
+	)
+	(rectangle
+		(start 19.05 107.95) (end 157.48 163.83) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "bbe23689-f5c1-4902-92fc-e580b0d2c1b2")
+	)
+	(text "02    Water pump PWM     /     open drain"
+		(exclude_from_sim no) (at 30.48 114.3 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "5ab586ee-6c67-4b63-a97a-8e74eb459ef4")
+	)
+	(text "J301.32"
+		(exclude_from_sim no) (at 133.35 114.3 0) (effects (font (size 1.46 1.46) (bold yes)) (justify left bottom)) (uuid "479a38c7-fc05-4bd1-900a-a71a35714ed2")
+	)
+	(text "PD12    /    TIM4_CH1    /    AF2"
+		(exclude_from_sim no) (at 33.02 121.92 0) (effects (font (size 1.34 1.34) (bold yes)) (justify left bottom)) (uuid "dc4f35c2-b310-4277-9b70-8a849580df19")
+	)
+	(text "U201 pin 59     /     100 Hz nominal"
+		(exclude_from_sim no) (at 33.02 126.365 0) (effects (font (size 1.16 1.16)) (justify left bottom)) (uuid "023a95ba-ee5b-4a40-a3e9-e5ae674872aa")
+	)
+	(hierarchical_label "PUMP_DRIVE"
+		(shape input) (at 48.26 135.89 180) (effects (font (size 1.08 1.08)) (justify right)) (uuid "f9421f7d-9b55-498c-9907-2b2b43be7425")
+	)
+	(wire
+		(pts (xy 48.26 135.89) (xy 53.34 135.89)) (stroke (width 0) (type default)) (uuid "cb593f83-191a-4676-8b2a-e01526ce3f39")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 57.15 135.89 90) (unit 1) (in_bom yes) (on_board yes) (uuid "a86110f1-2da6-416e-ab9c-6c63cf64a491")
+		(property "Reference" "R272" (at 57.15 130.556 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "1k" (at 57.15 132.969 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 57.15 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "187c16b5-a694-4fa6-8a29-732ca13c66bd"))
+		(pin "2" (uuid "bbe47dff-f2f5-48f2-8b96-98ff0328d7b1"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R272") (unit 1))))
+	)
+	(wire
+		(pts (xy 60.96 135.89) (xy 67.31 135.89)) (stroke (width 0) (type default)) (uuid "66284bcb-13b2-4796-81ab-64888ad63330")
+	)
+	(junction
+		(at 67.31 135.89) (diameter 0.65) (color 0 0 0 0) (uuid "6ecf450b-6037-4a76-b68a-68255e990a7d")
+	)
+	(wire
+		(pts (xy 67.31 135.89) (xy 74.93 135.89)) (stroke (width 0) (type default)) (uuid "6ca5d389-aa72-4f43-8df8-ce6b337ae9a0")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 67.31 143.51 0) (unit 1) (in_bom yes) (on_board yes) (uuid "06384b4a-3f10-4458-adc9-07177b3c59c6")
+		(property "Reference" "R273" (at 70.612 142.24 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "10k" (at 70.612 144.653 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17414" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±1% 125 mW 0805" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "d5d01cee-c8fa-4f7d-ab90-c6736c3a2698"))
+		(pin "2" (uuid "86b50d64-8c5d-42d3-b2c2-fb3ae987fd6c"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "R273") (unit 1))))
+	)
+	(wire
+		(pts (xy 67.31 135.89) (xy 67.31 139.7)) (stroke (width 0) (type default)) (uuid "f87d3de1-391c-4d57-b9d5-b4f8700a3edc")
+	)
+	(wire
+		(pts (xy 67.31 147.32) (xy 67.31 148.59)) (stroke (width 0) (type default)) (uuid "d8ab4a6f-96e8-4abe-a2c5-cac8432fd3a4")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A") (at 80.01 135.89 0) (unit 1) (in_bom yes) (on_board yes) (uuid "f1d015dd-dd59-4dc9-a36d-605e04a98243")
+		(property "Reference" "Q257" (at 87.63 134.62 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "AO3400A" (at 87.63 137.033 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Alpha & Omega Semiconductor" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "AO3400A" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C20917" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "AO3400A" (at 80.01 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "e74125e2-900c-4153-9bbb-de7a2cba14c0"))
+		(pin "2" (uuid "b9f95e95-894c-45f7-b80f-f0bd0d7784da"))
+		(pin "3" (uuid "57d32d33-78b3-4757-88a1-924a2f96521e"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "Q257") (unit 1))))
+	)
+	(wire
+		(pts (xy 67.31 148.59) (xy 82.55 148.59)) (stroke (width 0) (type default)) (uuid "7a9a2315-3608-4f77-93de-e5e1cd83c629")
+	)
+	(wire
+		(pts (xy 82.55 140.97) (xy 82.55 148.59)) (stroke (width 0) (type default)) (uuid "855a8715-f794-4bc0-9c24-bca6a6b936d6")
+	)
+	(junction
+		(at 82.55 148.59) (diameter 0.65) (color 0 0 0 0) (uuid "df0bf65a-b78f-4eec-b683-a01d12627b9e")
+	)
+	(wire
+		(pts (xy 82.55 148.59) (xy 111.76 148.59)) (stroke (width 0) (type default)) (uuid "45e7a453-d66f-4ef2-b9be-ca7d07358f00")
+	)
+	(wire
+		(pts (xy 82.55 130.81) (xy 82.55 125.73)) (stroke (width 0) (type default)) (uuid "bd6ccd48-97b5-4947-a94c-54e70cb1dfbe")
+	)
+	(wire
+		(pts (xy 82.55 125.73) (xy 92.71 125.73)) (stroke (width 0) (type default)) (uuid "c30dda4a-3d80-42b5-a4d8-466f10c86f39")
+	)
+	(symbol
+		(lib_id "Device:Polyfuse") (at 96.52 125.73 90) (unit 1) (in_bom yes) (on_board yes) (uuid "c7f7a545-c43c-445f-821e-393d48de32bc")
+		(property "Reference" "F202" (at 96.52 120.142 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "50mA hold" (at 96.52 122.555 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric" (at 96.52 125.73 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5" (at 96.52 125.73 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Littelfuse" (at 96.52 125.73 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "1206L005/60WR" (at 96.52 125.73 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C315892" (at 96.52 125.73 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "62946106-6377-4aae-a264-dea38130c86a"))
+		(pin "2" (uuid "4688b7f0-b2f4-478b-a819-2ff17cc25f87"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "F202") (unit 1))))
+	)
+	(wire
+		(pts (xy 100.33 125.73) (xy 111.76 125.73)) (stroke (width 0) (type default)) (uuid "01cffdbc-2a92-453c-8f12-79d40d1484f2")
+	)
+	(junction
+		(at 111.76 125.73) (diameter 0.65) (color 0 0 0 0) (uuid "a1d1cee1-9485-49fb-b597-a31093b1b2c9")
+	)
+	(wire
+		(pts (xy 111.76 125.73) (xy 111.76 132.08)) (stroke (width 0) (type default)) (uuid "bb53be3a-9851-43a9-96fa-4bad88632e1a")
+	)
+	(symbol
+		(lib_id "Device:D_Zener") (at 111.76 135.89 270) (unit 1) (in_bom yes) (on_board yes) (uuid "bddf6ad6-abd0-471b-8996-040b562cd8e3")
+		(property "Reference" "D257" (at 116.205 134.62 270) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Value" "SMAJ16A-Q" (at 116.205 137.033 270) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 111.76 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1974088.html" (at 111.76 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Bourns" (at 111.76 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMAJ16A-Q" (at 111.76 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C1974088" (at 111.76 135.89 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "36bc6134-f23e-41cd-8082-6094327e0f5b"))
+		(pin "2" (uuid "aed5e90e-11d3-4470-9de7-859ef98dac9a"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/f9c97f92-d0f6-528f-bb7c-53154bc48abc" (reference "D257") (unit 1))))
+	)
+	(wire
+		(pts (xy 111.76 139.7) (xy 111.76 148.59)) (stroke (width 0) (type default)) (uuid "6c701473-a7ac-4514-8acf-fe3d5d4728c1")
+	)
+	(wire
+		(pts (xy 111.76 125.73) (xy 130.81 125.73)) (stroke (width 0) (type default)) (uuid "68fbdc0a-d276-4475-8497-056ecc9d6814")
+	)
+	(hierarchical_label "PUMP_PWM"
+		(shape output) (at 130.81 125.73 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "8837d259-dd6f-4e35-a4d6-b1b95a6c52e0")
+	)
+	(junction
+		(at 111.76 148.59) (diameter 0.65) (color 0 0 0 0) (uuid "1900ac6d-f4a5-410d-b38a-5d8df1743562")
+	)
+	(wire
+		(pts (xy 111.76 148.59) (xy 130.81 148.59)) (stroke (width 0) (type default)) (uuid "a32e1241-9d3d-43c3-b327-6798ed3ea312")
+	)
+	(hierarchical_label "GND"
+		(shape passive) (at 130.81 148.59 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "35931755-3f45-46e4-91fd-541b7c81b424")
+	)
+	(text "PD12 HIGH pulls PWM LOW. Reset releases the line to the CWA150 internal 2 kΩ pull-up."
+		(exclude_from_sim no) (at 33.02 154.94 0) (effects (font (size 1.16 1.16)) (justify left bottom)) (uuid "d9c48652-16c2-4003-aa1d-595170a4774e")
+	)
+	(text "CWA150 pin 2 only. Supply the pump separately from fused 12 V with a shared GLV ground."
+		(exclude_from_sim no) (at 33.02 160.02 0) (effects (font (size 1.16 1.16)) (justify left bottom)) (uuid "df5f1369-80ee-4dda-a65d-8e8d815bc81a")
+	)
+	(text "Sensor connections"
+		(exclude_from_sim no) (at 168.91 38.1 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "2d8ddc5f-2ab2-43b0-92ad-d801e16b00c3")
+	)
+	(text "Channel"
+		(exclude_from_sim no) (at 168.91 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "13994e88-d9f5-45cc-9628-0a5fc583e34a")
+	)
+	(text "Signal"
+		(exclude_from_sim no) (at 199.39 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "c4f1df9d-b0a6-4629-b6da-ebcd7022f628")
+	)
+	(text "Return"
+		(exclude_from_sim no) (at 223.52 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "02b757bb-c019-40c6-bc6d-feeb502cbfc4")
+	)
+	(text "U505"
+		(exclude_from_sim no) (at 243.84 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "85dbfba2-6ebc-449a-b104-b6efc59d38c9")
+	)
+	(text "AIN6"
+		(exclude_from_sim no) (at 168.91 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "7318010b-2bf9-4e1e-ab64-39fd8cc3584f")
+	)
+	(text "J301.27"
+		(exclude_from_sim no) (at 199.39 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "f4322a2d-dcbb-488d-a237-0d47e59883e5")
+	)
+	(text "J301.28"
+		(exclude_from_sim no) (at 223.52 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "efac1531-3dfe-4475-831c-038f2d89c8b9")
+	)
+	(text "Pin 12"
+		(exclude_from_sim no) (at 243.84 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "de52b2f4-39d0-48d4-b5a0-04d3ee2d7b55")
+	)
+	(text "AIN7"
+		(exclude_from_sim no) (at 168.91 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "bb289f62-628e-4ca6-8c41-0b27762ee0a3")
+	)
+	(text "J301.29"
+		(exclude_from_sim no) (at 199.39 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "9cb1be1f-753f-4fda-8b9b-b050cd7ca877")
+	)
+	(text "J301.30"
+		(exclude_from_sim no) (at 223.52 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "a9568300-fa5a-4881-8044-5c6a4a475431")
+	)
+	(text "Pin 14"
+		(exclude_from_sim no) (at 243.84 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "d7c37ee3-b23f-4544-b7b0-ba93bd372420")
+	)
+	(text "Both sensor returns connect to GND on sheet 1."
+		(exclude_from_sim no) (at 168.91 72.39 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "e9bf3b1b-dbe4-4418-9aed-792628cb310d")
+	)
+	(text "The VCU supplies REF_5V for the two pull-ups."
+		(exclude_from_sim no) (at 168.91 77.47 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "1e0b62aa-0bb6-42ab-8213-099c8f556e7f")
+	)
+	(text "Keep the filters close to U505 on the PCB."
+		(exclude_from_sim no) (at 168.91 82.55 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "fdc0eca4-ebf4-4811-b381-10de9c546ef6")
+	)
+	(text "Pump command"
+		(exclude_from_sim no) (at 168.91 114.3 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "5d540046-6b45-4a46-a149-894b7fe22266")
+	)
+	(text "J301.32 carries the PWM signal only."
+		(exclude_from_sim no) (at 168.91 123.19 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "676f09a2-8643-4f0b-81e7-ff1a41835638")
+	)
+	(text "The pump supplies its own pull-up."
+		(exclude_from_sim no) (at 168.91 128.27 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "ecf6440c-0088-4f2e-b7d4-e25a5905b4c1")
+	)
+	(text "75% HIGH at the pump requires 25% HIGH on PD12."
+		(exclude_from_sim no) (at 168.91 133.35 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "09e0c6a8-0b79-47a7-b0f5-318fa539387e")
+	)
+	(text ""
+		(exclude_from_sim no) (at 168.91 138.43 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "3b3e6128-475f-485f-bacb-c2fdb5b5a680")
+	)
+	(text "Verify the installed pump before applying power."
+		(exclude_from_sim no) (at 168.91 143.51 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "02555f5b-5377-4bd2-b80f-33927a6bfc06")
+	)
+	(text "A powered CWA150 can run at full speed on reset."
+		(exclude_from_sim no) (at 168.91 148.59 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "b60404c9-879f-4840-85a1-04644106de19")
+	)
+	(text "Layout"
+		(exclude_from_sim no) (at 20.32 172.72 0) (effects (font (size 1.65 1.65) (bold yes)) (justify left bottom)) (uuid "b71e4abc-1961-445c-9734-54bacc4fe9e8")
+	)
+	(text "Place D257 near J301 and keep its ground path short."
+		(exclude_from_sim no) (at 20.32 180.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "2552651a-675e-4fb8-9098-aa1ab2e99fa2")
+	)
+	(text "Route the pump command away from the thermistor traces."
+		(exclude_from_sim no) (at 20.32 185.42 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "91e2620d-66e5-4295-afe0-c65337245a45")
+	)
+)

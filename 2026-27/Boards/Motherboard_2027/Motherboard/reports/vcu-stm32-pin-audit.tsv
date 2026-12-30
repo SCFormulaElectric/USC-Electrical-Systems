@@ -1,0 +1,101 @@
+U201 pad	G474 pin	Saved net	F407 role by GPIO name	Proposed G474 mode	Porting note
+1	PE2	/VCU/LED_STAT	—	Output	Heartbeat LED
+2	PE3	NC	—	Unused	Spare
+3	PE4	NC	—	Unused	Spare
+4	PE5	NC	—	Unused	Spare
+5	PE6	NC	—	Unused	Spare
+6	VBAT	/VCU/RTC_BAT	—	Supply / reference	Check power sequencing
+7	PC13	NC	—	Unused	Spare
+8	PC14-OSC32_IN	NC	—	Unused	Spare
+9	PC15-OSC32_OUT	NC	—	Unused	Spare
+10	PF9	NC	—	Unused	Spare
+11	PF10	NC	—	Unused	Spare
+12	PF0-OSC_IN	/VCU/HSE_IN	—	OSC_IN	X201 16 MHz
+13	PF1-OSC_OUT	/VCU/HSE_OUT	—	OSC_OUT	X201 16 MHz
+14	PG10-NRST	/VCU/NRST	—	NRST	S201. Add access near J206
+15	PC0	/VCU/CURRENT1_ADC	APPS1	ADC1_IN6	AUX_AN1 J301.62 despite CURRENT1 name
+16	PC1	/VCU/CURRENT2_ADC	APPS2	ADC1_IN7	LEM CH2 J304.2. CH1 goes to BSPD
+17	PC2	/VCU/IMD_FLT	Brake 1	Digital in	IMD fault high. J301.34 via Q250
+18	PC3	/VCU/BSPD_FLT	Brake 2	Digital in	BSPD fault high via Q251
+19	PF2	NC	—	Unused	Spare
+20	PA0	/VCU/VEH_ADC	TSMS high	ADC1_IN1	V7 via R688/689. Vehicle supply check only
+21	PA1	/VCU/BMS_FLT_N	R2D high	Digital in	BMS fault low. J301.41 via Q252
+22	PA2	/VCU/PEDAL1_ADC	BMS high	ADC1_IN3	APPS1 J301.9
+23	VSS	GND	—	Supply / reference	Check power sequencing
+24	VDD	/+3.3V	—	Supply / reference	Check power sequencing
+25	PA3	/VCU/BRAKE1_ADC	Brake light push-pull	ADC1_IN4	Brake 1 J301.3 shared with BSPD. Never drive
+26	PA4	/VCU/PEDAL1_5V_ADC	Hoop light push-pull	ADC2_IN17	APPS1 supply J301.7. Never drive
+27	PA5	NC	SPI1_SCK	Unused	Retire legacy assignment
+28	PA6	/VCU/PEDAL2_ADC	SPI1_MISO	ADC2_IN3	APPS2 J301.12. Remove SPI1
+29	PA7	NC	SPI1_MOSI	Unused	Retire legacy assignment
+30	PC4	/VCU/BRAKE2_ADC	NTC 1	ADC2_IN5	Brake 2 J301.6
+31	PC5	/VCU/PEDAL2_5V_ADC	NTC 2	ADC2_IN11	APPS2 supply J301.10
+32	PB0	/VCU/IMU_INT	—	EXTI0 input	U202 INT1
+33	PB1	/VCU/PRECHARGE_FLT_N	—	Digital in	Precharge fault low. J301.35 via Q253
+34	PB2	/VCU/TEMP2_ADC	—	ADC2_IN12	NTC 2 J301.29
+35	VSSA	GND	—	Supply / reference	Check power sequencing
+36	VREF+	/VCU/VDDA_3V3	—	Supply / reference	Check power sequencing
+37	VDDA	/VCU/VDDA_3V3	—	Supply / reference	Check power sequencing
+38	PE7	/Reset_Latch	—	Output low initially	Rising edge requests pickup within the J102 hardware window
+39	PE8	/VCU/Reset_Button_N	—	Digital in	J102 local reset active low. Separate from driver request
+40	PE9	/TSSI_RED_EN	—	Output low initially	High sinks red TSSI J301.63
+41	PE10	/TSSI_GREEN_EN	—	Output low initially	High sinks green TSSI J301.64
+42	PE11	/RML_CHECK	—	Output low initially	High sinks RML check J301.40 and .50 only
+43	PE12	NC	—	Unused	Spare
+44	PE13	/BUZZER_EN	—	Output low initially	High sinks buzzer J301.52
+45	PE14	NC	—	Unused	Spare
+46	PE15	NC	—	Unused	Spare
+47	PB10	NC	—	Unused	Spare
+48	VSS	GND	—	Supply / reference	Check power sequencing
+49	VDD	/+3.3V	—	Supply / reference	Check power sequencing
+50	PB11	/VCU/TEMP1_ADC	—	ADC1_IN14	NTC 1 J301.27
+51	PB12	/FAN_SENSE	—	ADC1_IN11	U403 fan current
+52	PB13	/FAN_EN	—	Output low initially	U403 IN and DEN. J303.3 switched supply, J303.4 return
+53	PB14	/PUMP_PWM_CTRL	—	TIM15_CH1	Q402 inverts at J301.32. Low releases wire
+54	PB15	NC	—	Unused	Spare
+55	PD8	NC	—	Unused	Spare
+56	PD9	NC	—	Unused	Spare
+57	PD10	NC	—	Unused	Spare
+58	PD11	NC	—	Unused	Spare
+59	PD12	NC	—	Unused	Spare
+60	PD13	NC	—	Unused	Spare
+61	PD14	NC	—	Unused	Spare
+62	PD15	NC	—	Unused	Spare
+63	VSS	GND	—	Supply / reference	Check power sequencing
+64	VDD	/+3.3V	—	Supply / reference	Check power sequencing
+65	PC6	/VCU/IMU_CS	GPIO_Input	Output high initially	U202 chip select active low
+66	PC7	NC	—	Unused	Spare
+67	PC8	NC	SDIO_D0	Unused	Retire legacy assignment
+68	PC9	NC	—	Unused	Spare
+69	PA8	NC	—	Unused	Spare
+70	PA9	/VCU/VBUS_SENSE	USB_OTG_FS_VBUS	Digital in	USB VBUS via R639/640. Resolve PB6 reset pull-down
+71	PA10	NC	—	Unused	Spare
+72	PA11	/USB_DM	USB_OTG_FS_DM	USB_DM	USB device J207
+73	PA12	/USB_DP	USB_OTG_FS_DP	USB_DP	USB device J207
+74	VSS	GND	—	Supply / reference	Check power sequencing
+75	VDD	/+3.3V	—	Supply / reference	Check power sequencing
+76	PA13	/SWDIO	SYS_JTMS-SWDIO	SWDIO	J206.3
+77	PA14	/SWCLK	SYS_JTCK-SWCLK	SWCLK	J206.4
+78	PA15	/PM_SCL	—	I2C1_SCL	U402 INA226. Use SWD
+79	PC10	/VCU/IMU_SCK	—	SPI3_SCK	U202
+80	PC11	/VCU/IMU_MISO	—	SPI3_MISO	U202
+81	PC12	/VCU/IMU_MOSI	SDIO_CK	SPI3_MOSI	U202. Remove SDIO
+82	PD0	/VCU/CAN1_RX	CAN1_RX	FDCAN1_RX	U226 classic CAN
+83	PD1	/VCU/CAN1_TX	CAN1_TX	FDCAN1_TX	U226 classic CAN
+84	PD2	NC	SDIO_CMD	Unused	Retire legacy assignment
+85	PD3	NC	—	Unused	Spare
+86	PD4	NC	—	Unused	Spare
+87	PD5	NC	—	Unused	Spare
+88	PD6	NC	—	Unused	Spare
+89	PD7	NC	—	Unused	Spare
+90	PB3	NC	SYS_JTDO-SWO	Unused	Retire legacy assignment
+91	PB4	NC	—	Unused	Spare
+92	PB5	/VCU/CAN2_RX	—	FDCAN2_RX	U227 J301.22/23
+93	PB6	/VCU/CAN2_TX	—	FDCAN2_TX	U227. Confirm recessive during reset with USB
+94	PB7	/PM_SDA	—	I2C1_SDA	U402 INA226
+95	PB8-BOOT0	/VCU/BOOT0	—	BOOT0	R581 and S202. Verify option bytes
+96	PB9	NC	—	Unused	Spare
+97	PE0	/VCU/LED_CAN	—	Output	CAN activity LED
+98	PE1	NC	—	Unused	Spare
+99	VSS	GND	—	Supply / reference	Check power sequencing
+100	VDD	/+3.3V	—	Supply / reference	Check power sequencing

@@ -1,0 +1,82 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-29T16:40:18",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "Motherboard.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0600_2x03_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J302",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 132.0
+                    },
+                    "uuid": "2db92135-87c5-40e2-b2fa-1a226a33e7e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J304",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 7.0
+                    },
+                    "uuid": "4fe9f661-c0dc-4901-93fe-1da08e5c58ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TYPE-C-31-M-12' does not match copy in library 'VCU_2027'",
+            "items": [
+                {
+                    "description": "Footprint J207",
+                    "pos": {
+                        "x": 4.3,
+                        "y": 85.75
+                    },
+                    "uuid": "89c119e4-2b4a-4e83-acc9-18793a38a990"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "60e8dff6-1605-5f88-be14-09f37c577ae7")
-	(paper "A3")
+	(paper "User" 480.96 297)
 	(title_block
 		(title "GLV input, monitoring and distribution")
 		(company "USC Formula SAE")
@@ -2819,17 +2819,183 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "F400–F409 ratings and packages await load, inrush, harness ampacity"
-		(exclude_from_sim no)
-		(at 269.24 228.6 0)
-		(effects
-			(font
-				(size 1.2 1.2)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
 			)
-			(justify left)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(uuid "37e6d67a-16ce-506a-bf7d-f271855c889b")
 	)
 	(text "I²C1 address 0x40. Route IN+ and IN− as Kelvin traces to the R401 terminals."
 		(exclude_from_sim no)
@@ -2841,17 +3007,6 @@
 			(justify left)
 		)
 		(uuid "461112fc-2917-58e5-8ab1-5d1e83bcdf33")
-	)
-	(text "Fused harness feeds and shutdown supply"
-		(exclude_from_sim no)
-		(at 279.4 31.75 0)
-		(effects
-			(font
-				(size 1.7 1.7)
-			)
-			(justify left)
-		)
-		(uuid "756001ef-1b32-549c-8b68-7de1aad5539b")
 	)
 	(text "Ideal-diode gate control"
 		(exclude_from_sim no)
@@ -2908,17 +3063,6 @@
 		)
 		(uuid "d808e07f-3165-550f-bfa6-3f4cc4180053")
 	)
-	(text "and available short-circuit current. Battery protection is upstream."
-		(exclude_from_sim no)
-		(at 269.24 233.68 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "e4a1dbe1-d29e-5413-85bd-c17ec495bf09")
-	)
 	(text "12 V input and distribution"
 		(exclude_from_sim no)
 		(at 19.05 16.51 0)
@@ -2930,23 +3074,6 @@
 		)
 		(uuid "e4f2a6b0-8785-5e2e-b43d-5aade06a6839")
 	)
-	(text "F408 supplies inverter KL30 and KL15 together. F409 feeds the relay contact chain."
-		(exclude_from_sim no)
-		(at 269.24 222.25 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "f2e5b52e-1ba9-5a4f-adc1-7e254b2d96fb")
-	)
-	(junction
-		(at 289.56 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ecbdcf8-576b-5861-9842-c6740a861e01")
-	)
 	(junction
 		(at 161.29 215.9)
 		(diameter 0)
@@ -2954,28 +3081,10 @@
 		(uuid "2e759862-6fa3-5d33-bd07-0b32aba2d213")
 	)
 	(junction
-		(at 289.56 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3ffee80f-c06d-5808-84ba-acd4d494ee5f")
-	)
-	(junction
 		(at 76.2 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59c53ee2-bc10-57b0-95da-37c2914104b4")
-	)
-	(junction
-		(at 289.56 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6cbc743e-5029-5bac-90c4-0444e0a7231c")
-	)
-	(junction
-		(at 289.56 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7526e89c-2678-59fe-9fe5-cf5a96710bf3")
 	)
 	(junction
 		(at 179.07 218.44)
@@ -2996,34 +3105,10 @@
 		(uuid "9cae3ca3-72f7-59f0-8855-68438c156afa")
 	)
 	(junction
-		(at 289.56 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb9ca3e2-a913-5959-a190-115a8fb405f2")
-	)
-	(junction
-		(at 289.56 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c019102f-304e-57e8-9081-868470e31b1b")
-	)
-	(junction
 		(at 127 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dad96403-a727-55fd-89aa-de0aa2f2ae51")
-	)
-	(junction
-		(at 289.56 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db7911df-a02c-5aa0-b638-a6cf593d7f17")
-	)
-	(junction
-		(at 289.56 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0d40f2d-69a6-531d-b557-7dbaf98d4635")
 	)
 	(junction
 		(at 234.95 50.8)
@@ -3067,16 +3152,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 167.64) (xy 289.56 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09a9e563-78ed-54d1-8ef7-41c17ed0cfe1")
-	)
-	(wire
-		(pts
 			(xy 161.29 215.9) (xy 161.29 201.93)
 		)
 		(stroke
@@ -3094,36 +3169,6 @@
 			(type default)
 		)
 		(uuid "0e714a9c-1c04-5cfd-b674-821300d24c6a")
-	)
-	(wire
-		(pts
-			(xy 289.56 114.3) (xy 289.56 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "121a82c3-555b-555f-b9c1-40728eb92af0")
-	)
-	(wire
-		(pts
-			(xy 321.31 60.96) (xy 361.95 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17b5a821-ee69-5be2-bda7-10bea9e4103d")
-	)
-	(wire
-		(pts
-			(xy 289.56 167.64) (xy 313.69 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18c636e6-0369-5633-a0c9-52156e238f62")
 	)
 	(wire
 		(pts
@@ -3207,16 +3252,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 185.42) (xy 313.69 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "370eb203-da26-5681-bba7-442e32d592f0")
-	)
-	(wire
-		(pts
 			(xy 234.95 50.8) (xy 234.95 60.96)
 		)
 		(stroke
@@ -3224,26 +3259,6 @@
 			(type default)
 		)
 		(uuid "39871be9-6f7e-5001-864d-ebaa5b9ba2e3")
-	)
-	(wire
-		(pts
-			(xy 289.56 96.52) (xy 289.56 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "408a08a6-060c-548f-9ba6-9d9755306a30")
-	)
-	(wire
-		(pts
-			(xy 289.56 60.96) (xy 289.56 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43c3759c-de85-56ec-bb0c-e5a10e7bf153")
 	)
 	(wire
 		(pts
@@ -3347,16 +3362,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 149.86) (xy 313.69 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79a82824-2fdb-585d-9bf1-6c3edad82ce7")
-	)
-	(wire
-		(pts
 			(xy 44.45 222.25) (xy 44.45 233.68)
 		)
 		(stroke
@@ -3387,16 +3392,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 167.64) (xy 361.95 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "808e9637-fa82-5965-bed4-757aa396c3ae")
-	)
-	(wire
-		(pts
 			(xy 113.03 130.81) (xy 113.03 121.92)
 		)
 		(stroke
@@ -3414,16 +3409,6 @@
 			(type default)
 		)
 		(uuid "887aada9-fe85-5f3a-8c82-67e706771564")
-	)
-	(wire
-		(pts
-			(xy 289.56 203.2) (xy 313.69 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89db6240-3b11-510a-8028-2d9b13ed0884")
 	)
 	(wire
 		(pts
@@ -3447,26 +3432,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 132.08) (xy 289.56 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9136b1cc-12a9-5343-9b12-46458e549f38")
-	)
-	(wire
-		(pts
-			(xy 321.31 96.52) (xy 361.95 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95a1faa3-a2bb-52ff-8448-87864f101dba")
-	)
-	(wire
-		(pts
 			(xy 97.79 130.81) (xy 97.79 119.38)
 		)
 		(stroke
@@ -3477,46 +3442,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 96.52) (xy 313.69 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c530c91-a997-5f90-ba64-ff422460526b")
-	)
-	(wire
-		(pts
-			(xy 289.56 114.3) (xy 313.69 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a17bb94c-c18e-5f24-8458-09fb6fb95e54")
-	)
-	(wire
-		(pts
-			(xy 289.56 132.08) (xy 313.69 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2cd58ae-4d04-55a8-b15c-57b9e52ae400")
-	)
-	(wire
-		(pts
-			(xy 321.31 185.42) (xy 361.95 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4a1655c-63ca-57cd-b7f1-fd8d82375e9b")
-	)
-	(wire
-		(pts
 			(xy 179.07 218.44) (xy 179.07 201.93)
 		)
 		(stroke
@@ -3524,16 +3449,6 @@
 			(type default)
 		)
 		(uuid "aa02ab7e-57d7-5ed0-b0b6-51f669c2443e")
-	)
-	(wire
-		(pts
-			(xy 321.31 203.2) (xy 361.95 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa354f39-fbdc-56da-9e55-3ec290eef82e")
 	)
 	(wire
 		(pts
@@ -3554,16 +3469,6 @@
 			(type default)
 		)
 		(uuid "af17f22e-8b89-5fc5-81e8-0a7950f7e30c")
-	)
-	(wire
-		(pts
-			(xy 289.56 78.74) (xy 313.69 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1879dfe-d32a-5738-bfd2-f448450070b5")
 	)
 	(wire
 		(pts
@@ -3617,16 +3522,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 78.74) (xy 361.95 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbc0dad9-727f-5f05-94dc-7364f48a49da")
-	)
-	(wire
-		(pts
 			(xy 76.2 67.31) (xy 76.2 74.93)
 		)
 		(stroke
@@ -3667,36 +3562,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 149.86) (xy 361.95 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd4f99e7-4d4c-5c80-873c-52ff4029d0d0")
-	)
-	(wire
-		(pts
-			(xy 289.56 149.86) (xy 289.56 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dffa9ace-b083-5365-9f2a-f3d239c908dd")
-	)
-	(wire
-		(pts
-			(xy 289.56 185.42) (xy 289.56 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e076ac5a-f343-5b06-be0e-02fe3daf0126")
-	)
-	(wire
-		(pts
 			(xy 234.95 68.58) (xy 234.95 74.93)
 		)
 		(stroke
@@ -3704,56 +3569,6 @@
 			(type default)
 		)
 		(uuid "e1ce5729-6a1c-5421-99e9-24a0cb07f060")
-	)
-	(wire
-		(pts
-			(xy 289.56 78.74) (xy 289.56 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e37787c3-8b68-59d8-b09f-67882309f589")
-	)
-	(wire
-		(pts
-			(xy 289.56 60.96) (xy 313.69 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e755ddb6-b298-566c-8602-fb428a714df3")
-	)
-	(wire
-		(pts
-			(xy 321.31 132.08) (xy 361.95 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee8997c1-36cb-5662-852f-36df480ed729")
-	)
-	(wire
-		(pts
-			(xy 289.56 60.96) (xy 289.56 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef208c85-2581-5a3f-accc-5a9e959e31f2")
-	)
-	(wire
-		(pts
-			(xy 321.31 114.3) (xy 361.95 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1c4516d-9e44-5ed6-8ae0-52468c73bd0d")
 	)
 	(label "FET_GATE"
 		(at 105.41 107.95 0)
@@ -3824,16 +3639,6 @@
 			(justify left bottom)
 		)
 		(uuid "718e3b18-57a6-5a43-821d-a6215b4f7247")
-	)
-	(label "LV_12V"
-		(at 289.56 44.45 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left bottom)
-		)
-		(uuid "767a40fa-9761-5fce-9346-6099ee6e9ad6")
 	)
 	(label "ANODE_12V"
 		(at 97.79 119.38 0)
@@ -3986,17 +3791,6 @@
 		)
 		(uuid "0253b1ac-d430-589f-a500-ce1336d4aac8")
 	)
-	(hierarchical_label "SDC_FEED"
-		(shape output)
-		(at 361.95 203.2 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "0946b5d6-39aa-5923-8cb1-03785e5c4ef1")
-	)
 	(hierarchical_label "PM_SCL"
 		(shape input)
 		(at 207.01 218.44 0)
@@ -4019,17 +3813,6 @@
 		)
 		(uuid "4b13f8cc-103d-5f54-99ee-d5027812888a")
 	)
-	(hierarchical_label "INV_12V"
-		(shape output)
-		(at 361.95 185.42 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "7219269c-b1c6-5780-820d-2293c668354e")
-	)
 	(hierarchical_label "LV_IN"
 		(shape input)
 		(at 20.32 50.8 180)
@@ -4041,39 +3824,6 @@
 		)
 		(uuid "82c092f1-e6b6-5613-b097-e500bc709cd7")
 	)
-	(hierarchical_label "DAQ_12V"
-		(shape output)
-		(at 361.95 132.08 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "84057bb6-5604-5a43-b30b-75a727b22ba9")
-	)
-	(hierarchical_label "Brake1_12V"
-		(shape output)
-		(at 361.95 60.96 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "85c7bc5c-173a-53c4-b6ed-947de4d06dc5")
-	)
-	(hierarchical_label "Transciever_12v"
-		(shape output)
-		(at 361.95 96.52 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "995dfa11-d1bd-565f-aa76-02ce64e167ee")
-	)
 	(hierarchical_label "PM_SDA"
 		(shape bidirectional)
 		(at 207.01 215.9 0)
@@ -4084,50 +3834,6 @@
 			(justify left)
 		)
 		(uuid "9b6050d7-7947-5c28-a9f2-911ab9ed5ef1")
-	)
-	(hierarchical_label "Brake2_12V"
-		(shape output)
-		(at 361.95 78.74 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "c444b054-9f44-5007-846d-f29a4c4b87cc")
-	)
-	(hierarchical_label "Accum_12V"
-		(shape output)
-		(at 361.95 149.86 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "d5931372-f803-5955-b36f-ff150f844129")
-	)
-	(hierarchical_label "Roll_12V"
-		(shape output)
-		(at 361.95 167.64 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "e7ced20e-a3d2-561e-bf83-cf83cb2bfb9a")
-	)
-	(hierarchical_label "Motec_12V"
-		(shape output)
-		(at 361.95 114.3 0)
-		(effects
-			(font
-				(size 1.12 1.12)
-			)
-			(justify left)
-		)
-		(uuid "ec2de473-9368-5df7-9702-33d95409b312")
 	)
 	(hierarchical_label "+3.3V"
 		(shape input)
@@ -4142,83 +3848,6 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 317.5 132.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "01ec8bcb-15f3-5524-9aca-590199643430")
-		(property "Reference" "F405"
-			(at 317.5 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c68671b9-3346-5720-b196-8f1d5046edc7")
-		)
-		(pin "2"
-			(uuid "390e857d-9fcb-5aaf-95fc-9e54025bf4d9")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F405")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
 		(at 58.42 50.8 90)
 		(unit 1)
 		(body_style 1)
@@ -4228,57 +3857,15 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0446009a-bd11-56da-b175-630edf173a6b")
-		(property "Reference" "F400"
-			(at 58.42 43.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "MAIN / TBD"
-			(at 58.42 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 58.42 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(property "Reference" "F400" (at 58.42 43.18 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "15A MINI" (at 58.42 46.101 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297015.U" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 58.42 50.8 0) (hide yes) (effects (font (size 1.08 1.08))))
 		(pin "1"
 			(uuid "61459fcb-789f-52a5-84f9-0d2b4da07a95")
 		)
@@ -4356,7 +3943,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ18CA"
+		(property "MPN" "SMBJ18CA/TR13"
 			(at 76.2 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -4367,6 +3954,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C78413" (at 76.2 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Brightking" (at 76.2 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMBJ18CA/TR13" (at 76.2 63.5 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "c599a3dd-e0c5-500c-9439-c18d262fdf93")
 		)
@@ -4556,6 +4146,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673" (at 179.07 198.12 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 179.07 198.12 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F4701T5E" (at 179.07 198.12 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "01d7976a-841f-558c-af1b-4a1f2fdb2c16")
 		)
@@ -4566,83 +4159,6 @@
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
 					(reference "R404")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 149.86 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "378b1339-ba26-5d14-a2d2-634f38aeea91")
-		(property "Reference" "F406"
-			(at 317.5 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 144.78 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 149.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "985e7f83-7e0a-5f19-b777-3a955385fff0")
-		)
-		(pin "2"
-			(uuid "60e6901e-b746-5832-a2d1-436623f920c8")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F406")
 					(unit 1)
 				)
 			)
@@ -4710,6 +4226,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C13967" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CL21B474KBFNNNE" (at 67.31 143.51 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "fb3a837d-21e4-5575-b4c7-3fd9e58ce646")
 		)
@@ -4720,83 +4239,6 @@
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
 					(reference "C402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "41eff45a-639d-516e-9a5c-bca3f789b8f6")
-		(property "Reference" "F402"
-			(at 317.5 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acea55f8-c46c-5515-836a-1fcf7c99dde3")
-		)
-		(pin "2"
-			(uuid "4fc4e565-635c-5c42-8fa1-ea39319a00b8")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F402")
 					(unit 1)
 				)
 			)
@@ -4864,6 +4306,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673" (at 161.29 198.12 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 161.29 198.12 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F4701T5E" (at 161.29 198.12 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "f3c75041-bf2a-503c-b103-b21d6f9f60fe")
 		)
@@ -4874,83 +4319,6 @@
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
 					(reference "R403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5dcca9a3-2276-5972-baa5-b7072f035988")
-		(property "Reference" "F404"
-			(at 317.5 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36ffcba4-3a8f-57f1-90b5-fea0e1277482")
-		)
-		(pin "2"
-			(uuid "1cc89291-964a-549d-a771-4bedbaaa7597")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F404")
 					(unit 1)
 				)
 			)
@@ -5018,6 +4386,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C28323" (at 162.56 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 162.56 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CL21B105KBFNNNE" (at 162.56 63.5 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "66657fcc-7f50-5116-8a3a-8209cd0d6ffe")
 		)
@@ -5028,83 +4399,6 @@
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
 					(reference "C403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 185.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76192fb9-c135-5cc0-8c36-473dbf38e5c7")
-		(property "Reference" "F408"
-			(at 317.5 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 185.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ca1cc73-d7b6-5cbb-a856-44c52e987b45")
-		)
-		(pin "2"
-			(uuid "d85c5375-f088-5389-8a9d-8232941ead21")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F408")
 					(unit 1)
 				)
 			)
@@ -5172,6 +4466,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678" (at 91.44 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 91.44 63.5 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CC0805KRX7R9BB104" (at 91.44 63.5 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "63c11890-4616-53ba-ac7e-033ad5035f73")
 		)
@@ -5249,6 +4546,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678" (at 44.45 218.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "YAGEO" (at 44.45 218.44 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "CC0805KRX7R9BB104" (at 44.45 218.44 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "6f951686-09cf-52ec-8ad5-e1b469f7ef5b")
 		)
@@ -5360,7 +4660,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2 kΩ"
+		(property "Value" "10k"
 			(at 245.11 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,8 +4681,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C17414"
 			(at 234.95 64.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5401,6 +4702,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414" (at 234.95 64.77 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 234.95 64.77 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 234.95 64.77 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "422a4c46-ab97-5a56-a53b-01a4dc449f41")
 		)
@@ -5458,8 +4762,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C2297"
 			(at 234.95 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5468,8 +4773,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Green LED, 0805"
 			(at 234.95 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5478,6 +4784,13 @@
 				)
 			)
 		)
+		(property "LCSC" "C2297" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "KT-0805G" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "KT-0805G" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "Role" "LV_12V present" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "Silkscreen" "12V" (at 234.95 78.74 90) (hide yes) (effects (font (size 1 1))))
+		(property "Color" "Green" (at 234.95 78.74 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "9883410b-7673-56e1-b918-f439b647fe23")
 		)
@@ -5488,83 +4801,6 @@
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
 					(reference "D402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cb44e8ba-97b3-5fb1-9f6a-90f5a32fc819")
-		(property "Reference" "F401"
-			(at 317.5 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2366697a-4249-5172-8abc-b84193cfc29e")
-		)
-		(pin "2"
-			(uuid "1ecf95a8-1863-5da8-a42c-10fde4d8354d")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F401")
 					(unit 1)
 				)
 			)
@@ -5659,237 +4895,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 167.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d5da19a8-df84-5386-8d08-0b1a97d990c9")
-		(property "Reference" "F407"
-			(at 317.5 160.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 167.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84b9748e-41a2-5f86-8728-327461be4f2f")
-		)
-		(pin "2"
-			(uuid "1c08980c-7e83-5342-b2f9-a5bc4115a5a0")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F407")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 203.2 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eac71e65-4a5a-5adf-b239-f2bcec469958")
-		(property "Reference" "F409"
-			(at 317.5 195.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 198.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 203.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "349cfa3e-c751-5e9b-be76-8973282100bd")
-		)
-		(pin "2"
-			(uuid "cf22203f-3224-502f-9cd7-2d81184cb977")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F409")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse")
-		(at 317.5 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ede4c705-e4f8-5423-9eff-834fc6a7358d")
-		(property "Reference" "F403"
-			(at 317.5 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 317.5 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73262f3e-978c-5320-b96e-d34589144b26")
-		)
-		(pin "2"
-			(uuid "9e7487d2-ded4-5460-a746-571e90c98dfb")
-		)
-		(instances
-			(project "Motherboard"
-				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Power_Management:LM74700")
 		(at 105.41 140.97 0)
 		(unit 1)
@@ -5962,6 +4967,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C2941042" (at 105.41 140.97 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Texas Instruments" (at 105.41 140.97 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "LM74700QDBVRQ1" (at 105.41 140.97 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "e426d9ce-481f-5eb8-b778-2d49e40d98d8")
 		)
@@ -6062,6 +5070,9 @@
 				)
 			)
 		)
+		(property "LCSC" "C531199" (at 124.46 48.26 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Infineon Technologies" (at 124.46 48.26 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "IPT012N08N5" (at 124.46 48.26 0) (hide yes) (effects (font (size 1 1))))
 		(pin "1"
 			(uuid "e3894a57-f9ea-5009-955a-bba893f2e242")
 		)
@@ -6079,6 +5090,571 @@
 				)
 			)
 		)
+	)
+	(text "Branch protection    /    12 V"
+		(exclude_from_sim no) (at 334.01 31.75 0) (effects (font (size 1.9 1.9) (bold yes)) (justify left bottom)) (uuid "3bd0ddab-7793-52b4-852d-56ad6b2da03d")
+	)
+	(label "LV_12V"
+		(at 340.36 43.18 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "12fa8821-9cc3-56a1-af75-557e389ef9c4")
+	)
+	(wire
+		(pts (xy 340.36 43.18) (xy 340.36 58.42)) (stroke (width 0) (type default)) (uuid "484d698e-0ef2-58dd-934e-1f91e0182a7c")
+	)
+	(wire
+		(pts (xy 340.36 58.42) (xy 354.33 58.42)) (stroke (width 0) (type default)) (uuid "16d4cf81-7dea-5d19-8be9-088031661a2c")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5dcca9a3-2276-5972-baa5-b7072f035988")
+		(property "Reference" "F404" (at 358.14 50.8 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "5A MINI" (at 358.14 53.721 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297005.U" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 58.42 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "36ffcba4-3a8f-57f1-90b5-fea0e1277482")
+		)
+		(pin "2"
+			(uuid "1cc89291-964a-549d-a771-4bedbaaa7597")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 58.42) (diameter 0.65) (color 0 0 0 0) (uuid "22205b49-2ade-5dd5-9acd-b7ff77b890c5")
+	)
+	(wire
+		(pts (xy 361.95 58.42) (xy 424.18 58.42)) (stroke (width 0) (type default)) (uuid "2b03576e-9953-5d29-b809-a9dc0f0a5485")
+	)
+	(hierarchical_label "Motec_12V"
+		(shape output)
+		(at 424.18 58.42 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "ec2de473-9368-5df7-9702-33d95409b312")
+	)
+	(text "C125  /  J301.20"
+		(exclude_from_sim no) (at 375.92 55.88 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "6c504e69-dde4-54e4-ac71-2d8cb81f129b")
+	)
+	(wire
+		(pts (xy 340.36 58.42) (xy 340.36 76.2)) (stroke (width 0) (type default)) (uuid "89d37fc0-4e59-5bcd-9fdf-fc0da0c7b2f6")
+	)
+	(wire
+		(pts (xy 340.36 76.2) (xy 354.33 76.2)) (stroke (width 0) (type default)) (uuid "45b9151e-fa0d-51ee-92d3-5e70a435f3f7")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "378b1339-ba26-5d14-a2d2-634f38aeea91")
+		(property "Reference" "F406" (at 358.14 68.58 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "3A MINI" (at 358.14 71.501 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297003.U" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 76.2 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "985e7f83-7e0a-5f19-b777-3a955385fff0")
+		)
+		(pin "2"
+			(uuid "60e6901e-b746-5832-a2d1-436623f920c8")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F406")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 76.2) (diameter 0.65) (color 0 0 0 0) (uuid "a5228c44-b98a-5a33-b587-4d1f47dd8897")
+	)
+	(wire
+		(pts (xy 361.95 76.2) (xy 424.18 76.2)) (stroke (width 0) (type default)) (uuid "12e5a936-d38a-584f-a8d5-710d8c5fb100")
+	)
+	(hierarchical_label "Accum_12V"
+		(shape output)
+		(at 424.18 76.2 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "d5931372-f803-5955-b36f-ff150f844129")
+	)
+	(text "HVBP + IMD  /  J301.42"
+		(exclude_from_sim no) (at 375.92 73.66 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "60d2f25b-8739-5279-9cd6-20730cfd42a0")
+	)
+	(wire
+		(pts (xy 340.36 76.2) (xy 340.36 93.98)) (stroke (width 0) (type default)) (uuid "5cac5aea-6c2b-5176-b503-e63433060495")
+	)
+	(wire
+		(pts (xy 340.36 93.98) (xy 354.33 93.98)) (stroke (width 0) (type default)) (uuid "9ff67a23-223c-596b-be95-63f15b216ef9")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5da19a8-df84-5386-8d08-0b1a97d990c9")
+		(property "Reference" "F407" (at 358.14 86.36 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "3A MINI" (at 358.14 89.281 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297003.U" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 93.98 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "84b9748e-41a2-5f86-8728-327461be4f2f")
+		)
+		(pin "2"
+			(uuid "1c08980c-7e83-5342-b2f9-a5bc4115a5a0")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 93.98) (diameter 0.65) (color 0 0 0 0) (uuid "d404ab54-2934-5dc3-8bb0-3fec2492b648")
+	)
+	(wire
+		(pts (xy 361.95 93.98) (xy 424.18 93.98)) (stroke (width 0) (type default)) (uuid "fef82f5d-905c-51f9-9256-79d4e171a64c")
+	)
+	(hierarchical_label "Roll_12V"
+		(shape output)
+		(at 424.18 93.98 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "e7ced20e-a3d2-561e-bf83-cf83cb2bfb9a")
+	)
+	(text "Roll hoop  /  J301.51"
+		(exclude_from_sim no) (at 375.92 91.44 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "8151fcd4-77bb-5837-840a-0544a81f84c6")
+	)
+	(wire
+		(pts (xy 340.36 93.98) (xy 340.36 111.76)) (stroke (width 0) (type default)) (uuid "72e55f73-0196-5c66-8a49-4bb4f793f644")
+	)
+	(wire
+		(pts (xy 340.36 111.76) (xy 354.33 111.76)) (stroke (width 0) (type default)) (uuid "fe3fa372-3178-5570-b639-e9c27f4aef11")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eac71e65-4a5a-5adf-b239-f2bcec469958")
+		(property "Reference" "F409" (at 358.14 104.14 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "2A MINI" (at 358.14 107.061 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297002.U" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 111.76 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "349cfa3e-c751-5e9b-be76-8973282100bd")
+		)
+		(pin "2"
+			(uuid "cf22203f-3224-502f-9cd7-2d81184cb977")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F409")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 111.76) (diameter 0.65) (color 0 0 0 0) (uuid "9d3147f9-0271-57b4-a6ee-d82d874c6943")
+	)
+	(wire
+		(pts (xy 361.95 111.76) (xy 424.18 111.76)) (stroke (width 0) (type default)) (uuid "33ca4216-37c6-584f-aac5-dceaeff926c9")
+	)
+	(hierarchical_label "SDC_FEED"
+		(shape output)
+		(at 424.18 111.76 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "0946b5d6-39aa-5923-8cb1-03785e5c4ef1")
+	)
+	(text "SDC  /  K106 to K107"
+		(exclude_from_sim no) (at 375.92 109.22 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "0b8e7c9b-cb5a-5b7b-aa4c-cab7485bb7c6")
+	)
+	(wire
+		(pts (xy 340.36 111.76) (xy 340.36 142.24)) (stroke (width 0) (type default)) (uuid "1e44d711-3c26-5918-950e-4d5217355b86")
+	)
+	(wire
+		(pts (xy 340.36 142.24) (xy 354.33 142.24)) (stroke (width 0) (type default)) (uuid "4e9028bb-9318-55e9-871b-d69416faf57d")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20165377-9533-5683-af36-3fd5f42a13d5")
+		(property "Reference" "F410" (at 358.14 134.62 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "2A MINI" (at 358.14 137.541 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297002.U" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 142.24 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "c5d5272c-dd04-5776-9fb3-20ea7e14a78d")
+		)
+		(pin "2"
+			(uuid "3ec34f33-0d82-5da1-b1dd-8e51c20d9252")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F410")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 142.24) (diameter 0.65) (color 0 0 0 0) (uuid "e3da600c-c162-55cc-b572-fe5e797ece08")
+	)
+	(wire
+		(pts (xy 361.95 142.24) (xy 373.38 142.24)) (stroke (width 0) (type default)) (uuid "d41deaef-5490-5a2f-8660-6ed4931df4ca")
+	)
+	(junction
+		(at 373.38 142.24) (diameter 0.65) (color 0 0 0 0) (uuid "c0fa8faf-c3c6-500a-84d2-e163be4f6baf")
+	)
+	(wire
+		(pts (xy 373.38 142.24) (xy 382.27 142.24)) (stroke (width 0) (type default)) (uuid "f1864a3a-db84-5084-a248-903e02792e44")
+	)
+	(wire
+		(pts (xy 373.38 142.24) (xy 373.38 138.43)) (stroke (width 0) (type default)) (uuid "eb4e2ed1-525d-5c2b-a10f-5eb23011188f")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG") (at 373.38 138.43 0) (unit 1) (in_bom no) (on_board no) (uuid "d30c6296-55d2-5df6-b0bb-209d92974533")
+		(property "Reference" "#FLG0410" (at 373.38 129.54 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Value" "PWR_FLAG" (at 373.38 132.08 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "" (at 373.38 138.43 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1" (uuid "593ebbde-04c2-5dd5-9fbd-6cb8f743e6fe"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015" (reference "#FLG0410") (unit 1))))
+	)
+	(wire
+		(pts (xy 340.36 142.24) (xy 340.36 165.1)) (stroke (width 0) (type default)) (uuid "dcc7094b-c619-52de-856d-239cd21217bb")
+	)
+	(wire
+		(pts (xy 340.36 165.1) (xy 354.33 165.1)) (stroke (width 0) (type default)) (uuid "8dc84219-525c-51e9-b96e-cdcc15a26684")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34de78f1-5ef1-50bb-8561-3925fd7ef1c4")
+		(property "Reference" "F411" (at 358.14 157.48 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "4A MINI" (at 358.14 160.401 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297004.U" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 165.1 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "5fe9f1a2-3a8c-5b8b-b853-4b05a449a65f")
+		)
+		(pin "2"
+			(uuid "3fca62ae-cb9d-5804-a8be-6e57333b0870")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 340.36 165.1) (diameter 0.65) (color 0 0 0 0) (uuid "ffb8ede9-0bf6-579b-b483-e90eb9b93348")
+	)
+	(wire
+		(pts (xy 361.95 165.1) (xy 373.38 165.1)) (stroke (width 0) (type default)) (uuid "6796d463-4710-568b-9ebc-d3497a1b57c0")
+	)
+	(junction
+		(at 373.38 165.1) (diameter 0.65) (color 0 0 0 0) (uuid "8ec3ecf5-a845-569f-8e75-e931b8371c7d")
+	)
+	(wire
+		(pts (xy 373.38 165.1) (xy 382.27 165.1)) (stroke (width 0) (type default)) (uuid "f8483fe2-7d11-59eb-a881-3a2e141c2f2f")
+	)
+	(wire
+		(pts (xy 373.38 165.1) (xy 373.38 161.29)) (stroke (width 0) (type default)) (uuid "f087a958-4447-5609-8128-3c601f98c075")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG") (at 373.38 161.29 0) (unit 1) (in_bom no) (on_board no) (uuid "fec48455-b3c3-5645-90df-3285ab29845e")
+		(property "Reference" "#FLG0411" (at 373.38 152.4 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Value" "PWR_FLAG" (at 373.38 154.94 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "" (at 373.38 161.29 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1" (uuid "51614e8a-0fb2-5922-b9af-fd83c424aa26"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015" (reference "#FLG0411") (unit 1))))
+	)
+	(wire
+		(pts (xy 340.36 165.1) (xy 340.36 187.96)) (stroke (width 0) (type default)) (uuid "a9265016-3eb4-559e-921e-3a5a4f5311ab")
+	)
+	(wire
+		(pts (xy 340.36 187.96) (xy 354.33 187.96)) (stroke (width 0) (type default)) (uuid "441177df-5979-5b86-9287-b6305abfbaa3")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 358.14 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8f0344b-76fe-5660-b02a-b4be0be580c9")
+		(property "Reference" "F412" (at 358.14 180.34 90) (effects (font (size 1.14 1.14))))
+		(property "Value" "3A MINI" (at 358.14 183.261 90) (effects (font (size 1.14 1.14))))
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer" "Keystone Electronics" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297003.U" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current." (at 358.14 187.96 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1"
+			(uuid "9d8cea0d-538d-57a9-a07e-7d40b5580542")
+		)
+		(pin "2"
+			(uuid "e5513e44-e924-5843-b3de-874a062cd178")
+		)
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "F412")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 361.95 187.96) (xy 373.38 187.96)) (stroke (width 0) (type default)) (uuid "b334abcf-88cc-5ccc-a2e2-89ff437cc2a7")
+	)
+	(junction
+		(at 373.38 187.96) (diameter 0.65) (color 0 0 0 0) (uuid "16e6f720-a927-507b-adda-6822f76b0f33")
+	)
+	(wire
+		(pts (xy 373.38 187.96) (xy 382.27 187.96)) (stroke (width 0) (type default)) (uuid "83481db1-3395-5531-b865-1efe1caa445b")
+	)
+	(wire
+		(pts (xy 373.38 187.96) (xy 373.38 184.15)) (stroke (width 0) (type default)) (uuid "45dc0d3f-1670-5532-a8d6-77642322b3f6")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG") (at 373.38 184.15 0) (unit 1) (in_bom no) (on_board no) (uuid "becd91e9-1f8c-5e8e-88e3-eafb007c845e")
+		(property "Reference" "#FLG0412" (at 373.38 175.26 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Value" "PWR_FLAG" (at 373.38 177.8 0) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "" (at 373.38 184.15 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(pin "1" (uuid "31dd6725-8261-5f19-955b-ad3bcf6a8fd0"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015" (reference "#FLG0412") (unit 1))))
+	)
+	(label "GND"
+		(at 370.84 200.66 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "6f18cf55-096b-5385-9d93-150ce584bd5a")
+	)
+	(wire
+		(pts (xy 370.84 200.66) (xy 382.27 200.66)) (stroke (width 0) (type default)) (uuid "9b69ddea-26bd-5d24-b047-c36ea19e0264")
+	)
+	(wire
+		(pts (xy 419.10 142.24) (xy 429.26 142.24)) (stroke (width 0) (type default)) (uuid "5f56e1a6-fa93-5159-b1fe-20d4c223cf65")
+	)
+	(hierarchical_label "Brake1_12V"
+		(shape output)
+		(at 429.26 142.24 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "85c7bc5c-173a-53c4-b6ed-947de4d06dc5")
+	)
+	(text "F401"
+		(exclude_from_sim no) (at 421.64 140.081 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "2e79d405-3172-50f6-a93d-d667060a5e87")
+	)
+	(wire
+		(pts (xy 419.10 153.67) (xy 429.26 153.67)) (stroke (width 0) (type default)) (uuid "d55751ae-14ed-5596-90d5-c254ac4ffc90")
+	)
+	(hierarchical_label "Brake2_12V"
+		(shape output)
+		(at 429.26 153.67 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "c444b054-9f44-5007-846d-f29a4c4b87cc")
+	)
+	(text "F402"
+		(exclude_from_sim no) (at 421.64 151.511 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "cf83cd2d-8ba2-5049-a5da-1c9668b3bd8e")
+	)
+	(wire
+		(pts (xy 419.10 165.1) (xy 429.26 165.1)) (stroke (width 0) (type default)) (uuid "a18d0ac6-35e3-5286-9ae7-0f7c347a7467")
+	)
+	(hierarchical_label "Transciever_12v"
+		(shape output)
+		(at 429.26 165.1 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "995dfa11-d1bd-565f-aa76-02ce64e167ee")
+	)
+	(text "F403"
+		(exclude_from_sim no) (at 421.64 162.941 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "852b6f09-1632-5592-9805-af589d93aa49")
+	)
+	(wire
+		(pts (xy 419.10 176.53) (xy 429.26 176.53)) (stroke (width 0) (type default)) (uuid "78b5156f-ea6a-5ee9-91d1-171c5f3a328d")
+	)
+	(hierarchical_label "DAQ_12V"
+		(shape output)
+		(at 429.26 176.53 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "84057bb6-5604-5a43-b30b-75a727b22ba9")
+	)
+	(text "F405"
+		(exclude_from_sim no) (at 421.64 174.371 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "55674510-97a7-5ca8-a2f7-cf2aa5977e53")
+	)
+	(wire
+		(pts (xy 419.10 187.96) (xy 429.26 187.96)) (stroke (width 0) (type default)) (uuid "d7c882e8-3e5f-5f1a-a092-5894d4a88153")
+	)
+	(hierarchical_label "INV_12V"
+		(shape output)
+		(at 429.26 187.96 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "7219269c-b1c6-5780-820d-2293c668354e")
+	)
+	(text "F408"
+		(exclude_from_sim no) (at 421.64 185.801 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "31a67bd4-6020-574a-abe5-190292784ad9")
+	)
+	(sheet
+  (at 382.27 132.08) (size 36.83 74.93)
+  (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+  (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "d9aacfb8-8ea2-5bcd-9f3c-7e4f2c371353")
+  (property "Sheetname" "Electronic Fuses" (at 382.27 130.81 0) (effects (font (size 1.42 1.42)) (justify left bottom)))
+  (property "Sheetfile" "Electronic_Fuses.kicad_sch" (at 382.27 208.28 0) (hide yes) (effects (font (size 1 1)) (justify left top)))
+  (pin "BSPD_IN" input (at 382.27 142.24 180) (uuid "fdb8cc93-0e2c-5908-8dc2-f8f6ee69700d") (effects (font (size 1.03 1.03)) (justify left)))
+  (pin "AUX_IN" input (at 382.27 165.1 180) (uuid "8b89171b-073d-59b6-b3cf-ff2cec06081c") (effects (font (size 1.03 1.03)) (justify left)))
+  (pin "INV_IN" input (at 382.27 187.96 180) (uuid "9380f3b3-0ae9-5c0a-868f-6097eb7edaf5") (effects (font (size 1.03 1.03)) (justify left)))
+  (pin "GND" passive (at 382.27 200.66 180) (uuid "9373b3d8-5be0-509f-8904-3b6683c95fd3") (effects (font (size 1.03 1.03)) (justify left)))
+  (pin "Brake1_12V" output (at 419.10 142.24 0) (uuid "92637b92-c9a0-507c-bd8a-923c6ce6825c") (effects (font (size 1.03 1.03)) (justify right)))
+  (pin "Brake2_12V" output (at 419.10 153.67 0) (uuid "3c702ca5-c59e-5f3a-b1fd-885fca2cdf88") (effects (font (size 1.03 1.03)) (justify right)))
+  (pin "Transciever_12v" output (at 419.10 165.1 0) (uuid "85ff5305-bf56-58e1-a3d6-8c1891ae696b") (effects (font (size 1.03 1.03)) (justify right)))
+  (pin "DAQ_12V" output (at 419.10 176.53 0) (uuid "a7a1f80a-f060-5b5f-a544-e05220cdf19e") (effects (font (size 1.03 1.03)) (justify right)))
+  (pin "INV_12V" output (at 419.10 187.96 0) (uuid "fbc9ba47-135b-5e45-9f55-30513f3084a3") (effects (font (size 1.03 1.03)) (justify right)))
+  (instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015" (page "9"))))
+	)
+	(text "F410 backs up brake 1 only. F411 feeds brake 2, transceiver and DDAQ."
+		(exclude_from_sim no) (at 334.01 217.17 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "a8d7bd0a-517b-5f27-819d-86cc7cee7d77")
+	)
+	(text "F412 backs up F408. KL30 and KL15 share the inverter feed on J301.58 and .59."
+		(exclude_from_sim no) (at 334.01 222.25 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "9e53270e-df0a-5f1a-8023-e67b4cfc2239")
+	)
+	(text "Fit a separate M 630 mA fuse at the external iso175 positive supply tap."
+		(exclude_from_sim no) (at 334.01 227.33 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "5c33fadb-c5db-5d0e-a466-2934e9051110")
+	)
+	(text "F409 is provisional. Check IR pickup and DC switching capacity before use."
+		(exclude_from_sim no) (at 334.01 232.41 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "966856bf-da5b-5ff9-829c-54f9a91cc3de")
+	)
+	(text "Budget values only. Check wires, holder temperature and fault current."
+		(exclude_from_sim no) (at 334.01 237.49 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "5cc83f63-3a8a-54e9-9865-0d79659181de")
+	)
+	(text "Fuse both GLV feeds upstream. J303.5 to .6 bypasses F400."
+		(exclude_from_sim no) (at 334.01 242.57 0) (effects (font (size 1.17 1.17)) (justify left bottom)) (uuid "dd1f0005-a485-5d9e-90fb-c851b6484841")
 	)
 	(text "Fan and pump outputs"
 		(exclude_from_sim no)
@@ -6122,7 +5698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97b292a9-86a9-4d2b-a3b3-b5ddc19e3c7c")
-		(property "Reference" "F410"
+		(property "Reference" "F430"
 			(at 243.84 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6133,7 +5709,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10 A"
+		(property "Value" "10A MINI"
 			(at 243.84 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6144,7 +5720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
 			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6155,7 +5731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
 			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6166,7 +5742,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MINI holder and replaceable 32 VDC insert. Validate pulse life and available fault current."
 			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6177,6 +5753,10 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Keystone Electronics" (at 241.3 118.11 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Manufacturer Part" "3568" (at 241.3 118.11 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "MPN" "3568" (at 241.3 118.11 0) (hide yes) (effects (font (size 1.08 1.08))))
+		(property "Fuse insert" "Littelfuse 0297010.U" (at 241.3 118.11 0) (hide yes) (effects (font (size 1.08 1.08))))
 		(pin "1"
 			(uuid "22429f0e-e0c2-42f4-aea2-6b1459a86d39")
 		)
@@ -6186,7 +5766,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "F410")
+					(reference "F430")
 					(unit 1)
 				)
 			)
@@ -6333,7 +5913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1e4f0b3-6169-4877-80be-4d3a410ebe69")
-		(property "Reference" "C405"
+		(property "Reference" "C425"
 			(at 269.875 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6397,7 +5977,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "C405")
+					(reference "C425")
 					(unit 1)
 				)
 			)
@@ -6741,7 +6321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccb905ab-6d99-4594-a741-1380cffca6fb")
-		(property "Reference" "R405"
+		(property "Reference" "R425"
 			(at 223.52 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6803,7 +6383,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R405")
+					(reference "R425")
 					(unit 1)
 				)
 			)
@@ -6820,7 +6400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92697f9f-a67a-4ab2-8a38-a4c9dc68bac4")
-		(property "Reference" "R406"
+		(property "Reference" "R426"
 			(at 223.52 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6882,7 +6462,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R406")
+					(reference "R426")
 					(unit 1)
 				)
 			)
@@ -6975,7 +6555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e56d121-077a-4dce-98c3-667a829c0180")
-		(property "Reference" "R407"
+		(property "Reference" "R427"
 			(at 233.68 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7039,7 +6619,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R407")
+					(reference "R427")
 					(unit 1)
 				)
 			)
@@ -7076,7 +6656,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e64f340-4d3d-48ba-838a-c629bb2b0e34")
-		(property "Reference" "R408"
+		(property "Reference" "R428"
 			(at 223.52 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7138,7 +6718,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R408")
+					(reference "R428")
 					(unit 1)
 				)
 			)
@@ -7208,7 +6788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fa473ef-5711-46eb-ab97-5aa7443cab12")
-		(property "Reference" "C406"
+		(property "Reference" "C426"
 			(at 219.075 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7272,7 +6852,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "C406")
+					(reference "C426")
 					(unit 1)
 				)
 			)
@@ -7309,7 +6889,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "348b803f-ff59-4175-b2ab-8941a22e1007")
-		(property "Reference" "D405"
+		(property "Reference" "D425"
 			(at 198.12 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7407,7 +6987,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "D405")
+					(reference "D425")
 					(unit 1)
 				)
 			)
@@ -7548,7 +7128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3962af25-f2a5-452e-88a9-348aefb39fbe")
-		(property "Reference" "R409"
+		(property "Reference" "R429"
 			(at 243.84 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7612,7 +7192,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R409")
+					(reference "R429")
 					(unit 1)
 				)
 			)
@@ -7722,7 +7302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f42877d0-dd90-4ac2-9504-593e8281c89f")
-		(property "Reference" "D403"
+		(property "Reference" "D423"
 			(at 262.89 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,7 +7366,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "D403")
+					(reference "D423")
 					(unit 1)
 				)
 			)
@@ -7823,7 +7403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e97a481-2ba7-4729-a2b6-ca8fed1a6374")
-		(property "Reference" "C407"
+		(property "Reference" "C427"
 			(at 274.955 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +7467,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "C407")
+					(reference "C427")
 					(unit 1)
 				)
 			)
@@ -7913,7 +7493,7 @@
 		)
 		(uuid "177aebee-0634-452b-82ef-e21ec1785a59")
 	)
-	(text "Fan: 7 A maximum, 5.6 to 6 A in testing. J301.31 contact limit is 7.5 A."
+	(text "J303.3 fan supply, J303.4 return. 7 A design, 5.6 to 6 A measured."
 		(exclude_from_sim no)
 		(at 196.85 167.64 0)
 		(effects
@@ -7967,7 +7547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea2869cc-692e-4df7-81d2-d0178a17de62")
-		(property "Reference" "R410"
+		(property "Reference" "R430"
 			(at 223.52 186.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8029,7 +7609,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R410")
+					(reference "R430")
 					(unit 1)
 				)
 			)
@@ -8072,7 +7652,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ee66fb1-8a0c-44d7-a96c-c418eef305ec")
-		(property "Reference" "R411"
+		(property "Reference" "R431"
 			(at 228.6 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8136,7 +7716,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "R411")
+					(reference "R431")
 					(unit 1)
 				)
 			)
@@ -8431,7 +8011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34408db6-9692-4d6d-8efc-51f6d09c85a5")
-		(property "Reference" "D404"
+		(property "Reference" "D424"
 			(at 269.24 186.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8495,7 +8075,7 @@
 		(instances
 			(project "Motherboard"
 				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
-					(reference "D404")
+					(reference "D424")
 					(unit 1)
 				)
 			)
@@ -8521,7 +8101,7 @@
 		)
 		(uuid "b2750cce-4b41-4157-b92e-63307ea15849")
 	)
-	(text "PUMP_PWM is open drain. U201 HIGH pulls the pump wire LOW, so duty is inverted."
+	(text "J301.32 open-drain PWM is inverted. J303.6 supplies pump power. Return to GLV distribution."
 		(exclude_from_sim no)
 		(at 196.85 204.47 0)
 		(effects
@@ -8613,5 +8193,118 @@
 			(justify left bottom)
 		)
 		(uuid "5b515afa-fd8b-4c6a-af1d-c57e748a4fde")
+	)
+	(junction (at 266.7 124.46) (diameter 0) (color 0 0 0 0) (uuid "cc730bb5-a079-4db4-91be-849586aeb9fb"))
+	(wire
+		(pts (xy 266.7 124.46) (xy 289.56 124.46)) (stroke (width 0) (type default)) (uuid "835534c6-db6c-4eb8-b4d5-74810932d388")
+	)
+	(junction (at 289.56 124.46) (diameter 0) (color 0 0 0 0) (uuid "b722e0f4-1919-4c5c-9a97-75bc2f886873"))
+	(wire
+		(pts (xy 289.56 124.46) (xy 311.15 124.46)) (stroke (width 0) (type default)) (uuid "608e2b6d-aaa8-46b5-a235-daff63fba457")
+	)
+	(symbol
+		(lib_id "Device:C") (at 289.56 128.27 0) (unit 1) (body_style 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "502ab292-b53c-4a9e-9ae0-3fa0cdb65b51")
+		(property "Reference" "C429" (at 292.735 127 0) (effects (font (size 1.12 1.12)) (justify left)))
+		(property "Value" "1 µF / 50 V" (at 292.735 129.54 0) (effects (font (size 1.12 1.12)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 289.56 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C28323.html" (at 289.56 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 289.56 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Manufacturer Part" "CL21B105KBFNNNE" (at 289.56 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "LCSC" "C28323" (at 289.56 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(pin "1" (uuid "640522c9-dca7-42e9-9d87-a9e3da372574")) (pin "2" (uuid "134f607e-b511-49a7-81ab-008efb8957ea"))
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "C429")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 289.56 132.08) (xy 289.56 134.62)) (stroke (width 0) (type default)) (uuid "90f6dffc-e4f2-46cb-8df8-8783d2fefb59")
+	)
+	(label "GND" (at 289.56 134.62 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "58cac5ca-5dff-4d0a-a4ae-c3edee26e1be"))
+	(symbol
+		(lib_id "Device:C_Polarized") (at 311.15 128.27 0) (unit 1) (body_style 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+		(uuid "6f028f6e-4ac7-43c7-90ee-6f67494cd2cb")
+		(property "Reference" "C428" (at 314.325 127 0) (effects (font (size 1.12 1.12)) (justify left)))
+		(property "Value" "470 µF / 35 V" (at 314.325 129.54 0) (effects (font (size 1.12 1.12)) (justify left)))
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" (at 311.15 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Datasheet" "https://industrial.panasonic.com/sa/products/pt/aluminum-cap-lead/models/EEUFR1V471" (at 311.15 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Manufacturer" "Panasonic" (at 311.15 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "Manufacturer Part" "EEU-FR1V471" (at 311.15 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(property "LCSC" "C178715" (at 311.15 128.27 0) (hide yes) (effects (font (size 1.12 1.12))))
+		(pin "1" (uuid "32e3ac10-8e49-4424-a9e7-242de4e1b895")) (pin "2" (uuid "46e13ad4-e90f-426f-8a02-e94d0981379f"))
+		(instances
+			(project "Motherboard"
+				(path "/86234b81-cb44-4493-bf4c-8efc33280840/e6ee0426-1b52-5116-b4b7-81fa63926015"
+					(reference "C428")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 311.15 132.08) (xy 311.15 134.62)) (stroke (width 0) (type default)) (uuid "c12f3341-d26a-4746-a1a0-db4d9012d86f")
+	)
+	(label "GND" (at 311.15 134.62 0) (effects (font (size 1.12 1.12)) (justify left bottom)) (uuid "f8541197-be1b-4c60-b0df-9bd46a901bed"))
+	(text "Fan supply    /    PCB placement"
+		(exclude_from_sim no) (at 264.16 105.41 0) (effects (font (size 1.49 1.49) (bold yes)) (justify left)) (uuid "4cbd0b1d-34d4-45a9-982b-edfc2d884426")
+	)
+	(text "Place C425 and C429 at U403 pin 15 with short GND paths."
+		(exclude_from_sim no) (at 264.16 110.49 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "bde80b0d-72d5-4866-a21e-755287ccf056")
+	)
+	(text "Fit C428 nearby. Keep D423 and C427 close to OUT."
+		(exclude_from_sim no) (at 264.16 114.3 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "a8ba36f1-7f57-492a-9e63-d069a1e2b198")
+	)
+	(text "Route J303.4 back to J303.2 away from sensor returns."
+		(exclude_from_sim no) (at 264.16 118.11 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "b9af0fcd-544b-4a01-a071-7c1ab15dc517")
+	)
+	(rectangle (start 190.5 226.06) (end 321.31 275.59) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "e15e409d-7295-499d-b9dd-ae4684496436"))
+	(text "Fan harness    /    Off-board parts only"
+		(exclude_from_sim no) (at 196.85 231.14 0) (effects (font (size 1.65 1.65) (bold yes)) (justify left)) (uuid "a1f228e8-23df-4681-a1d8-95e11b073ede")
+	)
+	(text "Twist the pair. Keep it clear of sensor wiring. Fit an optional clamp ferrite around both leads near the fan."
+		(exclude_from_sim no) (at 196.85 236.22 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "d293c9b8-0390-4778-b94e-c7aa1068dba5")
+	)
+	(text "J303.3    FAN_12V"
+		(exclude_from_sim no) (at 196.85 245.11 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "cf76214d-2b60-4ab5-8603-9186d130171e")
+	)
+	(text "J303.4    GND"
+		(exclude_from_sim no) (at 196.85 260.35 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "27ab4d89-3b03-478d-9cc9-d009659d4821")
+	)
+	(text "Ferrite"
+		(exclude_from_sim no) (at 242.57 252.73 0) (effects (font (size 1.1 1.1))) (uuid "8983f839-6b07-474c-9ff4-dbac4bb439ed")
+	)
+	(rectangle (start 236.22 241.3) (end 248.92 264.16) (stroke (width 0.25) (type dash) (color 89 132 162 1)) (fill (type none)) (uuid "ae734871-80ec-4b9a-a856-8128eb8cf2ce"))
+	(polyline (pts (xy 218.44 245.11) (xy 300.99 245.11)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "514c04c1-7c6a-439a-bb54-6aa47746aa73"))
+	(circle (center 269.24 245.11) (radius 0.46) (stroke (width 0.15) (type default) (color 41 85 123 1)) (fill (type outline)) (uuid "2c6038b6-1df6-47ce-a8d3-a81db99015b4"))
+	(polyline (pts (xy 218.44 260.35) (xy 300.99 260.35)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "283dacd2-fb7e-416d-a7fd-c6b8222a6be8"))
+	(circle (center 269.24 260.35) (radius 0.46) (stroke (width 0.15) (type default) (color 41 85 123 1)) (fill (type outline)) (uuid "6cba2768-dc25-4ee7-b4ca-79d2a51b851d"))
+	(polyline (pts (xy 269.24 245.11) (xy 269.24 251.714)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "4df2c8cb-298e-4f35-b92d-edb46d7c4ebd"))
+	(polyline (pts (xy 269.24 253.746) (xy 269.24 260.35)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "943a2133-4cb4-4a63-aac8-118f0ee1eda5"))
+	(polyline (pts (xy 266.7 251.714) (xy 271.78 251.714)) (stroke (width 0.56) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "4e88f64c-6219-4e58-9e21-4077cc8db002"))
+	(polyline (pts (xy 266.7 253.746) (xy 271.78 253.746)) (stroke (width 0.56) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "634ef4a4-d818-41c7-8b1f-7ade99c296bd"))
+	(text "C_FAN"
+		(exclude_from_sim no) (at 273.05 250.825 0) (effects (font (size 1.15 1.15) (bold yes)) (justify left)) (uuid "e4a72645-abc7-47be-8185-76861040b6ea")
+	)
+	(text "100 nF / 50 V"
+		(exclude_from_sim no) (at 273.05 254.635 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "dde7c6af-d12f-4655-9320-8b77afc50b53")
+	)
+	(circle (center 300.99 252.73) (radius 4.445) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "7de27b58-abce-4e41-999b-3662c2145fcc"))
+	(polyline (pts (xy 300.99 245.11) (xy 300.99 248.285)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "de753fa3-8350-4076-a995-7206db6def9f"))
+	(polyline (pts (xy 300.99 257.175) (xy 300.99 260.35)) (stroke (width 0.28) (type default) (color 41 85 123 1)) (fill (type none)) (uuid "c3435608-3fe7-45c9-b4b5-443a63c20f7f"))
+	(text "M"
+		(exclude_from_sim no) (at 300.99 252.73 0) (effects (font (size 2 2) (bold yes))) (uuid "4f7eb46e-c94a-43f8-886d-f3dd0c19d92a")
+	)
+	(text "Fan"
+		(exclude_from_sim no) (at 307.34 252.73 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "da938121-55eb-4bcb-a223-9c8134e0ed0f")
+	)
+	(text "Fit C_FAN directly across the brush terminals with short leads if the motor lacks equivalent suppression."
+		(exclude_from_sim no) (at 196.85 269.24 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "0d3f994b-1560-43e6-9a0e-2e15686fea9e")
 	)
 )

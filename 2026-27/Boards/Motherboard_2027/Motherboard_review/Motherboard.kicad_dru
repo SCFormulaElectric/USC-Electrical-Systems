@@ -1,0 +1,9 @@
+(version 1)
+(rule "Standard plated and nonplated drills"
+ (constraint hole_size (min 0.30mm)))
+(rule "Factory thermal array on eFuse EP25 only"
+ (condition "A.Type == 'Pad' && A.Pad_Number == '25' && (A.Reference == 'F401' || A.Reference == 'F402' || A.Reference == 'F403' || A.Reference == 'F405' || A.Reference == 'F408')")
+ (constraint hole_size (min 0.20mm)))
+(rule "U202 factory LGA lands only"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U202' && B.Reference == 'U202'")
+ (constraint clearance (min 0.15mm)))

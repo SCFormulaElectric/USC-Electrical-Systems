@@ -1,0 +1,1288 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9ed48056-2696-5496-89a3-a1ff6c969396")
+	(paper "A4")
+	(title_block (title "Roll Hoop Lights and Buzzers") (company "USC Formula SAE") (rev "Integration"))
+	(lib_symbols
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:AO3400A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3400A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VCU_2027:V_R_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names (hide yes)
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "V_R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "V_R_US_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Roll Hoop Lights and Buzzers"
+		(exclude_from_sim no) (at 19.05 22.86 0) (effects (font (size 3.1 3.1) (bold yes)) (justify left bottom)) (uuid "c715d793-623c-477a-8758-780f5fc6ee61")
+	)
+	(text "Motherboard 2027     /     VCU outputs     /     J301"
+		(exclude_from_sim no) (at 168.91 22.86 0) (effects (font (size 1.55 1.55) (bold yes)) (justify left bottom)) (uuid "126d7a6d-b36e-4970-b759-060e6320464c")
+	)
+	(rectangle
+		(start 19.05 30.48) (end 157.48 67.31) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "9ce66709-7dc3-4b86-a5f9-76abd6b553f5")
+	)
+	(text "PE9     /     Red TSSI     /     J301.63"
+		(exclude_from_sim no) (at 33.02 39.37 0) (effects (font (size 1.34 1.34) (bold yes)) (justify left bottom)) (uuid "4efe1cee-e7f8-4fe1-b22f-7b261ce015ad")
+	)
+	(hierarchical_label "TSSI_RED_EN"
+		(shape input) (at 49.53 46.99 180) (effects (font (size 1.08 1.08)) (justify right)) (uuid "d55bdb97-aaac-41f8-a678-2aa05fe18ee4")
+	)
+	(wire
+		(pts (xy 49.53 46.99) (xy 55.88 46.99)) (stroke (width 0) (type default)) (uuid "4a252de1-955c-4d02-ba3e-2646b3d4e64a")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 59.69 46.99 90) (unit 1) (in_bom yes) (on_board yes) (uuid "316e9a60-9185-4a2e-aa3b-ffdeb161ee26")
+		(property "Reference" "R266" (at 59.69 41.3385 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "1k" (at 59.69 43.7515 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 59.69 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "979fd70c-9fcd-4fc8-9f48-af8946140e05"))
+		(pin "2" (uuid "0a6fe50f-9df7-493d-bf5c-1d04974ec4b7"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R266") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 46.99) (xy 71.12 46.99)) (stroke (width 0) (type default)) (uuid "274ef56f-efe1-4ac8-9a43-2c5c03b68035")
+	)
+	(junction
+		(at 71.12 46.99) (diameter 0.65) (color 0 0 0 0) (uuid "c17780b4-e220-4f40-b66b-771384a4006b")
+	)
+	(wire
+		(pts (xy 71.12 46.99) (xy 80.01 46.99)) (stroke (width 0) (type default)) (uuid "111a7632-771a-49ed-9079-65ccda079d62")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 71.12 54.61 0) (unit 1) (in_bom yes) (on_board yes) (uuid "cefdb1b1-c0fb-40a2-b15c-deebd63fa631")
+		(property "Reference" "R267" (at 74.422 53.34 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "10k" (at 74.422 55.753 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17414" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±1% 125 mW 0805" (at 71.12 54.61 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "d54dc119-05f4-4249-9e80-6707a2789e6f"))
+		(pin "2" (uuid "7ea30482-1621-4e3c-b730-2b9f87e15445"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R267") (unit 1))))
+	)
+	(wire
+		(pts (xy 71.12 46.99) (xy 71.12 50.8)) (stroke (width 0) (type default)) (uuid "199f6536-dc11-4cb9-8563-4ee5c4865c4d")
+	)
+	(wire
+		(pts (xy 71.12 58.42) (xy 71.12 59.69)) (stroke (width 0) (type default)) (uuid "11ad8e01-9991-4686-b23e-40c63918e379")
+	)
+	(wire
+		(pts (xy 71.12 59.69) (xy 87.63 59.69)) (stroke (width 0) (type default)) (uuid "d9bb1ff6-e425-452d-ad82-6941b5f8ebe3")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A") (at 85.09 46.99 0) (unit 1) (in_bom yes) (on_board yes) (uuid "dd0ff5f2-491b-4155-805a-2b3c5f40003c")
+		(property "Reference" "Q254" (at 92.71 45.72 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "AO3400A" (at 92.71 48.133 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Alpha & Omega Semiconductor" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "AO3400A" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C20917" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "AO3400A" (at 85.09 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "b2d06eb0-8ebc-4c8d-8656-468f15d768a4"))
+		(pin "2" (uuid "78846e22-fde9-47c7-a025-660879c05b40"))
+		(pin "3" (uuid "d26bebca-fd1e-407a-b9b5-f2b37b11ba19"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "Q254") (unit 1))))
+	)
+	(wire
+		(pts (xy 87.63 52.07) (xy 87.63 59.69)) (stroke (width 0) (type default)) (uuid "c25a279e-510e-4bef-aefb-d93b811a68c6")
+	)
+	(junction
+		(at 87.63 59.69) (diameter 0.65) (color 0 0 0 0) (uuid "c9b01c82-d1bc-4eab-823c-722838f24402")
+	)
+	(wire
+		(pts (xy 87.63 59.69) (xy 107.95 59.69)) (stroke (width 0) (type default)) (uuid "b1c4cb38-a195-43a7-8dba-8f8623d62628")
+	)
+	(wire
+		(pts (xy 87.63 41.91) (xy 87.63 38.1)) (stroke (width 0) (type default)) (uuid "62f59da8-8052-41f9-a69c-08fbe0f1ba04")
+	)
+	(wire
+		(pts (xy 87.63 38.1) (xy 107.95 38.1)) (stroke (width 0) (type default)) (uuid "b4bf49fb-aecd-4cde-b821-1b6ff22678aa")
+	)
+	(junction
+		(at 107.95 38.1) (diameter 0.65) (color 0 0 0 0) (uuid "05454845-794d-4f78-b64b-d8bcb866a5ad")
+	)
+	(symbol
+		(lib_id "Device:D_TVS") (at 107.95 46.99 90) (unit 1) (in_bom yes) (on_board yes) (uuid "b3b610b4-c878-4b98-986c-ebfaa3aa23ed")
+		(property "Reference" "D254" (at 111.76 45.72 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Value" "SMAJ15CA" (at 111.76 48.133 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 107.95 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C499741.html" (at 107.95 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "SMC" (at 107.95 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMAJ15CA" (at 107.95 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C499741" (at 107.95 46.99 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "b8726952-39bc-4859-9507-e661b33d05bd"))
+		(pin "2" (uuid "957ba633-24c5-45a4-a870-50f0c18fb935"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "D254") (unit 1))))
+	)
+	(wire
+		(pts (xy 107.95 38.1) (xy 107.95 43.18)) (stroke (width 0) (type default)) (uuid "159b7310-1d4d-4d85-b39c-3c3791f48267")
+	)
+	(wire
+		(pts (xy 107.95 50.8) (xy 107.95 59.69)) (stroke (width 0) (type default)) (uuid "9a5069a1-a8a8-4f08-8f67-3ca364bacd28")
+	)
+	(wire
+		(pts (xy 107.95 38.1) (xy 125.73 38.1)) (stroke (width 0) (type default)) (uuid "53caca65-0f1e-46ec-8266-5a4aa7d8b742")
+	)
+	(hierarchical_label "TSSI_RED"
+		(shape output) (at 125.73 38.1 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "68d77eff-66b4-4b29-866e-f1460e09495c")
+	)
+	(junction
+		(at 107.95 59.69) (diameter 0.65) (color 0 0 0 0) (uuid "ac4db632-7bad-40e4-bb61-e4c265960f78")
+	)
+	(wire
+		(pts (xy 107.95 59.69) (xy 125.73 59.69)) (stroke (width 0) (type default)) (uuid "e5d43a74-a281-4d5e-9707-3a00fa377c5d")
+	)
+	(hierarchical_label "GND"
+		(shape passive) (at 125.73 59.69 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "34b742db-a09f-4d67-a2e7-0c5704cda6cc")
+	)
+	(rectangle
+		(start 19.05 72.39) (end 157.48 109.22) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "59ac91ac-82b0-480a-ac27-407eba43edaa")
+	)
+	(text "PE10     /     Green TSSI   /   J301.64"
+		(exclude_from_sim no) (at 33.02 81.28 0) (effects (font (size 1.34 1.34) (bold yes)) (justify left bottom)) (uuid "29a80291-3e57-41a8-b1f7-1069dcb46b65")
+	)
+	(hierarchical_label "TSSI_GREEN_EN"
+		(shape input) (at 49.53 88.9 180) (effects (font (size 1.08 1.08)) (justify right)) (uuid "5b2b1b12-b7b8-4a7c-a955-2ab83aed96bf")
+	)
+	(wire
+		(pts (xy 49.53 88.9) (xy 55.88 88.9)) (stroke (width 0) (type default)) (uuid "1db82d63-39c7-4332-9788-7b3d30074f02")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 59.69 88.9 90) (unit 1) (in_bom yes) (on_board yes) (uuid "4d97cdc1-5192-4e17-9c03-c3f6f6319eae")
+		(property "Reference" "R268" (at 59.69 83.2485 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "1k" (at 59.69 85.6615 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 59.69 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "30ef843a-40f8-4b71-8dc0-9eaf4e194c2f"))
+		(pin "2" (uuid "120da2db-08cc-44eb-a48d-01af3afc9726"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R268") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 88.9) (xy 71.12 88.9)) (stroke (width 0) (type default)) (uuid "2d92e86f-1e62-4056-8981-4b588ddf57f2")
+	)
+	(junction
+		(at 71.12 88.9) (diameter 0.65) (color 0 0 0 0) (uuid "13c38423-2158-445e-ac34-e0df5a3f3f4e")
+	)
+	(wire
+		(pts (xy 71.12 88.9) (xy 80.01 88.9)) (stroke (width 0) (type default)) (uuid "fac20d48-5c8c-4add-a10c-eda40b2901fe")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 71.12 96.52 0) (unit 1) (in_bom yes) (on_board yes) (uuid "4162d988-c514-404a-8c98-a887eee0e27a")
+		(property "Reference" "R269" (at 74.422 95.25 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "10k" (at 74.422 97.663 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17414" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±1% 125 mW 0805" (at 71.12 96.52 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "4383b8ed-af7f-4de3-afb4-f60f2a6bb0a8"))
+		(pin "2" (uuid "21ee0352-d0d2-4e1b-b065-6b59e7bd7081"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R269") (unit 1))))
+	)
+	(wire
+		(pts (xy 71.12 88.9) (xy 71.12 92.71)) (stroke (width 0) (type default)) (uuid "7eede943-f108-4f4d-b324-fd06a16854b9")
+	)
+	(wire
+		(pts (xy 71.12 100.33) (xy 71.12 101.6)) (stroke (width 0) (type default)) (uuid "c16be72a-f67e-4384-a115-65e59ffd11bf")
+	)
+	(wire
+		(pts (xy 71.12 101.6) (xy 87.63 101.6)) (stroke (width 0) (type default)) (uuid "0751cd8e-3224-4184-8ecd-fe4f019c440a")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A") (at 85.09 88.9 0) (unit 1) (in_bom yes) (on_board yes) (uuid "324efd1f-3417-41e6-b5c5-4503932cac42")
+		(property "Reference" "Q255" (at 92.71 87.63 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "AO3400A" (at 92.71 90.043 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Alpha & Omega Semiconductor" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "AO3400A" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C20917" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "AO3400A" (at 85.09 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "21a876cb-3371-4394-aebb-407444761287"))
+		(pin "2" (uuid "29e9ba3f-5e60-43dd-b09e-e8d162e6da4b"))
+		(pin "3" (uuid "0397c952-8002-4c1d-ae30-f4df48666543"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "Q255") (unit 1))))
+	)
+	(wire
+		(pts (xy 87.63 93.98) (xy 87.63 101.6)) (stroke (width 0) (type default)) (uuid "51e36556-62b6-42f5-a8e1-b054c969ab76")
+	)
+	(junction
+		(at 87.63 101.6) (diameter 0.65) (color 0 0 0 0) (uuid "5f90e571-6054-4ac8-b659-12c6e3f88343")
+	)
+	(wire
+		(pts (xy 87.63 101.6) (xy 107.95 101.6)) (stroke (width 0) (type default)) (uuid "62396810-848f-4fb7-a851-214ad06956cd")
+	)
+	(wire
+		(pts (xy 87.63 83.82) (xy 87.63 80.01)) (stroke (width 0) (type default)) (uuid "5dad357e-83a0-4bd1-b078-a5c65a305512")
+	)
+	(wire
+		(pts (xy 87.63 80.01) (xy 107.95 80.01)) (stroke (width 0) (type default)) (uuid "22080515-9b41-43b8-b801-322651e0041c")
+	)
+	(junction
+		(at 107.95 80.01) (diameter 0.65) (color 0 0 0 0) (uuid "e5e0f1f3-5b0f-4663-bc5c-18a68036331e")
+	)
+	(symbol
+		(lib_id "Device:D_TVS") (at 107.95 88.9 90) (unit 1) (in_bom yes) (on_board yes) (uuid "66b91b6d-2df0-430f-bd4b-7f40c83d8181")
+		(property "Reference" "D255" (at 111.76 87.63 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Value" "SMAJ15CA" (at 111.76 90.043 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 107.95 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C499741.html" (at 107.95 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "SMC" (at 107.95 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMAJ15CA" (at 107.95 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C499741" (at 107.95 88.9 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "8e71d4ea-df31-4299-8d07-328226c82565"))
+		(pin "2" (uuid "a058d314-2e6f-4ae9-a1b3-689f8503352b"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "D255") (unit 1))))
+	)
+	(wire
+		(pts (xy 107.95 80.01) (xy 107.95 85.09)) (stroke (width 0) (type default)) (uuid "486d30d6-d0d3-4106-95a1-8f488762546c")
+	)
+	(wire
+		(pts (xy 107.95 92.71) (xy 107.95 101.6)) (stroke (width 0) (type default)) (uuid "dd0e9b8c-4f12-4bdc-8e8e-ef5f0f0f59e4")
+	)
+	(wire
+		(pts (xy 107.95 80.01) (xy 125.73 80.01)) (stroke (width 0) (type default)) (uuid "f46119b1-a7d2-493e-84ac-bf2308a4504c")
+	)
+	(hierarchical_label "TSSI_GREEN"
+		(shape output) (at 125.73 80.01 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "a09bfec1-7c5c-4dce-87f2-9d640108f2ca")
+	)
+	(junction
+		(at 107.95 101.6) (diameter 0.65) (color 0 0 0 0) (uuid "43efe17a-01eb-48e2-9fa8-3bb10809a05c")
+	)
+	(wire
+		(pts (xy 107.95 101.6) (xy 125.73 101.6)) (stroke (width 0) (type default)) (uuid "a24aa6d8-0e00-4293-9b8a-26b0e5bdf26f")
+	)
+	(label "GND"
+		(at 125.73 101.6 0) (effects (font (size 1.08 1.08)) (justify left bottom)) (uuid "530137e5-e956-404d-a77a-256a4b42303a")
+	)
+	(rectangle
+		(start 19.05 114.3) (end 157.48 151.13) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "9e1e2c26-3d0d-46f3-9724-115d40170d73")
+	)
+	(text "PE11     /     RML check   /   J301.40 + 50"
+		(exclude_from_sim no) (at 33.02 123.19 0) (effects (font (size 1.34 1.34) (bold yes)) (justify left bottom)) (uuid "5ec3ef25-c37d-49c0-a82b-730e83652a94")
+	)
+	(hierarchical_label "RML_CHECK"
+		(shape input) (at 49.53 130.81 180) (effects (font (size 1.08 1.08)) (justify right)) (uuid "20e71a04-ea95-4162-b187-2ed0b88c389e")
+	)
+	(wire
+		(pts (xy 49.53 130.81) (xy 55.88 130.81)) (stroke (width 0) (type default)) (uuid "58821c68-e2f2-4d34-880a-e199a504e774")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 59.69 130.81 90) (unit 1) (in_bom yes) (on_board yes) (uuid "afdb3367-a7f3-4f36-9041-5dd34b911d9b")
+		(property "Reference" "R270" (at 59.69 125.1585 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "1k" (at 59.69 127.5715 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 59.69 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "96f82340-60c9-41b5-b1cc-f78550222884"))
+		(pin "2" (uuid "f9b1da57-cf9e-4c08-882e-b883adb6a741"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R270") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 130.81) (xy 71.12 130.81)) (stroke (width 0) (type default)) (uuid "d8f33666-ba0e-4ef7-90ac-bb8d7bf273f9")
+	)
+	(junction
+		(at 71.12 130.81) (diameter 0.65) (color 0 0 0 0) (uuid "4d612b98-d9f8-4983-94f1-67c396dee586")
+	)
+	(wire
+		(pts (xy 71.12 130.81) (xy 80.01 130.81)) (stroke (width 0) (type default)) (uuid "faddbd40-bb98-4adf-b701-f76e9d70d769")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 71.12 138.43 0) (unit 1) (in_bom yes) (on_board yes) (uuid "2ca3b441-827f-43d8-85f0-df16f58fbcbe")
+		(property "Reference" "R271" (at 74.422 137.16 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "10k" (at 74.422 139.573 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17414" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±1% 125 mW 0805" (at 71.12 138.43 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "5e23a2ab-d0aa-49d1-91c0-fe9fa17a0127"))
+		(pin "2" (uuid "2becf202-d586-451c-98d7-3501d0c6e9d9"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R271") (unit 1))))
+	)
+	(wire
+		(pts (xy 71.12 130.81) (xy 71.12 134.62)) (stroke (width 0) (type default)) (uuid "fa9ee93c-b0de-4ed8-8dd3-3bfa65d3028a")
+	)
+	(wire
+		(pts (xy 71.12 142.24) (xy 71.12 143.51)) (stroke (width 0) (type default)) (uuid "a6207796-7853-4e20-8ddd-a9f6acf2fac3")
+	)
+	(wire
+		(pts (xy 71.12 143.51) (xy 87.63 143.51)) (stroke (width 0) (type default)) (uuid "d12fc462-8338-4261-9b5d-67b07f980133")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A") (at 85.09 130.81 0) (unit 1) (in_bom yes) (on_board yes) (uuid "aa8b437e-9ab2-4d39-b75d-769bae2e364e")
+		(property "Reference" "Q256" (at 92.71 129.54 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "AO3400A" (at 92.71 131.953 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Alpha & Omega Semiconductor" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "AO3400A" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C20917" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "AO3400A" (at 85.09 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "245ed93e-7ec7-4db2-ad65-d0942c570c14"))
+		(pin "2" (uuid "b4d8a12c-411c-4f24-8e0a-a8afb696190a"))
+		(pin "3" (uuid "82ce7c1e-2d48-47d9-8ea1-7d311432b718"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "Q256") (unit 1))))
+	)
+	(wire
+		(pts (xy 87.63 135.89) (xy 87.63 143.51)) (stroke (width 0) (type default)) (uuid "2e032c66-fd2e-4f3d-808a-dfb1cd9865bf")
+	)
+	(junction
+		(at 87.63 143.51) (diameter 0.65) (color 0 0 0 0) (uuid "991654e0-1880-4b2a-a2a7-33fb0d4d612c")
+	)
+	(wire
+		(pts (xy 87.63 143.51) (xy 107.95 143.51)) (stroke (width 0) (type default)) (uuid "33c4fec1-d165-42ca-b7ab-5fa3068304f5")
+	)
+	(wire
+		(pts (xy 87.63 125.73) (xy 87.63 121.92)) (stroke (width 0) (type default)) (uuid "8f60dc0d-91b4-436d-98fb-887ad020d4d1")
+	)
+	(wire
+		(pts (xy 87.63 121.92) (xy 107.95 121.92)) (stroke (width 0) (type default)) (uuid "f2feebf7-2b35-4f73-948f-d4d51b657966")
+	)
+	(junction
+		(at 107.95 121.92) (diameter 0.65) (color 0 0 0 0) (uuid "407ba546-209c-4924-9318-e5d2e3847dcd")
+	)
+	(symbol
+		(lib_id "Device:D_TVS") (at 107.95 130.81 90) (unit 1) (in_bom yes) (on_board yes) (uuid "0a0ec45d-c5c8-4f39-893a-9c3e195f5cbf")
+		(property "Reference" "D256" (at 111.76 129.54 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Value" "SMAJ15CA" (at 111.76 131.953 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 107.95 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C499741.html" (at 107.95 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "SMC" (at 107.95 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMAJ15CA" (at 107.95 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C499741" (at 107.95 130.81 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "ba5b6ad9-89b1-4e32-bae3-7f05583e6f60"))
+		(pin "2" (uuid "259d5afe-5491-4d4e-81f9-fe30e55aa3a5"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "D256") (unit 1))))
+	)
+	(wire
+		(pts (xy 107.95 121.92) (xy 107.95 127)) (stroke (width 0) (type default)) (uuid "c2b890af-f581-4729-b7e1-7282c436fabf")
+	)
+	(wire
+		(pts (xy 107.95 134.62) (xy 107.95 143.51)) (stroke (width 0) (type default)) (uuid "f2779304-40b2-4411-a2bb-c97166c626b9")
+	)
+	(wire
+		(pts (xy 107.95 121.92) (xy 125.73 121.92)) (stroke (width 0) (type default)) (uuid "c6d54cdf-0fd4-4098-b933-5f7ad65b609d")
+	)
+	(hierarchical_label "RML_Signal"
+		(shape output) (at 125.73 121.92 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "86d78e31-84be-4868-bcc5-ea2520a1e97e")
+	)
+	(junction
+		(at 107.95 143.51) (diameter 0.65) (color 0 0 0 0) (uuid "d13ce179-c4d9-4bce-afea-c80be87f1754")
+	)
+	(wire
+		(pts (xy 107.95 143.51) (xy 125.73 143.51)) (stroke (width 0) (type default)) (uuid "3082598f-5169-4e23-80cf-85f0e769bc28")
+	)
+	(label "GND"
+		(at 125.73 143.51 0) (effects (font (size 1.08 1.08)) (justify left bottom)) (uuid "25cf6fcb-3c83-41f4-9aa5-12e43c201ce8")
+	)
+	(rectangle
+		(start 19.05 156.21) (end 157.48 193.04) (stroke (width 0.25) (type default) (color 89 132 162 1)) (fill (type none)) (uuid "b53e981f-4e14-482e-be1b-cc11b2312d5c")
+	)
+	(text "PE13     /     Piezo buzzers     /     J301.52"
+		(exclude_from_sim no) (at 33.02 165.1 0) (effects (font (size 1.34 1.34) (bold yes)) (justify left bottom)) (uuid "2f56f4c2-d484-4e21-8abc-2f835a63657f")
+	)
+	(hierarchical_label "BUZZER_EN"
+		(shape input) (at 49.53 172.72 180) (effects (font (size 1.08 1.08)) (justify right)) (uuid "6fbd1a28-2ac3-4485-956e-cd19f97fa447")
+	)
+	(wire
+		(pts (xy 49.53 172.72) (xy 55.88 172.72)) (stroke (width 0) (type default)) (uuid "301b4394-0afe-4da1-8b05-6233bba898e0")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 59.69 172.72 90) (unit 1) (in_bom yes) (on_board yes) (uuid "1337b04a-4350-493a-8653-c5cc72300ca4")
+		(property "Reference" "R274" (at 59.69 167.0685 90) (effects (font (size 1.08 1.08))))
+		(property "Value" "1k" (at 59.69 169.4815 90) (effects (font (size 1.08 1.08))))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1001T5E" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17513" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "1kΩ ±1% 125 mW 0805" (at 59.69 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "90ba96dd-2593-4910-aabf-d4dcfa041a61"))
+		(pin "2" (uuid "f3328948-a6db-42ff-bfc0-782d59107ddd"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R274") (unit 1))))
+	)
+	(wire
+		(pts (xy 63.5 172.72) (xy 71.12 172.72)) (stroke (width 0) (type default)) (uuid "37e9b9db-9fad-4341-8597-68a28e982f0d")
+	)
+	(junction
+		(at 71.12 172.72) (diameter 0.65) (color 0 0 0 0) (uuid "108ac4c6-f052-4681-bc4b-242a3b4cc84a")
+	)
+	(wire
+		(pts (xy 71.12 172.72) (xy 80.01 172.72)) (stroke (width 0) (type default)) (uuid "471250be-feb7-4bcf-99dc-f469961a73d2")
+	)
+	(symbol
+		(lib_id "VCU_2027:V_R_US") (at 71.12 180.34 0) (unit 1) (in_bom yes) (on_board yes) (uuid "5a73ee41-002d-449f-84aa-099956941d6b")
+		(property "Reference" "R275" (at 74.422 179.07 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "10k" (at 74.422 181.483 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "0805W8F1002T5E" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C17414" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(property "Description" "10kΩ ±1% 125 mW 0805" (at 71.12 180.34 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "12c1f54a-185c-45e1-8002-5386f60ba794"))
+		(pin "2" (uuid "5fb1270d-da9f-42cf-b2dc-2aeaded5e340"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "R275") (unit 1))))
+	)
+	(wire
+		(pts (xy 71.12 172.72) (xy 71.12 176.53)) (stroke (width 0) (type default)) (uuid "e47ec275-6c09-4c91-abcd-1326e410434e")
+	)
+	(wire
+		(pts (xy 71.12 184.15) (xy 71.12 185.42)) (stroke (width 0) (type default)) (uuid "1b08b895-b0ea-4291-bd46-b8a0f80ca611")
+	)
+	(wire
+		(pts (xy 71.12 185.42) (xy 87.63 185.42)) (stroke (width 0) (type default)) (uuid "80f2158a-0b3b-4e7a-91c3-063972a59408")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A") (at 85.09 172.72 0) (unit 1) (in_bom yes) (on_board yes) (uuid "d63ce40e-9236-4b6a-aaf8-2f01340787a0")
+		(property "Reference" "Q258" (at 92.71 171.45 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Value" "AO3400A" (at 92.71 173.863 0) (effects (font (size 1.08 1.08)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AO3400A.pdf" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "Alpha & Omega Semiconductor" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "AO3400A" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C20917" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "MPN" "AO3400A" (at 85.09 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "7904cf6c-6323-4d52-b23a-5fcb5cc94b18"))
+		(pin "2" (uuid "fcd722ed-ccfb-4805-ad9c-4aba5a99566e"))
+		(pin "3" (uuid "673f139f-2bd3-4c25-a103-06ccaaa58b8a"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "Q258") (unit 1))))
+	)
+	(wire
+		(pts (xy 87.63 177.8) (xy 87.63 185.42)) (stroke (width 0) (type default)) (uuid "42b473c7-8f97-46ff-ba3e-23d9fe82a0b6")
+	)
+	(junction
+		(at 87.63 185.42) (diameter 0.65) (color 0 0 0 0) (uuid "72f8eab4-5512-406a-9f75-889df727aef6")
+	)
+	(wire
+		(pts (xy 87.63 185.42) (xy 107.95 185.42)) (stroke (width 0) (type default)) (uuid "c99a4a07-0725-45a7-a644-c9c7b98b823d")
+	)
+	(wire
+		(pts (xy 87.63 167.64) (xy 87.63 163.83)) (stroke (width 0) (type default)) (uuid "ebb86e9e-3788-4bfe-8167-efb775c2747c")
+	)
+	(wire
+		(pts (xy 87.63 163.83) (xy 107.95 163.83)) (stroke (width 0) (type default)) (uuid "ccbf6419-39aa-47fd-a085-e5d48e740de3")
+	)
+	(junction
+		(at 107.95 163.83) (diameter 0.65) (color 0 0 0 0) (uuid "287cbc6d-ba41-492e-99e4-56f26175f4d6")
+	)
+	(symbol
+		(lib_id "Device:D_TVS") (at 107.95 172.72 90) (unit 1) (in_bom yes) (on_board yes) (uuid "7fb0313e-24b7-4d94-ba8b-200f165c0092")
+		(property "Reference" "D258" (at 111.76 171.45 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Value" "SMAJ15CA" (at 111.76 173.863 90) (effects (font (size 1.08 1.08)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 107.95 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C499741.html" (at 107.95 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer" "SMC" (at 107.95 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "Manufacturer Part" "SMAJ15CA" (at 107.95 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(property "LCSC" "C499741" (at 107.95 172.72 0) (hide yes) (effects (font (size 1 1))))
+		(pin "1" (uuid "728ccffd-209b-4f8a-a298-ca3bf4841bef"))
+		(pin "2" (uuid "e0d6158d-43f2-4cac-a35b-7304243f7e64"))
+		(instances (project "Motherboard" (path "/86234b81-cb44-4493-bf4c-8efc33280840/64606319-97cc-59f1-ba59-5d5ebc1d1a91" (reference "D258") (unit 1))))
+	)
+	(wire
+		(pts (xy 107.95 163.83) (xy 107.95 168.91)) (stroke (width 0) (type default)) (uuid "f5bbcd0f-f11d-4cec-a2ab-74eb87b48371")
+	)
+	(wire
+		(pts (xy 107.95 176.53) (xy 107.95 185.42)) (stroke (width 0) (type default)) (uuid "152691b5-e0a3-4496-a9ed-562280570bf9")
+	)
+	(wire
+		(pts (xy 107.95 163.83) (xy 125.73 163.83)) (stroke (width 0) (type default)) (uuid "0c5ee047-ae65-403c-afd1-f7a31022e47e")
+	)
+	(hierarchical_label "Speaker_Out"
+		(shape output) (at 125.73 163.83 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "37c4be45-e0c5-430d-b9e7-2590b9ea7fac")
+	)
+	(junction
+		(at 107.95 185.42) (diameter 0.65) (color 0 0 0 0) (uuid "554aaa8b-80f1-4c5e-adbc-a5cdfef92a92")
+	)
+	(wire
+		(pts (xy 107.95 185.42) (xy 125.73 185.42)) (stroke (width 0) (type default)) (uuid "19c16988-ebc6-48aa-8e8d-75ee08ce5181")
+	)
+	(label "GND"
+		(at 125.73 185.42 0) (effects (font (size 1.08 1.08)) (justify left bottom)) (uuid "87f2b0f5-2666-47f8-9e18-7807cd280a49")
+	)
+	(text "Output connections"
+		(exclude_from_sim no) (at 168.91 38.1 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "2eabd03d-4d3f-483c-bddb-6ed903dab9dc")
+	)
+	(text "Function"
+		(exclude_from_sim no) (at 168.91 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "860c5a5c-d614-4a06-9375-64c08e8223ec")
+	)
+	(text "U201"
+		(exclude_from_sim no) (at 199.39 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "77eea92a-8bcf-4c84-ac66-e0c0dd0ee829")
+	)
+	(text "Switch"
+		(exclude_from_sim no) (at 228.6 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "7cb0fc1c-f93f-42b4-85d2-67abd694dae2")
+	)
+	(text "J301"
+		(exclude_from_sim no) (at 252.73 46.99 0) (effects (font (size 1.33 1.33) (bold yes)) (justify left bottom)) (uuid "5911a81f-f40c-4da3-a43b-dd7e52afd51c")
+	)
+	(text "Red TSSI"
+		(exclude_from_sim no) (at 168.91 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "561a58b8-f79d-4361-ab6b-436d3460a9bb")
+	)
+	(text "PE9  /  40"
+		(exclude_from_sim no) (at 199.39 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "a679d657-b6b8-4905-8caa-864dcfc81f09")
+	)
+	(text "Q254"
+		(exclude_from_sim no) (at 228.6 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "d77732dd-7089-4835-b0bb-777237ec6ee9")
+	)
+	(text "63"
+		(exclude_from_sim no) (at 252.73 53.34 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "7771abdc-9a5b-4920-a52c-f50d01fc483b")
+	)
+	(text "Green TSSI"
+		(exclude_from_sim no) (at 168.91 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "eb0f6b39-e1be-41cf-a839-6ed6d1966704")
+	)
+	(text "PE10  /  41"
+		(exclude_from_sim no) (at 199.39 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "4ab8fbeb-9bdb-4555-b9ef-87ea08587594")
+	)
+	(text "Q255"
+		(exclude_from_sim no) (at 228.6 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "bcbfa0d8-5bf5-45a1-ad72-89d9429fb9ed")
+	)
+	(text "64"
+		(exclude_from_sim no) (at 252.73 59.69 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "72690a31-e3c4-4f50-9c03-458a47a6e337")
+	)
+	(text "RML check"
+		(exclude_from_sim no) (at 168.91 66.04 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "fb394b2d-336f-407f-965b-1d82004c9498")
+	)
+	(text "PE11  /  42"
+		(exclude_from_sim no) (at 199.39 66.04 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "751646d5-59ff-46bb-ba1e-42e47f15c0d7")
+	)
+	(text "Q256"
+		(exclude_from_sim no) (at 228.6 66.04 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "e3e1c8c2-32ec-46b1-896a-81199ed4180d")
+	)
+	(text "40 + 50"
+		(exclude_from_sim no) (at 252.73 66.04 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "b5adeb8a-ee98-4fe3-8bd1-572cdbfb39b2")
+	)
+	(text "Buzzers"
+		(exclude_from_sim no) (at 168.91 72.39 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "f0964ab1-2edf-4c12-b9b3-986e0ab3cc33")
+	)
+	(text "PE13  /  44"
+		(exclude_from_sim no) (at 199.39 72.39 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "6299e44c-c30d-4097-8bd0-15feef0e74db")
+	)
+	(text "Q258"
+		(exclude_from_sim no) (at 228.6 72.39 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "f80b9e23-56a9-42e6-a12a-0be3bc91ddf8")
+	)
+	(text "52"
+		(exclude_from_sim no) (at 252.73 72.39 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "25cd934e-9dbf-4e28-b00c-e2f0da8bacc7")
+	)
+	(text "Control"
+		(exclude_from_sim no) (at 168.91 81.28 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "b0d0d32a-40a1-405a-bdc7-628725e63989")
+	)
+	(text "HIGH switches the return to ground. Keep outputs"
+		(exclude_from_sim no) (at 168.91 88.9 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "d36f0d2d-481c-4c0a-ba1e-854200810763")
+	)
+	(text "LOW at startup and on USB power alone."
+		(exclude_from_sim no) (at 168.91 93.98 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "5c14036d-08b9-49b4-9142-1bdfd0ef3dd6")
+	)
+	(text "Q256 parallels the hardwired RML driver. Release"
+		(exclude_from_sim no) (at 168.91 101.6 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "2082695e-09c1-494d-8c4f-cbd1c5f61440")
+	)
+	(text "PE11 after lamp check so normal flashing is visible."
+		(exclude_from_sim no) (at 168.91 106.68 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "d7a2dcf0-fd16-4a79-8223-4e5d87c44e42")
+	)
+	(text "PE13 controls both active 12 V buzzers together."
+		(exclude_from_sim no) (at 168.91 114.3 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "085639ca-0a27-4a4c-b0a5-dbf027b1cbe0")
+	)
+	(text "Keep BUZZER_EN independent of the lamp check."
+		(exclude_from_sim no) (at 168.91 119.38 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "5ab420a6-8abc-4970-8e6e-6d7285c22e4d")
+	)
+	(text "Harness and protection"
+		(exclude_from_sim no) (at 168.91 128.27 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left bottom)) (uuid "c968f05c-2768-4ce3-b406-dc5884437001")
+	)
+	(text "J301.51 feeds the loads through F407 (3 A provisional)."
+		(exclude_from_sim no) (at 168.91 135.89 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "644f69f7-cf78-43dd-b60b-31317fc69dd1")
+	)
+	(text "Verify inrush, lamp current limiting and total load."
+		(exclude_from_sim no) (at 168.91 140.97 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "c38bd461-787e-40a2-898e-23059f4935e3")
+	)
+	(text "Route J301.52 to J2.7 on the 2027 roll hoop board."
+		(exclude_from_sim no) (at 168.91 148.59 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "2c99f5b8-9a00-42ec-b8ef-4d868280d792")
+	)
+	(text "Keep J1.11 and J2.6 on a separate GLV ground path."
+		(exclude_from_sim no) (at 168.91 153.67 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "7e108d8f-8f7f-4321-b37d-369b79af0695")
+	)
+	(text "Place D254–D256 and D258 near J301 with short returns."
+		(exclude_from_sim no) (at 168.91 160.02 0) (effects (font (size 1.33 1.33)) (justify left bottom)) (uuid "247a12da-76da-4519-af17-1fb9c7689d05")
+	)
+)

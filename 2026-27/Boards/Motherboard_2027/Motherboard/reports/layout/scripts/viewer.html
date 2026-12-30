@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCFE27  /  Motherboard review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163446;background:#f2f5f6;font:15px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#123545;color:#fff;padding:20px 3%;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}h1{font-size:25px;margin:0;font-weight:650;letter-spacing:-.5px}small{font-size:13px}header b{color:#ffc284;letter-spacing:1.8px;font-size:12px}
+nav,footer{padding:12px 3%;display:flex;align-items:center;flex-wrap:wrap;gap:10px;background:white;border-bottom:1px solid #cbd8de}a{color:#0c666c;text-decoration:underline;text-underline-offset:3px}select,input,button{border:1px solid #b0c6ce;border-radius:5px;padding:9px 11px;background:white;font:inherit;color:inherit}button{cursor:pointer}button:hover,a:hover{background:#e4f4ef}main{padding:1.4% 3%;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px}section,aside{background:white;border:1px solid #d8e2e7;border-radius:7px;overflow:hidden}#canvas{overflow:auto;max-height:76vh;min-height:260px}#paper{position:relative;width:100%;overflow:hidden;background:#fafafa}img{display:block;width:100%}#mark{position:absolute;border:3px solid #f65336;box-shadow:0 0 0 2px white;pointer-events:none;background:#ffbb521a}aside{padding:18px;overflow:auto;max-height:76vh;overflow-wrap:anywhere}h2{font-size:24px;margin:6px 0}p{margin:7px 0 14px}aside input{width:100%}#pins button{width:100%;text-align:left;font:13px/1.4 monospace;overflow-wrap:anywhere;border-width:0 0 1px;border-radius:0}#pins button:focus{background:#e4f4ef}footer{gap:20px;font-size:14px}.note{padding:12px 16px;color:#48616e;border-top:1px solid #d8e2e7}#hold{color:#943f18}
+@media(max-width:840px){main{grid-template-columns:1fr}aside{max-height:none}#canvas{max-height:none}}
+</style>
+<header><div><b>SCFE27 &nbsp; / &nbsp; ENGINEERING REVIEW</b><h1>Motherboard &nbsp;·&nbsp; 274 × 166 mm</h1></div><div>4 layers &nbsp; / &nbsp; 538 footprints &nbsp; / &nbsp; 424 nets<br><small>0 opens &nbsp; · &nbsp; 0 DRC errors &nbsp; · &nbsp; 43 board warnings &nbsp; · &nbsp; 29 filter warnings &nbsp; · &nbsp; 131 ERC warnings</small></div></header>
+<nav><label>View &nbsp;<select id="mode"></select></label><button id="less">−</button><button id="fit">Fit</button><button id="more">+</button><a id="full" href="views/top-annotated.svg">Open full size</a></nav>
+<main><section><div id="canvas"><div id="paper"><img alt="Motherboard review view" id="view"><div id="mark" hidden></div></div></div><div class="note" id="note"></div></section>
+<aside><label>Find a footprint<input id="find" list="refs" placeholder="Try J303 or U201" autocomplete="off"></label><datalist id="refs"></datalist><div id="info"><h2>Review guide</h2><p>Choose a view or enter a reference to locate its footprint. Select a pin to zoom in on its land.</p><p>Coordinates use the upper-left corner on the component side. The harness edge stays at the bottom.</p><p id="hold">Hold for connector fit, harness reconciliation, thermal checks and shutdown validation.</p></div><div id="pins"></div></aside></main>
+<footer><a href="README.md">Engineering report</a><a href="mechanical.svg">Dimensioned drawing</a><a href="power-results.md">Voltage drop</a><a href="warnings.csv">Warning register</a><a href="reuse.md">Donor reuse</a><a href="pads.csv">Pad list</a><a href="verification.json">Verification</a></footer>
+<script>
+const parts=/*PARTS*/,by=id=>document.getElementById(id),menu=by('mode'),img=by('view'),paper=by('paper'),mark=by('mark'),screenArea=by('canvas')
+const modes={'Component callouts':'views/top-annotated.svg','Underside callouts':'views/bottom-annotated.svg','Components':'views/top.png','Underside':'views/bottom.png','Board and walls':'mechanical.svg','Harness elevation':'views/front.png','Left elevation':'views/left.png'}
+for(const s of 'F_Cu In1_Cu In2_Cu B_Cu F_Mask B_Mask F_Paste B_Paste F_Silkscreen B_Silkscreen Edge_Cuts F_Fab'.split(' '))modes[s.replace('_','.')]='views/layers/Motherboard-'+s+'.svg'
+for(const k of Object.keys(modes)) menu.add(new Option(k,k))
+by('refs').replaceChildren(...Object.keys(parts).map(k=>new Option(k,k)))
+let current=null,pin=null,zoom=1
+function focusItem(){
+ const m=menu.selectedIndex
+ mark.hidden=!current||m<2||(m>=4&&m<7)
+ if(mark.hidden)return
+ const v=parts[current],photo=m<4
+ let [x,y,r,b]=v.slice(5,9)
+ if(pin){x=Number(pin[2])-1;y=Number(pin[3])-1;r=x+2;b=y+2}
+ if(m===3)[x,r]=[274-r,274-x]
+ let sx=photo?.8576:1,sy=photo?.6712:1
+ mark.style.left=((1-sx)/2+sx*x/274)*100+'%'
+ mark.style.top=((1-sy)/2+sy*y/166)*100+'%'
+ mark.style.width=sx*(r-x)/274*100+'%'
+ mark.style.height=sy*(b-y)/166*100+'%'
+ if(zoom>1){screenArea.scrollTop=mark.offsetTop+(mark.offsetHeight-screenArea.clientHeight)/2;screenArea.scrollLeft=mark.offsetLeft+(mark.offsetWidth-screenArea.clientWidth)/2}
+}
+function scale(n){zoom=Math.max(1,Math.min(12,n));paper.style.width=zoom*100+'%';by('fit').textContent=zoom===1?'Fit':'Fit  ·  '+Math.round(zoom*100)+'%';focusItem()}
+function change(){
+ let m=menu.selectedIndex
+ img.onload=focusItem;img.src=by('full').href=modes[menu.value]
+ by('note').textContent=m===3||m===1?'Viewed from below. X is reversed.':m>=7?'KiCad plot in component-side coordinates. Bottom artwork reads correctly from below. B.Paste is empty.':m===4?'All seat depths, cutouts and enclosure allowances are provisional.':'J303 uses a drawing-based fit model. 34 footprints lack a resolved local model path. Use the dimensioned drawing to check connector envelopes.'
+ scale(1)
+}
+function locate(){
+ let key=by('find').value.trim().toUpperCase()
+ if(!Object.hasOwn(parts,key)){current=null;pin=null;mark.hidden=true;by('info').textContent='Select a reference from the list.';by('pins').replaceChildren();return}
+ current=key;pin=null
+ let v=parts[key]
+ let title=document.createElement('h2');title.textContent=key+(key==='R412'?'  ·  DNP':'')
+ by('info').replaceChildren(title)
+ for(let s of [v[0],v[1],'X '+v[2]+'    Y '+v[3]+' mm    /    '+v[4]+'°',v[9]?'Local model path found':'Check physical envelope',v[10].length+' numbered lands']){let t=document.createElement('p');t.textContent=s;by('info').append(t)}
+ by('pins').replaceChildren(...v[10].map(p=>{let t=document.createElement('button');t.textContent=p[0]+'   '+p[1];t.onclick=()=>{pin=p;if(menu.selectedIndex<7){menu.selectedIndex=7;change()}scale(8)};return t}))
+ if(menu.selectedIndex<2||(menu.selectedIndex>3&&menu.selectedIndex<7)){menu.selectedIndex=menu.selectedIndex===1?3:2;change()}
+ scale(2)
+}
+menu.onchange=change;by('less').onclick=()=>scale(zoom/1.6);by('more').onclick=()=>scale(zoom*1.6);by('fit').onclick=()=>scale(1);by('find').oninput=locate;change()
+</script></html>
