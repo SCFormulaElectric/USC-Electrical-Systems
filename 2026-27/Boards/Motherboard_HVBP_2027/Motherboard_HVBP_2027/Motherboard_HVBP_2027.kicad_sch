@@ -5573,7 +5573,7 @@
 		)
 		(uuid "198f2b94-db0a-454b-a515-d236f7b5e6f1")
 	)
-	(text "CHG_CONN        from charge cart. tied to ground when cart is powered on + \n				plugged in, floating otherwise. 0 V = cart connected.\n\nCHG_RDY         12 V = cart connected + SDC closed.\n\nCHG_RDY_GATE    CHG_RDY -> 3.3V, input to BMS MCU.\n\nCHG_START_GATE  output of BMS MCU. 3.3V = start charging.\n\nCHG_START       sent out to the cart. CHG_START_3V3 high pulls it to 0 V.  0 V = start charging."
+	(text "CHG_CONN        from charge cart. tied to ground when cart is powered on + \n				plugged in, floating otherwise. 0 V = cart connected.\n\nCHG_RDY         12 V = cart connected + SDC closed.\n\nCHG_RDY_GATE    CHG_RDY -> 3.3V, input to BMS MCU.\n\nCHG_RDY_DIV	   CHG_RDY -> 3.3V, input to precharge\n\nCHG_START_GATE  output of BMS MCU. 3.3V = start charging.\n\nCHG_START       sent out to the cart. CHG_START_3V3 high pulls it to 0 V.  0 V = start charging."
 		(exclude_from_sim no)
 		(at 295.656 226.06 0)
 		(effects
@@ -8364,7 +8364,7 @@
 			)
 		)
 	)
-	(global_label "AIR+_en"
+	(global_label "AIR+_EN"
 		(shape output)
 		(at 151.13 260.35 90)
 		(fields_autoplaced yes)
@@ -8376,7 +8376,7 @@
 		)
 		(uuid "8426bf42-bc9b-4df4-9002-45892100be87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 249.6238 90)
+			(at 151.13 249.3819 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8484,7 +8484,7 @@
 			)
 		)
 	)
-	(global_label "SWDIO_PRE"
+	(global_label "SWDIO_PRECHG"
 		(shape bidirectional)
 		(at 185.42 262.89 90)
 		(fields_autoplaced yes)
@@ -8496,7 +8496,7 @@
 		)
 		(uuid "aa03f4fb-2641-46e4-a589-af4517108171")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.42 254.0386 90)
+			(at 185.42 244.4002 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8604,7 +8604,7 @@
 			)
 		)
 	)
-	(global_label "SWCLK_PRE"
+	(global_label "SWCLK_PRECHG"
 		(shape output)
 		(at 182.88 262.89 90)
 		(fields_autoplaced yes)
@@ -8616,7 +8616,7 @@
 		)
 		(uuid "e73d64c1-47eb-4087-bfe6-9c74217e0126")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.88 253.6758 90)
+			(at 182.88 245.1487 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13775,7 +13775,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_PRE"
+		(property "Value" "+3V3_PRECHG"
 			(at 180.34 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17284,7 +17284,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_PRE"
+		(property "Value" "+3V3_PRECHG"
 			(at 349.25 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
