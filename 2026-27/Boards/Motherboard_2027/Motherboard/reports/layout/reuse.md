@@ -1,6 +1,6 @@
 # Motherboard copper and placement reuse
 
-The integrated four-layer board retains **1,802.52 mm of unique donor routing and 106 donor vias**. This represents 99.93% of the electrically eligible local routing and 32.2% of all donor track length. The board contains 14,890.94 mm of track and 1,021 through vias. The [board verification](verification.json), [BSPD and relay ledger](donor-checks/retention.json) and [VCU ledger](vcu-retention.json) agree on SHA-256 `7b4cce163d6fd533a192444c3069f6cd204cb2b55dbebc61fa96ea05f6f45908`. Each credited board UUID occurs once.
+The integrated four-layer board retains **1,802.52 mm of unique donor routing and 106 donor vias**. This represents 99.93% of the electrically eligible local routing and 32.2% of all donor track length. The board contains 15,251.60 mm of track and 1,043 through vias. The [board verification](verification.json), [BSPD and relay ledger](donor-checks/retention.json) and [VCU ledger](vcu-retention.json) agree on SHA-256 `faafe729f89d5a33897f34749062a040adb31516dc0359a6d72662e7cb2b4e1f`. Each credited board UUID occurs once.
 
 ## Placement
 
@@ -9,8 +9,8 @@ The integrated four-layer board retains **1,802.52 mm of unique donor routing an
 | BSPD | 86 | 79 | 79 | 0 | 12 | 91 |
 | Relay and reset | 76 | 38 | 24 | 14 | 50 | 88 |
 | DDAQ-derived cells | 235 | 82 | 39 | 49 | 128 | 216 |
-| Other motherboard functions | — | — | 0 | 0 | 143 | 143 |
-| **Total** | **397** | **199** | **142** | **63** | **333** | **538** |
+| Other motherboard functions | — | — | 0 | 0 | 150 | 150 |
+| **Total** | **397** | **199** | **142** | **63** | **340** | **545** |
 
 The 205 donor-derived destinations include six repeated regulator positions from DDAQ U2, U6, C3, C10, R21 and R34. The count of unique sources removes the second instance. A rigid placement preserves the transformed origin and rotation. Each destination uses the live schematic’s own pads, fields, identity and package.
 
@@ -41,14 +41,14 @@ DDAQ contributed 279.62 mm of 280.87 mm eligible. A 1.25 mm front ground segment
 
 | Layer | Unique donor | Repeated | New inside cells | Other integration | Total new | Board total |
 |---|---:|---:|---:|---:|---:|---:|
-| F.Cu | 1234.75 | 4.68 | 585.04 | 6458.83 | 7043.87 | 8283.30 |
+| F.Cu | 1234.75 | 4.68 | 585.04 | 6626.51 | 7211.55 | 8450.98 |
 | In1.Cu | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
 | In2.Cu | 13.88 | 0.00 | 76.14 | 133.19 | 209.32 | 223.21 |
-| B.Cu | 553.89 | 0.00 | 98.05 | 5732.49 | 5830.54 | 6384.43 |
-| Total | 1802.52 | 4.68 | 759.23 | 12324.51 | 13083.73 | 14890.94 |
-| Vias | 106 | 0 | 35 | 880 | 915 | 1021 |
+| B.Cu | 553.89 | 0.00 | 98.05 | 5925.48 | 6023.53 | 6577.42 |
+| Total | 1802.52 | 4.68 | 759.23 | 12685.17 | 13444.39 | 15251.60 |
+| Vias | 106 | 0 | 35 | 902 | 937 | 1043 |
 
-The board has 5,281 track segments and 36 zones. In1.Cu is a poured reference. Its zero routed length excludes the plane area. Other integration is the board total less all matched cell items, including the repeated template. It covers power distribution, remaining connections, replacements and repairs. Total new combines this remainder and new cell geometry. Values were calculated before rounding.
+The board has 5,383 track segments and 36 zones. In1.Cu is a poured reference. Its zero routed length excludes the plane area. Other integration is the board total less all matched cell items, including the repeated template. It covers power distribution, remaining connections, replacements and repairs. Total new combines this remainder and new cell geometry. Values were calculated before rounding.
 
 ## Reuse decisions
 

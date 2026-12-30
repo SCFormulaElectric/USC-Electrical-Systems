@@ -2,6 +2,10 @@
 
 [Top level](motherboard-interconnect.png) · [VCU drawing](vcu.png) · [Debug LEDs and GPIO assignments](debug-leds.md) · [BSPD current sensor](bspd-lem.md) · [Roll Hoop Light Control](roll-hoop.png) · [Cooling Control](cooling-control.png) · [100-pin comparison with DDAQ](vcu-ddaq-mcu-pins.csv) · [Relay and reset notes](relay-audit.md)
 
+## BSPD bring-up and supply measurements
+
+U201 pins 43 and 45 are PE12 (hard braking) and PE14 (high current). Configure both as digital inputs without pulls. PE13 on pin 44 still drives BUZZER_EN. Remove the zero-ohm links R282 and R285 after bring-up and ignore both readings in service. J208 is a test socket for GND, +3.3 V, VCU +5 V and V7 on pins 1 through 4 respectively. See the [integration record](layout/integration.md).
+
 ## Sheet connections
 
 The VCU on sheet 4 supplies three lamp commands and BUZZER_EN to sheet 6 and PUMP_DRIVE and REF_5V to sheet 7. The filtered ADC_AIN6 and ADC_AIN7 signals return to U505 on sheet 4. J301 pin 52 now carries the switched return for both buzzers.

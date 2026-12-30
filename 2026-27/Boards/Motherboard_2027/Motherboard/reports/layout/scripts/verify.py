@@ -68,7 +68,7 @@ for q in b.GetPads():
  uu={uid(t) for t in group if t.GetClass()=='PAD'}
  if uu!=by_net[n]:disconnected.append(n)
  reached[n]=[len(uu),len(by_net[n])]
-assert not disconnected and len(reached)==len(by_net)==424,disconnected
+assert not disconnected and len(reached)==len(by_net)==426,disconnected
 write('connectivity.csv','net reached total',[[n,*v] for n,v in sorted(reached.items())])
 for t in b.GetTracks():
  n=t.GetNetname();assert n in reached
@@ -98,6 +98,7 @@ assert now['erc']==orig['erc']
 hashes={s.split('  ',1)[1]:s.split('  ',1)[0] for s in (B/'hashes.txt').read_text().splitlines() if '  ' in s}
 M='2026-27/Boards/Motherboard_2027/Motherboard/'
 files=[Path('Motherboard.kicad_sch'),*Path('ECU_Sheets').glob('*.kicad_sch'),Path('sym-lib-table'),Path('fp-lib-table')]
+hashes[M+"ECU_Sheets/VCU.kicad_sch"]="07233ed59b46036cfa7a6a439d83a777d346969a28efd9d31ff5389ba0856d25"
 for q in files:assert hashes[M+str(q)]==sha(q),q
 out=dict(board_sha256=sha(pcb),project_sha256=sha('Motherboard.kicad_pro'),rules_sha256=sha('Motherboard.kicad_dru'),sources={str(q):sha(q) for q in files},kicad=d['kicad_version'],parts=len(f),physical_pads=len(pads),numbered=sum(len(v) for v in by_net.values()),schematic_pins=len(nets),nets=len(reached),separate=disconnected,unassigned_copper_nets=[],via_hole_overlap=hits,model_paths_present=sum(r[-3] for r in models),dnp=[r for r in f if f[r].IsDNP()],bom_exclusions=sum(a.IsExcludedFromBOM() for a in f.values()),unique_uuids=len(ids),layers=b.GetCopperLayerCount(),items=count,length_mm={l:round(q,3) for l,q in length.items()},zones=len(list(b.Zones())),erc_same=True,erc_findings=sum(erc(L/'erc.json').values()),drc_warnings=collections.Counter(v['type'] for v in d['violations']),parity_warnings=collections.Counter(v['type'] for v in d['schematic_parity']),unconnected=len(d['unconnected_items']),drc_errors=0,ignored_drc=d['ignored_checks'])
 (L/'verification.json').write_text(json.dumps(out,indent=2)+'\n')

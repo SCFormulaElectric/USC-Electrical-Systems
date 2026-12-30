@@ -98,6 +98,12 @@ for s,x,y,h in [('J301   VEHICLE   /   PCB NUMBERS',94,146,.95),('J303    1 MAIN
 for r in ['J304','J302','J206','J102','J207']:
  x,y=xy(F[r].GetPosition());label(r,x+7,y,.95,0,7,r,True)
 for r in ['H1','H2','H3','H4']:tag(r,r+' GND',.8)
+# Supply socket, in the order seen from the component side.
+for x,rail in [(16,'V7'),(18.54,'5V'),(21.08,'3V3'),(23.62,'G')]:
+ assert label(rail,x,2.55,.80,0,0,'J208')
+assert label('J208   TEST ONLY',19.81,8.55,.83,0,0,'J208')
+tag('R282','R282',.8)
+tag('R285','R285',.8)
 print('legend',len(bank),'no free space:',skips)
 (L/'legend.json').write_text(json.dumps(bank,indent=1))
 save(b)

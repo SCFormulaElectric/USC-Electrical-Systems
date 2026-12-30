@@ -10,7 +10,7 @@ out=Path(__file__).resolve().parents[1]
 nets=set(('/USB_DP /USB_DM /SWCLK /SWDIO /CAN1_L /CAN1_H /CAN2_H /CAN2_L /VCU/C2L_PHY /VCU/C2H_PHY '
  '/VCU/HSE_IN /VCU/HSE_OUT /VCU/IMU_CS /VCU/IMU_SCK /VCU/IMU_MISO /VCU/IMU_MOSI /PM_SDA /PM_SCL '
  '/VCU/CAN1_TX /VCU/CAN1_RX /VCU/CAN2_TX /VCU/CAN2_RX /VCU/FB3 /VCU/FB5 /VCU/LOGIC_FB '
- '/VCU/LOGIC_SW /VCU/SW3 /VCU/SW5 LEM_CH1 LEM_CH2 BRAKE_RAW I_SENSE REF_HALF TIMER').split())
+ '/VCU/LOGIC_SW /VCU/SW3 /VCU/SW5 LEM_CH1 LEM_CH2 BRAKE_RAW I_SENSE REF_HALF TIMER /VCU/BSPD_BRAKE /VCU/BSPD_CURRENT Net-(R282-Pad2) Net-(R285-Pad2) High_Current Hard_Brake /BUZZER_EN').split())
 inner={k.F_Cu:k.In1_Cu,k.B_Cu:k.In2_Cu}
 zones={l:[z for z in board.Zones() if z.IsOnLayer(l) and z.IsFilled()] for l in inner.values()}
 assert all(zones.values()),'Refill zones and save before screening'

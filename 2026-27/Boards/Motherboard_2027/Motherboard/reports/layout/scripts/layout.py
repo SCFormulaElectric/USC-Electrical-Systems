@@ -48,6 +48,13 @@ for src in ['power','relay_bspd','vcu']:
  for g in json.load(open(file))['groups']:
   k=g['name'];x0,y0=offsets[k];groups.append((k,x0,y0,g))
   for r,(x,y,a) in g['placements'].items():put(r,x+x0,y+y0,a,k)
+put('J208',23.62,5.5,-90,'monitor')
+put('R282',133.5,53.9,0,'monitor')
+put('R285',117.85,52,0,'monitor')
+put('R283',31.25,51.6,180,'monitor')
+put('R284',27.95,51.6,180,'monitor')
+put('R286',21.65,51.7,0,'monitor')
+put('R287',21.65,53.65,180,'monitor')
 missing=sorted(set(F)-set(places))
 print('placed',len(places),'missing',len(missing),missing[:10])
 if missing and 'partial' not in sys.argv:raise SystemExit('incomplete')

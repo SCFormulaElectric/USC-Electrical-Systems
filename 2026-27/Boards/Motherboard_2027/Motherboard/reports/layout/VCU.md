@@ -1,6 +1,6 @@
 # VCU, differential links and DDAQ reuse
 
-Board SHA-256 `7b4cce163d6fd533a192444c3069f6cd204cb2b55dbebc61fa96ea05f6f45908`. This audit uses the actual KiCad geometry and filled copper. All 100 U201 lands match the baseline assignments. KiCad connectivity was queried across 148 nets that have multiple physical lands and touch the controller cells or J301/J302. All are connected. Exact reached groups are in [vcu-retention.json](vcu-retention.json). The full-board ERC, DRC and parity reports govern acceptance.
+Board SHA-256 `faafe729f89d5a33897f34749062a040adb31516dc0359a6d72662e7cb2b4e1f`. This audit uses the actual KiCad geometry and filled copper. All 100 U201 lands match the baseline assignments. KiCad connectivity was queried across 150 nets that have multiple physical lands and touch the controller cells or J301/J302. All are connected. Exact reached groups are in [vcu-retention.json](vcu-retention.json). The full-board ERC, DRC and parity reports govern acceptance.
 
 ## Placement and retention
 

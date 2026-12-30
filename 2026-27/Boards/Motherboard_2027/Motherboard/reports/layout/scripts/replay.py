@@ -18,5 +18,5 @@ for row in csv.DictReader(open(L/'copper.csv')):
  assert b.FindNet(n),n
  if l=='via':via(b,n,x,y,w,h)
  else:track(b,n,l,x,y,u,v,w)
-assert len(list(b.GetTracks()))==6302 and len(list(b.Zones()))==36
+assert len(list(b.GetTracks()))==6426 and len(list(b.Zones()))==36
 save(b)
